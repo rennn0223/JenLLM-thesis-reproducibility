@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the fixed thesis-repro-v1.0.0 release and its commit when reusing this reproduction package."
+type: software
+title: "JenLLM Thesis Reproducibility"
+authors:
+  - name: "rennn0223"
+version: "1.0.0"
+date-released: "2026-10-05"
+license: Apache-2.0
+repository-code: "https://github.com/rennn0223/JenLLM-thesis-reproducibility"
+abstract: "Frozen software and selected observations for re-analysis of high-level ROS 2 robot tasks and execution-evidence-based verification."

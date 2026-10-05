@@ -1,0 +1,11 @@
+# Strong online baseline aligned with JenLLM task-verification-v2 thresholds.
+controller_server:
+  ros__parameters:
+    goal_checker_plugins: ["stopped_goal_checker"]
+    stopped_goal_checker:
+      plugin: "nav2_controller::StoppedGoalChecker"
+      stateful: true
+      xy_goal_tolerance: 0.15
+      yaw_goal_tolerance: 0.20
+      trans_stopped_velocity: 0.02
+      rot_stopped_velocity: 0.03

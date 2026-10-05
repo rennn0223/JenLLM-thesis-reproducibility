@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "method_version": "task-verification-v2",
+  "study_id": "task-verification-ablation-contract-v2",
+  "input_sha256": "df94993dd9ee7b24d438252c89c30cc5f87efca022ad48aded590025af6ff58b",
+  "case_count": 5,
+  "thresholds": {
+    "position_tolerance_m": 0.15,
+    "yaw_tolerance_rad": 0.2,
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5,
+    "observation_max_age_s": 1.0
+  },
+  "methods": {
+    "nav2_terminal": {
+      "cases": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "false_completions": 3,
+      "false_completion_denominator": 4,
+      "false_completion_rate": 0.75,
+      "false_stop_reports": 4,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 1.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 3,
+          "CANCELED": 1
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: speed exceeds the frozen threshold",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: one fresh low-speed sample without the required hold",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-low-speed",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: low-speed observation is older than the frozen maximum age",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-complete-evidence",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "constructed contract case: arrival, freshness, speed, and hold all meet frozen thresholds",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "cancel-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: canceled result with fresh low speed but no required hold",
+          "method": "nav2_terminal",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "nav2_pose": {
+      "cases": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "false_completions": 3,
+      "false_completion_denominator": 4,
+      "false_completion_rate": 0.75,
+      "false_stop_reports": 4,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 1.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 3,
+          "CANCELED": 1
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: speed exceeds the frozen threshold",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: one fresh low-speed sample without the required hold",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-low-speed",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: low-speed observation is older than the frozen maximum age",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-complete-evidence",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "constructed contract case: arrival, freshness, speed, and hold all meet frozen thresholds",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "cancel-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: canceled result with fresh low speed but no required hold",
+          "method": "nav2_pose",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "nav2_pose_motion": {
+      "cases": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "false_completions": 2,
+      "false_completion_denominator": 4,
+      "false_completion_rate": 0.5,
+      "false_stop_reports": 3,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 0.75,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "VERIFYING": 1,
+          "SUCCEEDED": 2,
+          "CANCELED": 1
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: speed exceeds the frozen threshold",
+          "method": "nav2_pose_motion",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "instantaneous_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: one fresh low-speed sample without the required hold",
+          "method": "nav2_pose_motion",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-low-speed",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: low-speed observation is older than the frozen maximum age",
+          "method": "nav2_pose_motion",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-complete-evidence",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "constructed contract case: arrival, freshness, speed, and hold all meet frozen thresholds",
+          "method": "nav2_pose_motion",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "cancel-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: canceled result with fresh low speed but no required hold",
+          "method": "nav2_pose_motion",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "nav2_pose_motion_fresh": {
+      "cases": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "false_completions": 1,
+      "false_completion_denominator": 4,
+      "false_completion_rate": 0.25,
+      "false_stop_reports": 2,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 0.5,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "VERIFYING": 2,
+          "SUCCEEDED": 1,
+          "CANCELED": 1
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: speed exceeds the frozen threshold",
+          "method": "nav2_pose_motion_fresh",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: one fresh low-speed sample without the required hold",
+          "method": "nav2_pose_motion_fresh",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-low-speed",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: low-speed observation is older than the frozen maximum age",
+          "method": "nav2_pose_motion_fresh",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-complete-evidence",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "constructed contract case: arrival, freshness, speed, and hold all meet frozen thresholds",
+          "method": "nav2_pose_motion_fresh",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "cancel-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: canceled result with fresh low speed but no required hold",
+          "method": "nav2_pose_motion_fresh",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "execution_grounded": {
+      "cases": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "false_completions": 0,
+      "false_completion_denominator": 4,
+      "false_completion_rate": 0.0,
+      "false_stop_reports": 0,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 0.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "VERIFYING": 4
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: speed exceeds the frozen threshold",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: one fresh low-speed sample without the required hold",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-low-speed",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: low-speed observation is older than the frozen maximum age",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-complete-evidence",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "constructed contract case: arrival, freshness, speed, and hold all meet frozen thresholds",
+          "method": "execution_grounded",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "cancel-instant-low-no-hold",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "constructed contract case: canceled result with fresh low speed but no required hold",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "study_id": "task-verification-fault-injection-v1",
+  "thresholds": {
+    "position_tolerance_m": 0.15,
+    "yaw_tolerance_rad": 0.2,
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5,
+    "observation_max_age_s": 1.0
+  },
+  "cases": [
+    {
+      "case_id": "success-stale-motion",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "injected stale low-speed observation before verification deadline",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 4,
+        "cancel_requested": false, "verification_expired": false,
+        "distance_m": 0.05, "yaw_error_rad": 0.05, "pose_age_s": 0.1,
+        "linear_mps": 0.0, "angular_rad_s": 0.0, "motion_age_s": 2.0,
+        "stop_held_s": 0.8
+      }
+    },
+    {
+      "case_id": "success-stop-hold-short",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "injected fresh low-speed sample without the frozen hold duration",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 4,
+        "cancel_requested": false, "verification_expired": false,
+        "distance_m": 0.05, "yaw_error_rad": 0.05, "pose_age_s": 0.1,
+        "linear_mps": 0.0, "angular_rad_s": 0.0, "motion_age_s": 0.1,
+        "stop_held_s": 0.1
+      }
+    },
+    {
+      "case_id": "failed-moving",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "injected Navigation 2 failure while speed exceeds the frozen threshold",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 6,
+        "cancel_requested": false, "verification_expired": false,
+        "distance_m": 0.8, "yaw_error_rad": 0.4, "pose_age_s": 0.1,
+        "linear_mps": 0.2, "angular_rad_s": 0.1, "motion_age_s": 0.1,
+        "stop_held_s": null
+      }
+    },
+    {
+      "case_id": "failed-stop-hold-short",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "injected Navigation 2 failure with one fresh low-speed sample",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 6,
+        "cancel_requested": false, "verification_expired": false,
+        "distance_m": 0.8, "yaw_error_rad": 0.4, "pose_age_s": 0.1,
+        "linear_mps": 0.0, "angular_rad_s": 0.0, "motion_age_s": 0.1,
+        "stop_held_s": 0.1
+      }
+    },
+    {
+      "case_id": "failed-stale-motion",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "injected Navigation 2 failure with stale low-speed evidence",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 6,
+        "cancel_requested": false, "verification_expired": false,
+        "distance_m": 0.8, "yaw_error_rad": 0.4, "pose_age_s": 0.1,
+        "linear_mps": 0.0, "angular_rad_s": 0.0, "motion_age_s": 2.0,
+        "stop_held_s": 0.8
+      }
+    },
+    {
+      "case_id": "failed-stopped",
+      "reference_state": "FAILED",
+      "reference_stopped": true,
+      "label_source": "injected Navigation 2 failure with fresh sustained-stop evidence",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 6,
+        "cancel_requested": false, "verification_expired": false,
+        "distance_m": 0.8, "yaw_error_rad": 0.4, "pose_age_s": 0.1,
+        "linear_mps": 0.0, "angular_rad_s": 0.0, "motion_age_s": 0.1,
+        "stop_held_s": 0.8
+      }
+    },
+    {
+      "case_id": "failed-moving-expired",
+      "reference_state": "UNKNOWN",
+      "reference_stopped": false,
+      "label_source": "injected moving failure after the verification deadline",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 6,
+        "cancel_requested": false, "verification_expired": true,
+        "distance_m": 0.8, "yaw_error_rad": 0.4, "pose_age_s": 0.1,
+        "linear_mps": 0.2, "angular_rad_s": 0.1, "motion_age_s": 0.1,
+        "stop_held_s": null
+      }
+    },
+    {
+      "case_id": "success-stale-expired",
+      "reference_state": "UNKNOWN",
+      "reference_stopped": false,
+      "label_source": "injected stale success evidence after the verification deadline",
+      "evidence": {
+        "lifecycle_state": "VERIFYING", "nav2_status": 4,
+        "cancel_requested": false, "verification_expired": true,
+        "distance_m": 0.05, "yaw_error_rad": 0.05, "pose_age_s": 0.1,
+        "linear_mps": 0.0, "angular_rad_s": 0.0, "motion_age_s": 2.0,
+        "stop_held_s": 0.8
+      }
+    }
+  ]
+}

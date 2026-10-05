@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "purpose": "Online task-verification-v2 pilot with sampled simulator-side motion reference",
+  "run_id": "8fa4180dfacc4e07b8578304d1861657",
+  "runner_exit_code": 0,
+  "state": "CANCELED",
+  "stop_verified": true,
+  "elapsed_s": 20.96138489805162,
+  "attempts": 1,
+  "model_calls": 0,
+  "autonomous_success": false,
+  "comparison_key": "a42271c7ee908edfaa8efefa1e07aabaee08457aa20a225e0baf157eb43872da",
+  "thresholds": {
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5
+  },
+  "observations": [
+    {
+      "task_monotonic_s": 1940537.59931107,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 5,
+        "cancel_requested": true,
+        "verification_expired": false,
+        "distance_m": 1.6028439000958752,
+        "yaw_error_rad": 0.06099049846492077,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.3003141788879982,
+        "angular_rad_s": 0.02665385603904724,
+        "motion_age_s": 0.0938403201289475,
+        "stop_held_s": null
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": false,
+        "stop_verified": false,
+        "reasons": [
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1940537.406953251,
+      "physics_sample_offset_s": 0.19235781906172633,
+      "physics_linear_mps": 0.3004421992106091,
+      "physics_angular_rad_s": 0.032292704274965583,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1940539.106920787,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 5,
+        "cancel_requested": true,
+        "verification_expired": false,
+        "distance_m": 1.5349019295869422,
+        "yaw_error_rad": 0.06485650810145138,
+        "pose_age_s": 0.15000006,
+        "linear_mps": 0.0006457687698496882,
+        "angular_rad_s": 0.000337893987307325,
+        "motion_age_s": 0.11354262405075133,
+        "stop_held_s": 0.5341873439028859
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "CANCELED",
+        "arrival_verified": false,
+        "stop_verified": true,
+        "reasons": [],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1940538.881823236,
+      "physics_sample_offset_s": 0.22509755101054907,
+      "physics_linear_mps": 0.0014504367960701183,
+      "physics_angular_rad_s": 0.0003800468226447128,
+      "physics_sampled_stop_hold": {
+        "sample_count": 3,
+        "duration_s": 1.1951233001891524,
+        "maximum_gap_s": 0.6783963739871979,
+        "brackets_task_event": true,
+        "verified": true
+      }
+    }
+  ],
+  "sources": {
+    "task_events": "batch/runs/8fa4180dfacc4e07b8578304d1861657/events.jsonl",
+    "physics_events": "batch/episode-0000/scene-events.jsonl",
+    "navigation_config": "batch/inputs/navigation.toml",
+    "result": "demo-result.json"
+  },
+  "source_sha256": {
+    "task_events": "e189d88bbb4a434feb2c2c472956992fab101c6749db3f90d6b445b11331339c",
+    "physics_events": "969ea9aaef20644ed9148da6b52dc1db2a7a5b1d82459c3f92aa81ac27adf7cf",
+    "navigation_config": "18e1a4c03ed52deb9a3706a43ec7fb17d8f67442b06f96fef7086453127c5e95",
+    "result": "f47eb5223ad9707c5d2be875b5500f5934d2079fe53a02a056acd2c9703ed37c"
+  },
+  "limitations": [
+    "This is one fixed-goal pilot and is not a reliability estimate.",
+    "The fixed minimal demo makes no language-model call.",
+    "PhysX samples cross-check motion only, not independent goal arrival.",
+    "The sampled stop window cannot exclude motion between samples."
+  ]
+}

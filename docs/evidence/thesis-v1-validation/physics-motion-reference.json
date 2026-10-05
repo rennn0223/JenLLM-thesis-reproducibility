@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "study_id": "task-verification-live-transition-v1",
+  "purpose": "Independent motion-only cross-check using Isaac Sim PhysX rigid-body data",
+  "thresholds": {
+    "linear_mps": 0.02,
+    "angular_rad_s": 0.03,
+    "maximum_sample_offset_s": 0.35,
+    "sampled_stop_hold_s": 0.5,
+    "maximum_physics_sample_gap_s": 0.75
+  },
+  "case_count": 8,
+  "agreement_count": 8,
+  "limitations": [
+    "PhysX samples independently cross-check motion only, not the complete task state.",
+    "Stop hold is a sampled low-motion window; it does not prove unobserved motion between PhysX samples.",
+    "Task-state and arrival labels remain ROS-contract labels and are not independent ground truth."
+  ],
+  "cases": [
+    {
+      "case_id": "nominal-1-terminal-moving",
+      "task_event_monotonic_s": 1911646.355987502,
+      "physics_event_monotonic_s": 1911646.162805545,
+      "sample_offset_s": 0.19318195711821318,
+      "physics_linear_mps": 0.06682978191744812,
+      "physics_angular_rad_s": 0.37776278332068963,
+      "physics_stopped": false,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      },
+      "ros_reference_stopped": false,
+      "agreement": true,
+      "physics_source": "runs/thesis-v1-nominal-01/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "nominal-1-final",
+      "task_event_monotonic_s": 1911647.466229996,
+      "physics_event_monotonic_s": 1911647.192935645,
+      "sample_offset_s": 0.2732943508308381,
+      "physics_linear_mps": 0.0005778964277088156,
+      "physics_angular_rad_s": 0.0022585590259421137,
+      "physics_stopped": true,
+      "physics_sampled_stop_hold": {
+        "sample_count": 4,
+        "duration_s": 1.5926169739104807,
+        "maximum_gap_s": 0.5569108747877181,
+        "brackets_task_event": true,
+        "verified": true
+      },
+      "ros_reference_stopped": true,
+      "agreement": true,
+      "physics_source": "runs/thesis-v1-nominal-01/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "nominal-2-terminal-moving",
+      "task_event_monotonic_s": 1911747.865455374,
+      "physics_event_monotonic_s": 1911747.761612593,
+      "sample_offset_s": 0.1038427809253335,
+      "physics_linear_mps": 0.06764622666939492,
+      "physics_angular_rad_s": 0.38399099951956106,
+      "physics_stopped": false,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      },
+      "ros_reference_stopped": false,
+      "agreement": true,
+      "physics_source": "runs/thesis-v1-nominal-02/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "nominal-2-final",
+      "task_event_monotonic_s": 1911749.285558869,
+      "physics_event_monotonic_s": 1911749.529992235,
+      "sample_offset_s": 0.24443336599506438,
+      "physics_linear_mps": 0.0006196203103889246,
+      "physics_angular_rad_s": 0.002561795708002068,
+      "physics_stopped": true,
+      "physics_sampled_stop_hold": {
+        "sample_count": 3,
+        "duration_s": 1.3422580000478774,
+        "maximum_gap_s": 0.7158533660694957,
+        "brackets_task_event": true,
+        "verified": true
+      },
+      "ros_reference_stopped": true,
+      "agreement": true,
+      "physics_source": "runs/thesis-v1-nominal-02/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "nominal-3-terminal-moving",
+      "task_event_monotonic_s": 1911832.696301197,
+      "physics_event_monotonic_s": 1911833.00918789,
+      "sample_offset_s": 0.31288669304922223,
+      "physics_linear_mps": 0.12934207490941807,
+      "physics_angular_rad_s": 0.6691294664394551,
+      "physics_stopped": false,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      },
+      "ros_reference_stopped": false,
+      "agreement": true,
+      "physics_source": "runs/thesis-v1-nominal-03/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "nominal-3-final",
+      "task_event_monotonic_s": 1911837.751363332,
+      "physics_event_monotonic_s": 1911837.592164341,
+      "sample_offset_s": 0.15919899102300406,
+      "physics_linear_mps": 0.0004507707323499448,
+      "physics_angular_rad_s": 0.00022617910934711566,
+      "physics_stopped": true,
+      "physics_sampled_stop_hold": {
+        "sample_count": 36,
+        "duration_s": 20.308269169880077,
+        "maximum_gap_s": 0.6987676820717752,
+        "brackets_task_event": true,
+        "verified": true
+      },
+      "ros_reference_stopped": true,
+      "agreement": true,
+      "physics_source": "runs/thesis-v1-nominal-03/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "cancel-terminal-moving",
+      "task_event_monotonic_s": 1910990.69476695,
+      "physics_event_monotonic_s": 1910990.746476633,
+      "sample_offset_s": 0.05170968291349709,
+      "physics_linear_mps": 0.11829938857597938,
+      "physics_angular_rad_s": 0.08304028152501915,
+      "physics_stopped": false,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      },
+      "ros_reference_stopped": false,
+      "agreement": true,
+      "physics_source": "runs/task-verification-live-20261001-cancel-fixed/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    },
+    {
+      "case_id": "cancel-final",
+      "task_event_monotonic_s": 1910991.502819752,
+      "physics_event_monotonic_s": 1910991.272147907,
+      "sample_offset_s": 0.2306718451436609,
+      "physics_linear_mps": 0.0006455774872447905,
+      "physics_angular_rad_s": 0.00017275643289490418,
+      "physics_stopped": true,
+      "physics_sampled_stop_hold": {
+        "sample_count": 4,
+        "duration_s": 1.6066717251669616,
+        "maximum_gap_s": 0.5753867269959301,
+        "brackets_task_event": true,
+        "verified": true
+      },
+      "ros_reference_stopped": true,
+      "agreement": true,
+      "physics_source": "runs/task-verification-live-20261001-cancel-fixed/batch/episode-0000/scene-events.jsonl",
+      "body": "/World/Nova_Carter_ROS/chassis_link"
+    }
+  ]
+}

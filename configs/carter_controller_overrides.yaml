@@ -1,0 +1,39 @@
+# Project-owned Carter controller profile; external workspace is unchanged.
+# Standard Nav2 RPP replaces the unstable short-route DWB profile.
+# Keep the existing goal checker (0.05 m / 0.15 rad) and agent deadlines.
+controller_server:
+  ros__parameters:
+    FollowPath.plugin: "nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController"
+    FollowPath.desired_linear_vel: 0.3
+    FollowPath.lookahead_dist: 0.4
+    FollowPath.use_velocity_scaled_lookahead_dist: false
+    FollowPath.use_rotate_to_heading: true
+    FollowPath.rotate_to_heading_angular_vel: 0.4
+    FollowPath.max_angular_accel: 3.2
+    FollowPath.allow_reversing: false
+    FollowPath.stateful: true
+bt_navigator:
+  ros__parameters:
+    default_nav_to_pose_bt_xml: "/opt/ros/jazzy/share/nav2_bt_navigator/behavior_trees/navigate_w_recovery_and_replanning_only_if_path_becomes_invalid.xml"
+# Keep controller pose and stamped plan goal in the same frame. Nav2 1.3.12
+# otherwise checks a historical map->odom goal against the current controller pose.
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      global_frame: map
+
+# Keep planner fallback within the independent arrival contract (0.15 m).
+# Navfn searches a square: sqrt(2)*0.05 m + 0.05 m goal-checker budget.
+# This does not guarantee arrival after pose drift; do not widen
+# the Agent acceptance threshold when Navfn substitutes an occupied goal.
+planner_server:
+  ros__parameters:
+    GridBased.tolerance: 0.05
+
+# Do not erase sensed obstacles inside the padded global planning footprint.
+# Real scan raytracing remains enabled; footprint and inflation margins unchanged.
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      obstacle_layer.footprint_clearing_enabled: false
+      obstacle_layer.scan.topic: "/scan_external"

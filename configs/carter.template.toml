@@ -1,0 +1,27 @@
+# NOT READY TO EXECUTE: confirm domain/endpoint and register a reachable goal first.
+# Carter is the user's verified Nav2 baseline. navi is only verified for basic motion.
+# Confirmed source scene: /home/nvidia/Documents/IsaacData/JenAI.usd
+# Startup and local configuration provenance: docs/carter-navigation.md
+environment = "sim"
+backend = "nav2"
+domain_id = 42 # Candidate isolation domain; verify against the running Carter scene.
+action = "/navigate_to_pose"
+path_action = "/compute_path_to_pose"
+diagnostic_timeout_s = 3.0 # Verify live graph; not yet observed by this project.
+frame = "map"
+base_frame = "base_link"
+odom_topic = "/chassis/odom" # From the existing locally modified Carter params.
+
+# Proposed development limits, not approved experimental thresholds.
+task_timeout_s = 120.0
+verification_timeout_s = 5.0
+position_tolerance_m = 0.15
+yaw_tolerance_rad = 0.2
+stop_speed_mps = 0.02
+stop_angular_rad_s = 0.03
+stop_hold_s = 0.5
+observation_max_age_s = 1.0
+clock_skew_tolerance_s = 0.05
+
+# Intentionally empty: do not copy synthetic demo_a coordinates into a real map.
+[goals]

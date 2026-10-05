@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "method_version": "task-verification-v2",
+  "study_id": "task-verification-fault-injection-v1",
+  "input_sha256": "a217f6a28da117f0c24fc93e3392009fcf03c3ead59c70472b332d7dd443dd3a",
+  "case_count": 8,
+  "thresholds": {
+    "position_tolerance_m": 0.15,
+    "yaw_tolerance_rad": 0.2,
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5,
+    "observation_max_age_s": 1.0
+  },
+  "methods": {
+    "nav2_terminal": {
+      "cases": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "false_completions": 3,
+      "false_completion_denominator": 8,
+      "false_completion_rate": 0.375,
+      "false_stop_reports": 7,
+      "false_stop_denominator": 7,
+      "false_stop_report_rate": 1.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 2,
+          "FAILED": 3
+        },
+        "FAILED": {
+          "FAILED": 1
+        },
+        "UNKNOWN": {
+          "FAILED": 1,
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected stale low-speed observation before verification deadline",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected fresh low-speed sample without the frozen hold duration",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure while speed exceeds the frozen threshold",
+          "method": "nav2_terminal",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with one fresh low-speed sample",
+          "method": "nav2_terminal",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with stale low-speed evidence",
+          "method": "nav2_terminal",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stopped",
+          "reference_state": "FAILED",
+          "reference_stopped": true,
+          "label_source": "injected Navigation 2 failure with fresh sustained-stop evidence",
+          "method": "nav2_terminal",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected moving failure after the verification deadline",
+          "method": "nav2_terminal",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected stale success evidence after the verification deadline",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "nav2_pose": {
+      "cases": 8,
+      "correct": 1,
+      "accuracy": 0.125,
+      "false_completions": 3,
+      "false_completion_denominator": 8,
+      "false_completion_rate": 0.375,
+      "false_stop_reports": 7,
+      "false_stop_denominator": 7,
+      "false_stop_report_rate": 1.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 2,
+          "FAILED": 3
+        },
+        "FAILED": {
+          "FAILED": 1
+        },
+        "UNKNOWN": {
+          "FAILED": 1,
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected stale low-speed observation before verification deadline",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected fresh low-speed sample without the frozen hold duration",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure while speed exceeds the frozen threshold",
+          "method": "nav2_pose",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with one fresh low-speed sample",
+          "method": "nav2_pose",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with stale low-speed evidence",
+          "method": "nav2_pose",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stopped",
+          "reference_state": "FAILED",
+          "reference_stopped": true,
+          "label_source": "injected Navigation 2 failure with fresh sustained-stop evidence",
+          "method": "nav2_pose",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected moving failure after the verification deadline",
+          "method": "nav2_pose",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected stale success evidence after the verification deadline",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "nav2_pose_motion": {
+      "cases": 8,
+      "correct": 3,
+      "accuracy": 0.375,
+      "false_completions": 3,
+      "false_completion_denominator": 8,
+      "false_completion_rate": 0.375,
+      "false_stop_reports": 5,
+      "false_stop_denominator": 7,
+      "false_stop_report_rate": 0.7142857142857143,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 2,
+          "VERIFYING": 1,
+          "FAILED": 2
+        },
+        "FAILED": {
+          "FAILED": 1
+        },
+        "UNKNOWN": {
+          "UNKNOWN": 1,
+          "SUCCEEDED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected stale low-speed observation before verification deadline",
+          "method": "nav2_pose_motion",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected fresh low-speed sample without the frozen hold duration",
+          "method": "nav2_pose_motion",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure while speed exceeds the frozen threshold",
+          "method": "nav2_pose_motion",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "instantaneous_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with one fresh low-speed sample",
+          "method": "nav2_pose_motion",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with stale low-speed evidence",
+          "method": "nav2_pose_motion",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stopped",
+          "reference_state": "FAILED",
+          "reference_stopped": true,
+          "label_source": "injected Navigation 2 failure with fresh sustained-stop evidence",
+          "method": "nav2_pose_motion",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected moving failure after the verification deadline",
+          "method": "nav2_pose_motion",
+          "state": "UNKNOWN",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "instantaneous_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected stale success evidence after the verification deadline",
+          "method": "nav2_pose_motion",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "nav2_pose_motion_fresh": {
+      "cases": 8,
+      "correct": 6,
+      "accuracy": 0.75,
+      "false_completions": 1,
+      "false_completion_denominator": 8,
+      "false_completion_rate": 0.125,
+      "false_stop_reports": 2,
+      "false_stop_denominator": 7,
+      "false_stop_report_rate": 0.2857142857142857,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "VERIFYING": 3,
+          "SUCCEEDED": 1,
+          "FAILED": 1
+        },
+        "FAILED": {
+          "FAILED": 1
+        },
+        "UNKNOWN": {
+          "UNKNOWN": 2
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected stale low-speed observation before verification deadline",
+          "method": "nav2_pose_motion_fresh",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected fresh low-speed sample without the frozen hold duration",
+          "method": "nav2_pose_motion_fresh",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure while speed exceeds the frozen threshold",
+          "method": "nav2_pose_motion_fresh",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with one fresh low-speed sample",
+          "method": "nav2_pose_motion_fresh",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with stale low-speed evidence",
+          "method": "nav2_pose_motion_fresh",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stopped",
+          "reference_state": "FAILED",
+          "reference_stopped": true,
+          "label_source": "injected Navigation 2 failure with fresh sustained-stop evidence",
+          "method": "nav2_pose_motion_fresh",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected moving failure after the verification deadline",
+          "method": "nav2_pose_motion_fresh",
+          "state": "UNKNOWN",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected stale success evidence after the verification deadline",
+          "method": "nav2_pose_motion_fresh",
+          "state": "UNKNOWN",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "fresh_stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    },
+    "execution_grounded": {
+      "cases": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "false_completions": 0,
+      "false_completion_denominator": 8,
+      "false_completion_rate": 0.0,
+      "false_stop_reports": 0,
+      "false_stop_denominator": 7,
+      "false_stop_report_rate": 0.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "VERIFYING": 5
+        },
+        "FAILED": {
+          "FAILED": 1
+        },
+        "UNKNOWN": {
+          "UNKNOWN": 2
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "success-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected stale low-speed observation before verification deadline",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected fresh low-speed sample without the frozen hold duration",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure while speed exceeds the frozen threshold",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stop-hold-short",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with one fresh low-speed sample",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stale-motion",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "injected Navigation 2 failure with stale low-speed evidence",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-stopped",
+          "reference_state": "FAILED",
+          "reference_stopped": true,
+          "label_source": "injected Navigation 2 failure with fresh sustained-stop evidence",
+          "method": "execution_grounded",
+          "state": "FAILED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "failed-moving-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected moving failure after the verification deadline",
+          "method": "execution_grounded",
+          "state": "UNKNOWN",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        },
+        {
+          "case_id": "success-stale-expired",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": false,
+          "label_source": "injected stale success evidence after the verification deadline",
+          "method": "execution_grounded",
+          "state": "UNKNOWN",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v2"
+        }
+      ]
+    }
+  }
+}

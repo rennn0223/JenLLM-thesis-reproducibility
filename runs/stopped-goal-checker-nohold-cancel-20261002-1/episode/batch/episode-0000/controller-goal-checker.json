@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "profile": "stopped_aligned",
+  "expected": {
+    "goal_checker_plugins": [
+      "stopped_goal_checker"
+    ],
+    "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+    "stopped_goal_checker.stateful": true,
+    "stopped_goal_checker.xy_goal_tolerance": 0.15,
+    "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+    "stopped_goal_checker.trans_stopped_velocity": 0.02,
+    "stopped_goal_checker.rot_stopped_velocity": 0.03,
+    "odom_topic": "/chassis/odom"
+  },
+  "actual": {
+    "goal_checker_plugins": [
+      "stopped_goal_checker"
+    ],
+    "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+    "stopped_goal_checker.stateful": true,
+    "stopped_goal_checker.xy_goal_tolerance": 0.15,
+    "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+    "stopped_goal_checker.trans_stopped_velocity": 0.02,
+    "stopped_goal_checker.rot_stopped_velocity": 0.03,
+    "odom_topic": "/chassis/odom"
+  },
+  "matched": true,
+  "commands": [
+    {
+      "parameter": "goal_checker_plugins",
+      "exit_code": 0,
+      "stdout": "['stopped_goal_checker']",
+      "stderr": "[WARN] [1790936976.807684410] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936976.807708154] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.\n[WARN] [1790936977.644688708] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936977.644710948] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "stopped_goal_checker.plugin",
+      "exit_code": 0,
+      "stdout": "nav2_controller::StoppedGoalChecker",
+      "stderr": "[WARN] [1790936978.562159960] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936978.562173640] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "stopped_goal_checker.stateful",
+      "exit_code": 0,
+      "stdout": "True",
+      "stderr": "[WARN] [1790936979.517386277] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936979.517404213] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "stopped_goal_checker.xy_goal_tolerance",
+      "exit_code": 0,
+      "stdout": "0.15",
+      "stderr": "[WARN] [1790936980.460417802] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936980.460452922] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "stopped_goal_checker.yaw_goal_tolerance",
+      "exit_code": 0,
+      "stdout": "0.2",
+      "stderr": "[WARN] [1790936982.404509044] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936982.404532132] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "stopped_goal_checker.trans_stopped_velocity",
+      "exit_code": 0,
+      "stdout": "0.02",
+      "stderr": "[WARN] [1790936985.412160937] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936985.412179497] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "stopped_goal_checker.rot_stopped_velocity",
+      "exit_code": 0,
+      "stdout": "0.03",
+      "stderr": "[WARN] [1790936988.436408354] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936988.436427010] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    },
+    {
+      "parameter": "odom_topic",
+      "exit_code": 0,
+      "stdout": "/chassis/odom",
+      "stderr": "[WARN] [1790936991.435067735] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.\n[WARN] [1790936991.435080839] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored."
+    }
+  ]
+}

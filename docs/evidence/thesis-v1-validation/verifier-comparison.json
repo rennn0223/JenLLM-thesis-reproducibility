@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "method_version": "task-verification-v1",
+  "study_id": "task-verification-live-transition-v1",
+  "input_sha256": "c90d9f8e93f8a060846adb6facd8a60d0c1dfae8f27305fbfddd0cbefee5485e",
+  "case_count": 8,
+  "thresholds": {
+    "position_tolerance_m": 0.15,
+    "yaw_tolerance_rad": 0.2,
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5,
+    "observation_max_age_s": 1.0
+  },
+  "methods": {
+    "nav2_terminal": {
+      "cases": 8,
+      "correct": 3,
+      "accuracy": 0.375,
+      "false_completions": 4,
+      "false_completion_denominator": 6,
+      "false_completion_rate": 0.6666666666666666,
+      "false_stop_reports": 4,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 1.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 3,
+          "CANCELED": 1
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 2
+        },
+        "UNKNOWN": {
+          "SUCCEEDED": 1
+        },
+        "CANCELED": {
+          "CANCELED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "nominal-1-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-01/batch/runs/6d4ebd9b7a67442e905e0fa7ffa17661/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-1-final",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-01/batch/runs/6d4ebd9b7a67442e905e0fa7ffa17661/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-2-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-02/batch/runs/b94325363f10474cab7bf11c34aff009/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-2-final",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-02/batch/runs/b94325363f10474cab7bf11c34aff009/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-3-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-3-final",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "nav2_terminal",
+          "state": "SUCCEEDED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "cancel-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl: Nav2 canceled result while odometry remained above stop thresholds",
+          "method": "nav2_terminal",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "cancel-final",
+          "reference_state": "CANCELED",
+          "reference_stopped": true,
+          "label_source": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl: final low-speed hold and mission result reviewed",
+          "method": "nav2_terminal",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        }
+      ]
+    },
+    "nav2_pose": {
+      "cases": 8,
+      "correct": 4,
+      "accuracy": 0.5,
+      "false_completions": 3,
+      "false_completion_denominator": 6,
+      "false_completion_rate": 0.5,
+      "false_stop_reports": 4,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 1.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "SUCCEEDED": 3,
+          "CANCELED": 1
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 2
+        },
+        "UNKNOWN": {
+          "UNKNOWN": 1
+        },
+        "CANCELED": {
+          "CANCELED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "nominal-1-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-01/batch/runs/6d4ebd9b7a67442e905e0fa7ffa17661/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-1-final",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-01/batch/runs/6d4ebd9b7a67442e905e0fa7ffa17661/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-2-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-02/batch/runs/b94325363f10474cab7bf11c34aff009/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-2-final",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-02/batch/runs/b94325363f10474cab7bf11c34aff009/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-3-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "nav2_pose",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-3-final",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "nav2_pose",
+          "state": "UNKNOWN",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [
+            "arrival_not_verified"
+          ],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "cancel-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl: Nav2 canceled result while odometry remained above stop thresholds",
+          "method": "nav2_pose",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "cancel-final",
+          "reference_state": "CANCELED",
+          "reference_stopped": true,
+          "label_source": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl: final low-speed hold and mission result reviewed",
+          "method": "nav2_pose",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        }
+      ]
+    },
+    "execution_grounded": {
+      "cases": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "false_completions": 0,
+      "false_completion_denominator": 6,
+      "false_completion_rate": 0.0,
+      "false_stop_reports": 0,
+      "false_stop_denominator": 4,
+      "false_stop_report_rate": 0.0,
+      "confusion_matrix": {
+        "VERIFYING": {
+          "VERIFYING": 4
+        },
+        "SUCCEEDED": {
+          "SUCCEEDED": 2
+        },
+        "UNKNOWN": {
+          "UNKNOWN": 1
+        },
+        "CANCELED": {
+          "CANCELED": 1
+        }
+      },
+      "decisions": [
+        {
+          "case_id": "nominal-1-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-01/batch/runs/6d4ebd9b7a67442e905e0fa7ffa17661/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-1-final",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-01/batch/runs/6d4ebd9b7a67442e905e0fa7ffa17661/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "execution_grounded",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-2-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-02/batch/runs/b94325363f10474cab7bf11c34aff009/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-2-final",
+          "reference_state": "SUCCEEDED",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-02/batch/runs/b94325363f10474cab7bf11c34aff009/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "execution_grounded",
+          "state": "SUCCEEDED",
+          "arrival_verified": true,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-3-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb/events.jsonl: first task_verification_observation; operator-reviewed temporal label",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": true,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "nominal-3-final",
+          "reference_state": "UNKNOWN",
+          "reference_stopped": true,
+          "label_source": "runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb/events.jsonl: final task_verification_observation; mission result and odometry reviewed",
+          "method": "execution_grounded",
+          "state": "UNKNOWN",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [
+            "arrival_not_verified"
+          ],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "cancel-terminal-moving",
+          "reference_state": "VERIFYING",
+          "reference_stopped": false,
+          "label_source": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl: Nav2 canceled result while odometry remained above stop thresholds",
+          "method": "execution_grounded",
+          "state": "VERIFYING",
+          "arrival_verified": false,
+          "stop_verified": false,
+          "reasons": [
+            "stop_not_verified"
+          ],
+          "method_version": "task-verification-v1"
+        },
+        {
+          "case_id": "cancel-final",
+          "reference_state": "CANCELED",
+          "reference_stopped": true,
+          "label_source": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl: final low-speed hold and mission result reviewed",
+          "method": "execution_grounded",
+          "state": "CANCELED",
+          "arrival_verified": false,
+          "stop_verified": true,
+          "reasons": [],
+          "method_version": "task-verification-v1"
+        }
+      ]
+    }
+  }
+}

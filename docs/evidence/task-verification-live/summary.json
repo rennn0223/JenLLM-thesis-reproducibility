@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "method_version": "task-verification-v1",
+  "date": "2026-10-01",
+  "backend": "nav2",
+  "vehicle": "Nova Carter",
+  "scene": "/home/nvidia/Documents/IsaacData/JenAI.usd",
+  "normal": {
+    "run_id": "83890cf0dc164e32a2e04f1ad9d2ae53",
+    "state": "SUCCEEDED",
+    "autonomous_success": true,
+    "stop_verified": true,
+    "elapsed_s": 41.808968933997676,
+    "attempts": 1,
+    "verification_states": ["VERIFYING", "VERIFYING", "VERIFYING", "SUCCEEDED"],
+    "final_distance_m": 0.03860209387105917,
+    "final_yaw_error_rad": 0.07315559948738871,
+    "final_linear_mps": 0.0005336659748612562,
+    "final_angular_rad_s": 0.000028027381631545722,
+    "final_stop_held_s": 0.5342776840552688
+  },
+  "cancel_before_fix": {
+    "run_id": "387cc93574184803a1bf8b6688bf7eee",
+    "state": "CANCELED",
+    "stop_verified": true,
+    "cancel_requested_events": 12,
+    "finding": "Repeated supervisor calls produced duplicate local cancel_requested events; ROS cancel dispatch remained idempotent."
+  },
+  "cancel_after_fix": {
+    "run_id": "d48f290dfb16461f9754853a3a7ffc3c",
+    "state": "CANCELED",
+    "autonomous_success": false,
+    "stop_verified": true,
+    "reason": "operator_cancel",
+    "elapsed_s": 30.5996323779691,
+    "cancel_requested_events": 1,
+    "verification_states": ["CANCEL_REQUESTED", "VERIFYING", "CANCELED"],
+    "cancel_to_ros_result_s": 0.024891,
+    "cancel_to_stop_verified_s": 0.908493,
+    "final_linear_mps": 0.0006218262423411294,
+    "final_angular_rad_s": 0.00027833550120703876,
+    "final_stop_held_s": 0.5438333998899907
+  },
+  "development_checks": {
+    "pytest_passed": 130,
+    "ruff": "passed",
+    "document_links": "passed"
+  },
+  "scope": "Two live engineering cases plus one retained pre-fix counterexample; not a formal reliability study or statistical comparison."
+}

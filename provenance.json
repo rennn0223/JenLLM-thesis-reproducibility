@@ -1,0 +1,1108 @@
+{
+  "schema_version": 1,
+  "release": "thesis-repro-v1.0.0",
+  "export_date": "2026-10-05",
+  "source_baseline_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+  "thesis_artifacts_included": false,
+  "code_changed_from_baseline": false,
+  "copied_file_count": 218,
+  "live_reference_file_count": 24,
+  "files": [
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "458802cb9f21a73909a18eab6d589a0c591d48b5ee2fa88742817aeb519f0b23"
+    },
+    {
+      "path": "configs/ackermann-real.template.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "79d8c0a425030446849caf2d1446b5f1f2d8fbcfc814fb145b457ff79a83f67e"
+    },
+    {
+      "path": "configs/carter.template.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "fde88a81ab7ac0e02402573c0faed38ed3768dbb090ab13871752415cd7ab889"
+    },
+    {
+      "path": "configs/carter.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "196e10745b50aa4cc5e48b5c45bef6d4ec99222cfeaf0f99a08f7951c058399f"
+    },
+    {
+      "path": "configs/carter_controller_overrides.yaml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "28459884707bab4a2694f26764597c3d3aa4ea1967936c9144dce8f3c1e953cb"
+    },
+    {
+      "path": "configs/carter_goal_checker_simple.yaml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "413f3692761dc2faf7da4986a8b30decee45cf105a0abf24160b3472dd10a2c6"
+    },
+    {
+      "path": "configs/carter_goal_checker_stopped_aligned.yaml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "5acbb4caf6028561454592f5bcccaf1f1566179670ad9228e653c16b4e467d9e"
+    },
+    {
+      "path": "configs/carter_scan_filter.yaml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "64dc06c8e6b2426a700a29afa350b4fe004ce0834e5f4229bf16ddd64645c482"
+    },
+    {
+      "path": "configs/demo-offset.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "80acccc9a0ed4b2975e4b4acb2b8c8773c360ff8c6e7a565b1af6a2895c095cd"
+    },
+    {
+      "path": "configs/demo-stopped-goal-checker.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "05dc451fa039bbe234f868001d049526f3db2c884742b915169543f5d289d30a"
+    },
+    {
+      "path": "configs/demo-turnaround.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "9e540361a619678cdc0548dc1585638dc6b5d5ef1b20e2d196b4fc3582d00f4b"
+    },
+    {
+      "path": "configs/demo.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "174f3fa83880f4aec38c82864c8e4c2e13f5ea964845625664faa601d7ebb8cf"
+    },
+    {
+      "path": "configs/maps/pilot.png",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "52013547d8fee37b7922b35846eb1f60866a5017df7bf309f6f89d6b4b3fe954"
+    },
+    {
+      "path": "configs/maps/pilot.yaml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "f6c4014ec80a95640dd09018c9cb94ae303f20f70fc9f574be5d1e456311ac9d"
+    },
+    {
+      "path": "configs/maps/provenance.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3beb1f76dfeafe62b2dfeae6d7d0aa4482b9e95ca5feeee9d7b118a5478b6569"
+    },
+    {
+      "path": "configs/mock.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "8a1ef20de53ed0ba6edc9688c165612d7631907dcb6850c891dfd8d3256f1fba"
+    },
+    {
+      "path": "configs/model.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "6f04500dd864c61ffd90a57ef1640f47b9460d8e1435916c785d6db8f755e6f7"
+    },
+    {
+      "path": "configs/network/probe-client.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "24f880fe9722ba799cee01970842f5e9d16590a0b2d83e458e63b5da96bb05bc"
+    },
+    {
+      "path": "configs/network/probe-server.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ec3826bba5a6e12bdf3decafc844000c75b8dda4b9a6e97fd7bb6df674055886"
+    },
+    {
+      "path": "configs/pilot.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "527bccfdbcaf4bb098c9bc4afd473bfe2df269a8b5b739fef412d8e4c78aaf0e"
+    },
+    {
+      "path": "configs/pilot_nav2.yaml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0ea4ce5f604c7e12079b8200484addcd0ae9251b0410638de5acd348fefddeef"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/adjudication-packet.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "4713ad8dfb51e268d7848bb02c1165f020550b4005e0df21fdc9a19972b3e8a4"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/annotation.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "9861fed64f3f57885ccb1370a11fb55fd885aaa83bad8a03e13de463083a93af"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/author-output.txt",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b8a143a3e1c49dbe9a45f587fdbdf9e90c8dbc8da5414336f0e93598c9c3307a"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/author.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c2b44717f5893c3edb2401eaa1b511d1ddf74a58b0ab09af8d324d03b7b92cbc"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/SHA256SUMS",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ee7e8857b1414168f62df1c48a4a66f8aedd3f62ea4a1c1c53e57a13bb32b26b"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "142e4c4728a59dde695579d60ad795ee4823b136022fac93d859d93da8ac6c2e"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/llm_usage.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "1b307358ddcc71088033681524e46073ea56fe38077da955089725ff3f035382"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "198104ab70313f2224cd2196c48219e425d4257771e97514155930fe32c7f4a7"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/model.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "dcaeb1130d60da1afb6da50d74c10ea8365565d53fe6de4d08447c8db213aabe"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c29b4ed64fa7aabdbf4dd374db699c9a88d6be782d5d3badcffc6b9e3eb05725"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/evaluation/shared-guard-analysis.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "7a050230c98f74db5e2e9d8123183c6697c420638845345c2b6aa8aa369bd11e"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/frozen/SHA256SUMS",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "27129260139fd95e957cd783000c6f7e799bf8072c7728548a7fa144f9d1ff8e"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/frozen/annotation.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "dccc54e2eb58aec00f248e0a2338b4616c45ada2cf02be57180a5ec07bf78293"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/frozen/cases.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0b3819943ee7d399b979a9618ddf95dd6215e3aeb46ddb8ff43c2b3b5b43b975"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/frozen/dataset-manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "7ad6332867abe2f8030301559f5d53a4d998739eda6d310b5eba28ac1ae78305"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/intake-report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "9e71371e67a0fff60fbf4229d058440e10ba67284b058da9b58e2743a388cf83"
+    },
+    {
+      "path": "docs/evidence/skill-selection-heldout-v1/perplexity-annotation-raw.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0aedecf14efc287e478e604d82d33a1139de90df1c414445348c545525b8fbbc"
+    },
+    {
+      "path": "docs/evidence/stopped-goal-checker-nohold-v1/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c4935ad4845fd578acdc30ecaad04ca8478ad021b9c11cdd7171db5f66efb19c"
+    },
+    {
+      "path": "docs/evidence/stopped-goal-checker-online-v1/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2bdafc8be3e4275a5368d5ffbfc5d5b54db229f916e4a79c445673de90945228"
+    },
+    {
+      "path": "docs/evidence/task-verification-ablation-v2/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "5bb65d8984bda41207720c9ddb59cced9e9cb074220de7769c39598478f0728e"
+    },
+    {
+      "path": "docs/evidence/task-verification-fault-injection-v1/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b81328f3c2b54a3392ecca8aea3987c6fae484997f38bb98b882a795bac97e92"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/RAW_SHA256SUMS",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0051566db83602698e2cf809d169b0fccaace381a335354fae3604a26e59438b"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/SHA256SUMS",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "575e623ba31c96c4350b5b8212a9f8981875d162d3518ae7e7505281d02f35f2"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/cancel-fixed/demo-result.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a0b4a927568db5bbf3f6feb5470f0cf4541afbcf437ceef7d1a4c7434e3b087b"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/cancel-fixed/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a20b42870f19417fc43ef0b90b62c31a406bec80cdd3b11a15c5b9d50c07e2e1"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/cancel-fixed/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "65aa3c9606792cffbcb4ab343c4fb11826ab5c8148d0f2482fbc43a6c7ba5f7a"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/cancel-fixed/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3d3f249ed9ca2c5ffff38c17812c7fbfea0487cd84d797a0892cd34098270906"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/cancel-prefix/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "00847f6a71f16603849d6e1cc2a3a7622bde28d67b6e9eb22595fec33293ab49"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/normal/demo-result.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "fe63ee56ed7067b55c40a0f865fb2574703747f8fcbcbfacf746ea43302234d8"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/normal/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "9be3485db3874b522a360a899628ca3dec2860759cbd64eedbebf38d6103353b"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/normal/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2b01ad2089bea763426daf36a60fe83c07fc0bcb852d5df1824e18671bdea4c1"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/normal/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "da73f32ea310e5e90e6725cfeaeedfe66dceca9bc8747c5a12d0187d9f44976e"
+    },
+    {
+      "path": "docs/evidence/task-verification-live/summary.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "d5cd236974f713da8f03ecf1f57aeb8a5474d36f02ed14a21b2fe50dd6eda229"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-cancel-repeats/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "6b2c9c26f92dac55b66bc557032d4a84a82b93f2900b428add02712dc6253213"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-cancel-repeats/run-1-motion.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a65d64be10b184a5a42f45961a26ed10b278979ecad48b48d1ef928347b974a5"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-cancel-repeats/run-2-motion.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "cad8229646166aff680ca9517fe3b76ff97e72131b7baf3898067e3f8e2b5ae4"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-cancel-repeats/run-3-motion.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "5a8d3e6bf2c5fe3a82dc8372b1a9051159ca601e0f64b9c1e311b78918156870"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-repeats/physics-position-reference.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "66aee184e45e60fc9d52048804f38006d383c0c8ccb68aa5df6734638569272e"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-repeats/report.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "30a07d2bbc8dfedfa4248afe958cb4cdfe2d410fd223f4379d89fd87f0088d05"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-repeats/run-1.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "8d7188315defa2bf7570695943f15b67f625ef605c0476c822bc00808127d197"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-repeats/run-2.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2e3ea0c104e7e1c1272a8b9be9c44fe701fc5acea2ade6645daefac9785928d6"
+    },
+    {
+      "path": "docs/evidence/task-verification-v2-repeats/run-3.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "7681b5774fc4f017eb5c21d98bbf23b62885849d1ee65319817d338214101230"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/SHA256SUMS",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b36b13a145327915d041b701cbd7f4d52e007d70c3295cc55d1406c3dc2d4325"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/agent-arrival/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c1f3006606f8a5d883e3d395147c37cf5c9ca2e9e81ff3c19c18f72393cc854b"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/agent-arrival/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c7ca2d6f478325dffdda5d5a3cf6b672930378ed8e58c19d3c88c5dddd280109"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/agent-arrival/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "4f02caacd72853505504376509002e362b6070b9ed04125511f5519731d120c8"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/agent-cancel/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c8175db1f935d6396e4f64aea35a5d1014d434158aff435f003e3e8fcb5e2f66"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/agent-cancel/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2241c01d0e3668255629ce522683633d6d13e270eef99304f4c7af1654ff876c"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/agent-cancel/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ca30b5d4db9297b8bacab4f62fe4ef60c6125fb7b579dde50b88e1c00c0e4994"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/arrival-status-verification.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "1440dd81f778e5bc223020dc00d9e793785fddc848dd2d4b6c9ee022411582bb"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/cancel-verification.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "fe6af428d9ecc1836754495f2f17d0381b29721bcb578392eed1889ea6c77df5"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-1/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "5056e37a87315cdf2a65a73a7ca272ca678f54cd2befdb2be99525c5876dd2b9"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-1/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "e026e6eea1752c97c90d6c48de68cf93ec40b331c57b2cbae2f5ae519ae65bf7"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-1/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "f5e23e3115fee5f128ca6920691fe30e3d6644ebc2a280456017672e25cfebfd"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-2/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "d57ef9b3cd356753ad86a9b8d1140db46b3a4c5daede57fe031878b2fb876002"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-2/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "26b98b14d034f5df6c3d59a8ee23021b70c3082de1b332a9235056dd933e39f7"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-2/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a4402a00e2ba38bc9cdf9b087185c3866a96997c0743287108ccd2321dd6c82e"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-3/manifest.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c085acb43c735de714c36786c2379cabc99c07804780c11a6be8c1dcd0728afe"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-3/mission-evaluation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "62d1a31d01ae35b94ba0326e14e6523dabf57487cda26952b84371929498d36f"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/nominal-3/selected-events.jsonl",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3037fb9864223cf95f72480421df8cd5c3a61138fb26daf5b05bb256f4805caa"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/physics-motion-reference.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "f82a561b5eaf2e9c1deed0870a9b5cf8a5ada8c64cce56f0068e758127542d12"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/stopped-simulation-reconciliation.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "8598b67c6b35912a4b6e59f66c85dd520b85d321180cb6beda4415da2c55613c"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/verifier-ablation-v2.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "19174cb5f386f43b5a01eb9118e9193687d0ef6899a71502cdda765cb78153a4"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/verifier-cases.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c90d9f8e93f8a060846adb6facd8a60d0c1dfae8f27305fbfddd0cbefee5485e"
+    },
+    {
+      "path": "docs/evidence/thesis-v1-validation/verifier-comparison.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "864918cbaa424bbf87f50caa51f52b1a5c6155d6b77f1fab4e108fe4488e4afe"
+    },
+    {
+      "path": "experiments/pilot/nominal.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2c6512b8e37e0b07ee4efd38acd12b8a214af843849c7e299cd915913a2a7c58"
+    },
+    {
+      "path": "experiments/pilot/persistent.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b38540ba1b176d48caa55913957709f52dffcbeec0f424c6ef290e061885ff60"
+    },
+    {
+      "path": "experiments/pilot/temporary.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "afac041445d14f9ace86cc68c92bbad5decce50e7619bde33aa78977701824c3"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/README.md",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2dc2068fe46741076d47e5241a14f1104982f25909258cbc28344349a8dc6878"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/annotation-template.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "101fca8ef64396ae4733273f0f6e4d32f67006beb7044037051b16875cfdf557"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/author-packet.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "cdf3b3d1dfd81a8bbdc23b7adda1fd7be0b431c57809b015824ec4208e5ad8af"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/author-template.csv",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "d003b31d98b902f82d3d0376600e78c2effc5a389b35d5e475ed447aae82527a"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/dataset-manifest-template.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0107ce36adc86051dc24a545b3b4db90e13fa723cc702acb4bbc9b9f5c7f4c04"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/generator-prompt.md",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ec1be1ade6a0f8280cbfaf67d5351c55d39be88d04dc178cdefdbefcf4f74c9f"
+    },
+    {
+      "path": "experiments/skill-selection-heldout-v1/scenario-cards.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "6b5e2aa04813862147822d4c76dbe1fbe1f878e82deaca90759695179ff5d2bc"
+    },
+    {
+      "path": "experiments/skill-selection-v1/cases.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "4812c1560bec6f82c30b8e2d304eb9c57077298b870d2d620f150e32eae1ca53"
+    },
+    {
+      "path": "experiments/task-verification-ablation-v2/README.md",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3fe860e9b3a744f3975452768cfad553c0003f80a1d5d7bd80ac18370e9e285d"
+    },
+    {
+      "path": "experiments/task-verification-ablation-v2/contract-cases.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "df94993dd9ee7b24d438252c89c30cc5f87efca022ad48aded590025af6ff58b"
+    },
+    {
+      "path": "experiments/task-verification-fault-injection-v1/README.md",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0e6ebe78d2abfd7c16b267eaff83ae975c599ffad0f583aecfcbb34f62ab6c89"
+    },
+    {
+      "path": "experiments/task-verification-fault-injection-v1/cases.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a217f6a28da117f0c24fc93e3392009fcf03c3ead59c70472b332d7dd443dd3a"
+    },
+    {
+      "path": "experiments/task-verification-live-v1/cases.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c90d9f8e93f8a060846adb6facd8a60d0c1dfae8f27305fbfddd0cbefee5485e"
+    },
+    {
+      "path": "licenses/AutoCtrl-Apache-2.0.txt",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "missions/carter.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "028893d8269af0daebde832c820576e1faaf6adf13bc9f4dd08d1b95306b80a6"
+    },
+    {
+      "path": "missions/demo.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "d008406868c23b49719dd5288ca5293ad804d1cf95077207ac04e4392e3dca1d"
+    },
+    {
+      "path": "missions/minimal-demo.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "f8ba3f36a1d45af3d1e040a744c3bd7c584768e594abd3613bce52deea70afc0"
+    },
+    {
+      "path": "missions/pilot-wait.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "90fac7a0cd8f6fd3338eb3d74203a63896cc2a1ebefa6c37a0627e5206336a73"
+    },
+    {
+      "path": "missions/pilot.json",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "733727df6bf3eae3891a90158b6559ca48cbd7291252eacc5924c6371b43c130"
+    },
+    {
+      "path": "pyproject.toml",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "69b928d52052c30ef4e62d009ad63e4bfac0276a175d60d6bd9b07865ba66df2"
+    },
+    {
+      "path": "scripts/analyze_physics_pose_reference.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "aee8c23d081e052570fee8a59ba3117133fdb71da51d99532eb8203c88677e36"
+    },
+    {
+      "path": "scripts/analyze_physics_position_reference.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "076c59203f6bf2ca2247681b3428917b88a736d9e5a5b5e836903e009159a39b"
+    },
+    {
+      "path": "scripts/analyze_physics_reference.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "e57366be72a23a43eda326c743aa060b0a38bac081261493ac0031dd3f1da184"
+    },
+    {
+      "path": "scripts/analyze_recovery_timing.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b1091c648c63807156b32dde6b18f1064439b288cb4770de37b8f67d76064f34"
+    },
+    {
+      "path": "scripts/analyze_skill_guard.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a5384c5bf8ad249af862b62e2fb71420328673b650ee89b444577c830f5aea08"
+    },
+    {
+      "path": "scripts/analyze_terminal_confirmation_latency.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "17e81a38deb6626960afea567e306c7ba8337e9706fa0146e93b82ba6c8202d4"
+    },
+    {
+      "path": "scripts/carter_nav2.launch.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "7ac36de087986cc6590814f390afe268681c6f015c622f41b6a28be516ec9602"
+    },
+    {
+      "path": "scripts/check_gpu.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0b28b8025db0629d8caf206b469c61096034d8b2e8cbd9f681c1715a4972927a"
+    },
+    {
+      "path": "scripts/check_model.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "e74f6bd95e1536758191b2b8704b434b7504b4bb54147eacfaad47d20377da9f"
+    },
+    {
+      "path": "scripts/check_project.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c4adebae7f778e56bfc0574b4ae89df8ca5efd69923344528898ec5d6a0b9567"
+    },
+    {
+      "path": "scripts/demo_control.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "883d535530ecca7c3501c050cdcdcede25774883f60d2578766f51a0ee69d9ac"
+    },
+    {
+      "path": "scripts/observe_pilot.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "8e38b98e9cb912f0eb4dd7b29f3a1eddf1a2bed63931f18882b1df53cb8642ed"
+    },
+    {
+      "path": "scripts/pilot_nav2.launch.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a1fd2495dd35767909aebe0e0ac3de8fb851b91eb7bb0a106aa778ad7e04d297"
+    },
+    {
+      "path": "scripts/pilot_scene.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "18f3205a62f34167a817eae58b784cb887082637d0da999d9abb9bcdad96cfea"
+    },
+    {
+      "path": "scripts/plan_experiments.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "be847fdff243b776a0259ebb67afba7534e9cf9318ece25b67d606c8b3a2fd5b"
+    },
+    {
+      "path": "scripts/plan_physical_pilot.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "bf1e0ae03ed0cef14e9bd14ab9994b348204b3acc95465d75d842ed2b1db0e5f"
+    },
+    {
+      "path": "scripts/prepare_laser_overlay.sh",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "d24d4187e783ea9278622950ce626e069c8fbfed9d318aedf6f8deee8e5814e9"
+    },
+    {
+      "path": "scripts/probe_ros_link.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "94d8bfe36f2b227ccdc2270b9de29509489dfdeda2c4f1789601f366cd4d92d8"
+    },
+    {
+      "path": "scripts/reconcile_carter.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "96b6e395d99a198f8740fd6ae9d8f4334fd6b519282809ac66198aebf668133e"
+    },
+    {
+      "path": "scripts/reconcile_stopped_simulation.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b885130dc9f888b9fe52599cec18cdb48ae10ebe6dc28eeeeb8f12086153c057"
+    },
+    {
+      "path": "scripts/report_physical_pilot.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "909391f8a47b0382bf63c45095ea491efeb452c92cbae5ed83cefeec8426fb35"
+    },
+    {
+      "path": "scripts/run_cancel_pilot.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0364bfa06b2bc5ad43a18d01a56458135fb4d374fef3d41cb3997598129376f9"
+    },
+    {
+      "path": "scripts/run_carter_sim.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "beff65293052703f377ab9c04bee68dd70c29a97a8927f2837b8a60294b3cf77"
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "da2f0feeca3371ae931f50643ee93649fa7a7aac7bfeab65e73df03dbe50f64c"
+    },
+    {
+      "path": "scripts/run_minimal_demo.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "1c6f77ab14c6ec1c62eef108665d556fcbd0c547e8906583bcd2e9d0f8c57b4d"
+    },
+    {
+      "path": "scripts/summarize_cancel_repeats.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "af5f3401cdf1bec1d5e03018dd55c8e8db4f3e0f90975d96c3dcda7f1b522c97"
+    },
+    {
+      "path": "scripts/summarize_live_verification.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c85ade5e1be892a0e71ff011da56d0a46e8d89a71a2ce29231fad66262cb3910"
+    },
+    {
+      "path": "scripts/summarize_stopped_goal_checker_comparison.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c34bbcee76ecad881971cad3f9d0792b3f60bb07c141ba83bcbac5171e1ad3b4"
+    },
+    {
+      "path": "scripts/summarize_verification_repeats.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2dd7038ba0cd5a4f4bd37371eac596cd5925f20e47a1d12a74bdaa762b0ac832"
+    },
+    {
+      "path": "scripts/traditional_chinese.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ab6bd5bdc5852390021bc72abee09711d9ba602fbde20e0a42b1979f415bdec4"
+    },
+    {
+      "path": "scripts/validate_carter.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ac25e9920ebbabe185755fe0691ad10d609a6428dea191908cdaa28d0425694a"
+    },
+    {
+      "path": "scripts/validate_recovery.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "e82d90f4105dc533b06c1dd8088e0e155543b2cce594b34045d7e499e1b174b4"
+    },
+    {
+      "path": "scripts/validate_task_agent.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b9989cfd0bc14b955f201096cf545ec90ddb49eb1a3dd83522f1d50509159e0d"
+    },
+    {
+      "path": "scripts/with_ros.sh",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "1302db9001d0bd6b571e8bd014588261476cd0676396ffddc929e8e8a3924075"
+    },
+    {
+      "path": "src/jenllm/__init__.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "f98fdc6664f783948b1f5ccbb00f8ae5397a8b5516797088f27c5607553d6d77"
+    },
+    {
+      "path": "src/jenllm/agent.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "4dbe3170ab7b2a41aae9ae6acd5760fd505fb9abfa4510205fe34e286e387ecb"
+    },
+    {
+      "path": "src/jenllm/cli.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b6bcb714ff77e1ba0053f9442b7588d563f8700c8e7eb3f7331362f1583c7b9c"
+    },
+    {
+      "path": "src/jenllm/config.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "7ceea139bf94ed9f50bb6072905d86bcf877352441ab7ac9a8953b4091bffa46"
+    },
+    {
+      "path": "src/jenllm/diagnosis.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "6920c2fcccb2b46c0c8708d23ad8a8a4b24947e00128e2bbfb170060edbe0e1d"
+    },
+    {
+      "path": "src/jenllm/doctor.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3ab92b4608296931c17ab982801c809607e9beef9eb082a14fc3a3a53da69976"
+    },
+    {
+      "path": "src/jenllm/evaluation.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "767ff57c83aaad367c4050cd0b43f47e1d58f0db85142bf595ce24f122fcc903"
+    },
+    {
+      "path": "src/jenllm/evidence.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "91c7ea84993e62cec320f5dbc6a64e8d98ca219a6a0cf4d53cfcd6234ca1faaf"
+    },
+    {
+      "path": "src/jenllm/execution.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0fec502b9c4a855fa9c30bbef688bef79efb170bb0d7dd3c021a12a8673cf079"
+    },
+    {
+      "path": "src/jenllm/guard_reconciliation.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "cd2b58a4ae333f1c344771f548fa0e1546cb7af249fc51b8351bdb0ca3f0c64d"
+    },
+    {
+      "path": "src/jenllm/heldout_dataset.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "cb07f1c46d07332c76af331749a96a4a5de70ec5216af06fbe29eaf0cc08ff6d"
+    },
+    {
+      "path": "src/jenllm/mission.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "46ebcfc0409a198ff30f43ce635f29e30db4cacca3e7550991590f1a202d0ddf"
+    },
+    {
+      "path": "src/jenllm/mission_spec.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3367e568140b6a06f8aad3339d6e5fc842453455dace67aea227230ee386ef6d"
+    },
+    {
+      "path": "src/jenllm/model.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "c01b7938cef97daa2cae1040bbe3b5d17371fa05197e9eaa186626487cb7f1a0"
+    },
+    {
+      "path": "src/jenllm/nav2.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0300b8f154db7f90d840d55bb5cfd11b0f9591aec66df0dc98913dd84ae76b3b"
+    },
+    {
+      "path": "src/jenllm/path_probe.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "fe55459801db1978ae73c2faca1abeae66af1040102397b46c371587d7f1d1c9"
+    },
+    {
+      "path": "src/jenllm/path_wait.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "f5e4b462d1f4b9ed41c2241b0e256dd72bb622faf128b04f3577a8c78bd2ee7f"
+    },
+    {
+      "path": "src/jenllm/pilot.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "9e5af8602b82b2ad6c1fe12fd8e82a5f7b4fadbd09230062d1cc0d9763a46d2b"
+    },
+    {
+      "path": "src/jenllm/policies.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3e531d13c87998b58b21836f90a82b42c6603d84e1e7a3c3cb10b6bc727ed67a"
+    },
+    {
+      "path": "src/jenllm/pose_reference.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "82567de2aa9e2a30662ea27b357eb2762906e7af1cfc9ce70472c3a4e31879ba"
+    },
+    {
+      "path": "src/jenllm/preflight.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "3f28570d9b32b03dd88323aac364ef3a444ef5afea597c5532945f4687d596c7"
+    },
+    {
+      "path": "src/jenllm/recording.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ad9e791c7e5e10967a2fc506f1ea25e64d90e8356e948b1aa22b484f2b484c22"
+    },
+    {
+      "path": "src/jenllm/research_cli.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ee9b0c39b5a5d13372876f17f4bb29cdc9d04298c72c57b616da3b887a17f965"
+    },
+    {
+      "path": "src/jenllm/scenarios.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b15f9a5fd8e9ea1baf0046bfd83ccb5e2ab5308f2369c2bd1b36a9eeb7e8d401"
+    },
+    {
+      "path": "src/jenllm/skill_selection.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "e6f776a28aac040c3f7539099d1041f293475dea777f6e2b04b227ab2bdbc2f2"
+    },
+    {
+      "path": "src/jenllm/skills.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "028dd109240dd8ad2611da60c7af1f901db838f5cd55ef8a85fce9aeae535013"
+    },
+    {
+      "path": "src/jenllm/task_agent.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "7c1558a4ace7e8eef5f2bfaac1a55698ae9360b07ced72c9db6a1f5865da1cfa"
+    },
+    {
+      "path": "src/jenllm/task_verification.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2f38b8943fcec09d7340c2993d14ad6b3956134f0e519a704113d259abf57391"
+    },
+    {
+      "path": "src/jenllm/telemetry.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "10e4ee963183a2ab3b1f8f029b0ad24f16ecf4acfb18e9220fcdc781459ce16b"
+    },
+    {
+      "path": "tests/test_agent.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ac348fed0b335ff9533600e44a0b40e72199f0fad6ccb7dd4a1c0feee2319f3e"
+    },
+    {
+      "path": "tests/test_batch.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "d738ea82beedf83e7b3fc490dffc609bb190eac6c87f6fdc6f6ad935c1c499b3"
+    },
+    {
+      "path": "tests/test_demo_entry.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "b6ef67ba3f024ef96ca0a29e3ddf96161d8f1c8c6ff491f0efbada88ca9f4ea6"
+    },
+    {
+      "path": "tests/test_diagnosis.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "dff6a25feaa8cc61dc45f9cf6892654e53fd01fc2cb5efb2b38051ef05c37bb2"
+    },
+    {
+      "path": "tests/test_doctor.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "8cdf602c2f73c4f985e5db8750acf44384af745eb986bb9775fb541e8320cf75"
+    },
+    {
+      "path": "tests/test_execution.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "afd8c06148b9439711bf2316e57bc0e71b34e5df4cfeb05de53866b959a3e330"
+    },
+    {
+      "path": "tests/test_gpu_probe.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "be1375e6534107704fe578330954f7a183a577df0cbcbc0fb43daf80be1b3ccc"
+    },
+    {
+      "path": "tests/test_guard_reconciliation.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "cbfa194fb03f7b06d5b14b7498625590c9c5da499aa85dc14092f3b24ba23aec"
+    },
+    {
+      "path": "tests/test_heldout_dataset.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "6ffa5d932c7e4376feeb72f62ae0a24d1219d849161aa3374d5275c034ffb3ea"
+    },
+    {
+      "path": "tests/test_mission.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "669c9c659f0ef81cf0dad78704cf899b6f37b3bbd623035582b0a677ece45c22"
+    },
+    {
+      "path": "tests/test_model.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "21fd02d7dc82e9683b8b1ff77d07ddc3a078369d265521e19d16ec382cc99d6e"
+    },
+    {
+      "path": "tests/test_nav2_contract.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "0577bbb3e0cbcc4b7669c6ebf6018da74262b18a7f6db708c6165e284dd2c048"
+    },
+    {
+      "path": "tests/test_path_probe.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ba59323c57814fb362ec480aa231bac8ee81d61241738bc3d7f650ffa329b20f"
+    },
+    {
+      "path": "tests/test_physics_reference.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "03ecf0138c3cabb331fd460268c843f4e7b8fac7ef2deb90ed498e2eb8d257ce"
+    },
+    {
+      "path": "tests/test_pilot.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2d634dfd0da8b117a91b6fcc46d340f970ad91ac93617fcf66d1cece5b0cb710"
+    },
+    {
+      "path": "tests/test_pose_reference.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "fd720a9f20528f238b84b84f859f1782f815239f1f9c4a783afd59053c688a2e"
+    },
+    {
+      "path": "tests/test_preflight.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a11da98afce8318f087f870eea61e489d1f5ec9d43996319fee0e2b5aa109652"
+    },
+    {
+      "path": "tests/test_recovery_acceptance.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "37fb8900b72ae095d6a3e40672150b300ea33d1c41ef3a8403dd42b07c8678cc"
+    },
+    {
+      "path": "tests/test_skill_selection.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "2097eb1c064a5827ae2ca51fc9fa1576930d8311846854efc11beee13b737711"
+    },
+    {
+      "path": "tests/test_task_agent.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "ee21b4aa9eadccad0cd6674dc173e71ea50f620411fc77933f4c810ad1f87a1f"
+    },
+    {
+      "path": "tests/test_task_verification.py",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "a2f84383da5b4b133eeea888c5dabb2487386d4cf9abd7bb1f0899538d9ac7fc"
+    },
+    {
+      "path": "uv.lock",
+      "source_commit": "a3a38c76215540ebe01bc8289c9e55e7619f87f7",
+      "sha256": "1d6e4041ea0937d30542705c6d15a1dde5aefb4d9974565dec1ad6c1f5d9a801"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-1/episode/batch/episode-0000/controller-goal-checker.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "65dc120f535d53ac6d121a14c71d9143aff01f5aed7f93ce8569f74c2f5ec9d7"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-1/episode/batch/episode-0000/scene-events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "c337d7752b7a4d0f4daa220a682a497570fab4efecf6f64571a418bb824192c9"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-1/episode/batch/runs/aac86644c58747239103761b674ed51e/events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "01a58b315d8682ebd2e57216aef643c69edf026d0f498de44214b3264989e5c8"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-1/episode/demo-result.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "c60fb4cf31e09c12982dd487440796b4a220b7c0a794d04653af5f8e296dec86"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-2/episode/batch/episode-0000/controller-goal-checker.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "9f4f21515314285d478b34243367a26a9f88b998a1ab2eb45fdced77e6958c7a"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-2/episode/batch/episode-0000/scene-events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "9062aeca0506910bfdc9c6a350e85297e74c2af64ac9c0856676d1529467bccb"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-2/episode/batch/runs/fd9756fb46da4b8babdab4467569ab12/events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "d0b0790795801b52f1a30323d28d89e6e14d3b9e2e61ff7e5fe062c469a3dbc5"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-2/episode/demo-result.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "7fe39eb09d93eb6e2d84bd93cc7a3d5a9337b1745f473d96599786882b0fa2a0"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-3/episode/batch/episode-0000/controller-goal-checker.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "272347658b5d6ff30771fe19273e1facf1752fb5661a9753a43628239c30a923"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-3/episode/batch/episode-0000/scene-events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "9e79d78ed792a8472582161f61eeed8d079cdcd7106d9ec10fa5c1e028de31d9"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-3/episode/batch/runs/3776580d7d93491aaebf82aac25d1257/events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "03d11e864df12dd44a76b2a4e0740f8ba80e9cdb91f383cdc44f86e6ce3230d1"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-cancel-20261002-3/episode/demo-result.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "a16de65546d5f6e0eba9dbde9ebae9f77e31aec6940aa7fbdc3823b10be193ab"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-1/batch/episode-0000/controller-goal-checker.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "6681dc554e5cf7d1c21801f2876b8e3169f89726d70c34146a175a4d93f8920b"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-1/batch/episode-0000/scene-events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "3285e135987ffe7a576e59c7301769c07c9f65482babf42ba543a88994db038c"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-1/batch/runs/0129596d6bf64c2496b936fc1dfcd996/events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "680513c7cc03d60a57882deb780e7259256392e6bf646b735646a230126b7313"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-1/demo-result.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "ca7f56240a742f7e4d29d9af76673bfedea95d1b61a6647045cc93693249e367"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-2/batch/episode-0000/controller-goal-checker.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "c0b444383a1887f6b181f9d34541b2a8f8f51751ddf62371b2963c06d2eef77d"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-2/batch/episode-0000/scene-events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "da252266a6b3433cb2c334afc8abbd5a50deb04dbd425e35d8cea618ce8e67dd"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-2/batch/runs/77abd295ef2042fbb7228a239ef68939/events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "a15d5704dd5f913041fcad881602ad076768951525a10cba06611a7434e9ca3a"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-2/demo-result.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "3fc3b0603a4c83efc725a3819caff29e70cad1e06a1a996f93617d91ae5348af"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-3/batch/episode-0000/controller-goal-checker.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "8997de0e4f43f1ce46c4f7f2f1518d6aa369d052e9e8bcd2eda4ce2d4f649b0c"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-3/batch/episode-0000/scene-events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "b65b660677c8b364d43eddb4c415d2f7adab035651caa831264b5516b4e90d92"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-3/batch/runs/854b78ecb18440b9bce648034b41e3d6/events.jsonl",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "beac2a018885ecd065264cb605e0f0bf2ed04ff6469ec1a9b39ca752bb09f1b8"
+    },
+    {
+      "path": "runs/stopped-goal-checker-nohold-nominal-20261002-3/demo-result.json",
+      "source": "recorded live evidence referenced by report",
+      "sha256": "2b345a01476a3c47832a608351abbc59b2dc51258f1251e88cc6671a510e99ee"
+    }
+  ],
+  "limits": [
+    "No thesis text or personal identifiers included",
+    "Recorded evidence is re-analysis input, not newly reproduced physics",
+    "Original Isaac USD, model weights and raw archives are not redistributed",
+    "Historical files retain source hashes and original commit references"
+  ]
+}

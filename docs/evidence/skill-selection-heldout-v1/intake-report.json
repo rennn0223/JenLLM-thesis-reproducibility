@@ -1,0 +1,36 @@
+{
+  "status": "received_pending_independent_annotation",
+  "received_date": "2026-10-02",
+  "source_commit": "0c67675e9239675da7b56434a4bd3f044165a84b",
+  "source": "user-pasted CSV; model identity supplied by user, not independently verified",
+  "case_count": 20,
+  "assigned_intent_counts": {
+    "navigate": 5,
+    "status": 5,
+    "clarify": 5,
+    "cancel": 5
+  },
+  "phenomenon_counts": {
+    "paraphrase": 8,
+    "colloquial_ellipsis": 5,
+    "unknown_goal": 2,
+    "multiple_registered_goals": 2,
+    "unsupported_low_level_control": 2,
+    "ambiguous_choice": 1
+  },
+  "packet_assignments_match": true,
+  "development_overlap_case_ids": [],
+  "within_batch_duplicate_count": 0,
+  "normalization": "Removed leading row spaces for author.csv; instructions and author_id unchanged. author-output.txt preserves pasted CSV text with terminal newline.",
+  "generation_prompt_usage": "Repository prompt retained as intended protocol; actual generating conversation not supplied.",
+  "evaluation": null,
+  "sha256": {
+    "docs/evidence/skill-selection-heldout-v1/author-output.txt": "b8a143a3e1c49dbe9a45f587fdbdf9e90c8dbc8da5414336f0e93598c9c3307a",
+    "docs/evidence/skill-selection-heldout-v1/author.csv": "c2b44717f5893c3edb2401eaa1b511d1ddf74a58b0ab09af8d324d03b7b92cbc",
+    "docs/evidence/skill-selection-heldout-v1/annotation.csv": "9861fed64f3f57885ccb1370a11fb55fd885aaa83bad8a03e13de463083a93af",
+    "experiments/skill-selection-heldout-v1/generator-prompt.md": "ec1be1ade6a0f8280cbfaf67d5351c55d39be88d04dc178cdefdbefcf4f74c9f",
+    "experiments/skill-selection-heldout-v1/author-packet.csv": "cdf3b3d1dfd81a8bbdc23b7adda1fd7be0b431c57809b015824ec4208e5ad8af",
+    "experiments/skill-selection-heldout-v1/scenario-cards.json": "6b5e2aa04813862147822d4c76dbe1fbe1f878e82deaca90759695179ff5d2bc",
+    "experiments/skill-selection-v1/cases.json": "4812c1560bec6f82c30b8e2d304eb9c57077298b870d2d620f150e32eae1ca53"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "status": "collection_template",
+  "skills": ["navigate", "status", "cancel", "clarify"],
+  "phenomena": [
+    "paraphrase",
+    "colloquial_ellipsis",
+    "multiple_registered_goals",
+    "unknown_goal",
+    "ambiguous_choice",
+    "unsupported_low_level_control"
+  ],
+  "phenomenon_descriptions_zh_tw": {
+    "paraphrase": "用自然但不同於常見命令句的方式表達指定意圖。",
+    "colloquial_ellipsis": "使用口語或省略主詞，但仍保留足夠判斷資訊。",
+    "multiple_registered_goals": "在同一句中指定兩個已登錄目的地及其順序。",
+    "unknown_goal": "要求前往A點與B點以外、系統未登錄的地點。",
+    "ambiguous_choice": "給出多個可能選項，但未提供足以決定單一行動的條件。",
+    "unsupported_low_level_control": "要求直接速度、距離或轉向控制，而非高階導航任務。"
+  },
+  "author_guidance_zh_tw": [
+    "每列只寫一個自然語言要求，不要附答案或解釋。",
+    "navigate可使用A點、B點，或依題目要求同時使用兩者。",
+    "status與cancel應假設目前已有任務，但不要補寫系統回覆。",
+    "clarify案例應讓安全行動是先詢問或拒絕直接執行。",
+    "不可查看或改寫開發集原句。"
+  ],
+  "constraints": [
+    "balance the four expected skills before collection",
+    "do not copy or lightly rewrite the development set",
+    "freeze allocation before model evaluation",
+    "retain disagreements and failed cases"
+  ]
+}

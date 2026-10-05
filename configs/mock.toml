@@ -1,0 +1,29 @@
+# Development example values only; these are not Carter acceptance limits.
+environment = "sim"
+backend = "mock"
+domain_id = 42
+action = "/navigate_to_pose"
+path_action = "/compute_path_to_pose"
+diagnostic_timeout_s = 3.0
+frame = "map"
+odom_topic = "/odom"
+base_frame = "base_link"
+task_timeout_s = 30.0
+verification_timeout_s = 3.0
+position_tolerance_m = 0.15
+yaw_tolerance_rad = 0.2
+stop_speed_mps = 0.02
+stop_angular_rad_s = 0.03
+stop_hold_s = 0.5
+observation_max_age_s = 1.0
+clock_skew_tolerance_s = 0.05
+
+[goals.demo_a]
+x = 1.0
+y = 0.0
+yaw = 0.0
+
+[goals.demo_b]
+x = 2.0
+y = 0.0
+yaw = 0.0

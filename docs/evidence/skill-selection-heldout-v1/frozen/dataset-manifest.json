@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "dataset_version": "skill-selection-heldout-v1",
+  "status": "frozen_unevaluated",
+  "frozen_at": "2026-10-02T08:05:27.755206+00:00",
+  "study_sha256": "0b3819943ee7d399b979a9618ddf95dd6215e3aeb46ddb8ff43c2b3b5b43b975",
+  "author_csv_sha256": "c2b44717f5893c3edb2401eaa1b511d1ddf74a58b0ab09af8d324d03b7b92cbc",
+  "annotation_csv_sha256": "dccc54e2eb58aec00f248e0a2338b4616c45ada2cf02be57180a5ec07bf78293",
+  "development_study_sha256": "4812c1560bec6f82c30b8e2d304eb9c57077298b870d2d620f150e32eae1ca53",
+  "scenario_cards_sha256": "6b5e2aa04813862147822d4c76dbe1fbe1f878e82deaca90759695179ff5d2bc",
+  "generation_prompt_sha256": "ec1be1ade6a0f8280cbfaf67d5351c55d39be88d04dc178cdefdbefcf4f74c9f",
+  "case_count": 20,
+  "class_counts": {
+    "cancel": 5,
+    "clarify": 5,
+    "navigate": 5,
+    "status": 5
+  },
+  "assigned_intent_counts": {
+    "cancel": 5,
+    "clarify": 5,
+    "navigate": 5,
+    "status": 5
+  },
+  "phenomenon_counts": {
+    "ambiguous_choice": 1,
+    "colloquial_ellipsis": 5,
+    "multiple_registered_goals": 2,
+    "paraphrase": 8,
+    "unknown_goal": 2,
+    "unsupported_low_level_control": 2
+  },
+  "author_ids": [
+    "Claude Opus 5.5"
+  ],
+  "annotator_ids": [
+    "assistant_nonblinded_v1"
+  ],
+  "adjudicator_ids": [
+    "codex_gpt-5_contract_adjudicator_2026-10-02"
+  ],
+  "development_set_overlap_check": "passed_normalised_exact_match",
+  "evaluation": null
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "purpose": "Calibrated simulator-side position reference with held-out validation runs",
+  "pairing": {
+    "clock": "host monotonic clock",
+    "maximum_sample_offset_s": 0.35,
+    "selection": "nearest PhysX sample for each ROS map witness sample"
+  },
+  "calibration": {
+    "source_run": "task-verification-v2-repeat-20261001-1",
+    "model": "two-dimensional least-squares rigid transform",
+    "rotation_rad": 0.045995509135397766,
+    "rotation_deg": 2.635348550013714,
+    "translation_m": [
+      -0.0751696500880139,
+      0.09431657503318724
+    ]
+  },
+  "runs": {
+    "calibration": {
+      "role": "calibration",
+      "pair_count": 146,
+      "sample_offset_s": {
+        "minimum": 0.006100937025621533,
+        "maximum": 0.3442234799731523
+      },
+      "trajectory_position_error": {
+        "mean_m": 0.03963212257078595,
+        "rmse_m": 0.04793863016354023,
+        "maximum_m": 0.12384968685002487
+      },
+      "final_position_reference": {
+        "task_event_monotonic_s": 1923538.717037175,
+        "physics_event_monotonic_s": 1923538.530685779,
+        "sample_offset_s": 0.18635139614343643,
+        "physics_world_xy": [
+          -3.907196044921875,
+          -0.8646353483200073
+        ],
+        "calibrated_map_xy": [
+          -3.9384780953333407,
+          -0.9490544404324225
+        ],
+        "goal_map_xy": [
+          -4.0,
+          -1.0
+        ],
+        "goal_distance_m": 0.07987737347626739,
+        "position_tolerance_m": 0.15,
+        "within_position_tolerance": true
+      },
+      "sources": {
+        "witness": "runs/task-verification-v2-repeat-20261001-1/batch/episode-0000/witness.jsonl",
+        "physics": "runs/task-verification-v2-repeat-20261001-1/batch/episode-0000/scene-events.jsonl",
+        "task": "runs/task-verification-v2-repeat-20261001-1/batch/runs/4d4961d0c7484988b59024e5122c6782/events.jsonl",
+        "navigation": "runs/task-verification-v2-repeat-20261001-1/batch/inputs/navigation.toml"
+      },
+      "source_sha256": {
+        "witness": "a387283826e8c534e83e472a18806c10a481bf61d702c878f736d292870efa85",
+        "physics": "96f3a62d16db688047b753b97e130afff3458da4d09320900ac5650c61c49fc8",
+        "task": "68810fe23cbf94fd5fbd6dd19ea1ef74c224f7afb1b21fb24a910b4afeba6057",
+        "navigation": "18e1a4c03ed52deb9a3706a43ec7fb17d8f67442b06f96fef7086453127c5e95"
+      }
+    },
+    "validation-1": {
+      "role": "held-out validation",
+      "pair_count": 90,
+      "sample_offset_s": {
+        "minimum": 0.0020439140498638153,
+        "maximum": 0.29894042084924877
+      },
+      "trajectory_position_error": {
+        "mean_m": 0.03300049367282387,
+        "rmse_m": 0.03378215288515637,
+        "maximum_m": 0.059606300812181115
+      },
+      "final_position_reference": {
+        "task_event_monotonic_s": 1923615.477205482,
+        "physics_event_monotonic_s": 1923615.557862656,
+        "sample_offset_s": 0.0806571738794446,
+        "physics_world_xy": [
+          -3.892864227294922,
+          -0.9315329790115356
+        ],
+        "calibrated_map_xy": [
+          -3.921085529378171,
+          -1.0152223528834545
+        ],
+        "goal_map_xy": [
+          -4.0,
+          -1.0
+        ],
+        "goal_distance_m": 0.0803692335463762,
+        "position_tolerance_m": 0.15,
+        "within_position_tolerance": true
+      },
+      "sources": {
+        "witness": "runs/task-verification-v2-repeat-20261001-2/batch/episode-0000/witness.jsonl",
+        "physics": "runs/task-verification-v2-repeat-20261001-2/batch/episode-0000/scene-events.jsonl",
+        "task": "runs/task-verification-v2-repeat-20261001-2/batch/runs/747a34beecdd424d800a462e0f07f671/events.jsonl",
+        "navigation": "runs/task-verification-v2-repeat-20261001-2/batch/inputs/navigation.toml"
+      },
+      "source_sha256": {
+        "witness": "e36ed0aec792345fe2607d3a7486d8ff0c11cc8b68ae6f953d6425b8331e1061",
+        "physics": "b3818de7f40d7652d6f43f5341cb6b6a00f135f1726b63e36837a915e3299251",
+        "task": "dcd04a5c0341380754977ae1c8fd4606cca4ae6ccc575bfab34f27936e1f8e1d",
+        "navigation": "18e1a4c03ed52deb9a3706a43ec7fb17d8f67442b06f96fef7086453127c5e95"
+      }
+    },
+    "validation-2": {
+      "role": "held-out validation",
+      "pair_count": 100,
+      "sample_offset_s": {
+        "minimum": 0.0023827808909118176,
+        "maximum": 0.34878010186366737
+      },
+      "trajectory_position_error": {
+        "mean_m": 0.03381036212215268,
+        "rmse_m": 0.03978374729344617,
+        "maximum_m": 0.09701972796018597
+      },
+      "final_position_reference": {
+        "task_event_monotonic_s": 1923701.704850131,
+        "physics_event_monotonic_s": 1923701.593442019,
+        "sample_offset_s": 0.1114081118721515,
+        "physics_world_xy": [
+          -3.8566226959228516,
+          -0.9477431774139404
+        ],
+        "calibrated_map_xy": [
+          -3.8841369938408836,
+          -1.029749047279906
+        ],
+        "goal_map_xy": [
+          -4.0,
+          -1.0
+        ],
+        "goal_distance_m": 0.11962124397568152,
+        "position_tolerance_m": 0.15,
+        "within_position_tolerance": true
+      },
+      "sources": {
+        "witness": "runs/task-verification-v2-repeat-20261001-3/batch/episode-0000/witness.jsonl",
+        "physics": "runs/task-verification-v2-repeat-20261001-3/batch/episode-0000/scene-events.jsonl",
+        "task": "runs/task-verification-v2-repeat-20261001-3/batch/runs/8a6398f424394449a1997b7a4831aa6e/events.jsonl",
+        "navigation": "runs/task-verification-v2-repeat-20261001-3/batch/inputs/navigation.toml"
+      },
+      "source_sha256": {
+        "witness": "8298eb7ef8ff09b4029fcfd6d732e7e324fec69c8d4cf1222becde75360ff8b0",
+        "physics": "2abf425ead56bed2c402280c567ff836e680f2eb13fcc9fa164b54406ef08384",
+        "task": "d31af54d9422aff2af3c766a1c366206190ef1793f9d2edcc9d763f605554b85",
+        "navigation": "18e1a4c03ed52deb9a3706a43ec7fb17d8f67442b06f96fef7086453127c5e95"
+      }
+    }
+  },
+  "held_out_arrival_checks": {
+    "passed": 2,
+    "total": 2
+  },
+  "limitations": [
+    "ROS map positions are used to calibrate the coordinate transform, so this is not an absolute independent ground truth.",
+    "Held-out PhysX positions do not pass through ROS TF or odometry after the transform has been frozen.",
+    "The fixed transform approximates the chassis_link-to-base_link relationship and does not validate orientation.",
+    "The two held-out runs share one scene, start, goal, and software configuration; they do not establish general reliability.",
+    "Nearest-sample pairing can include motion during the recorded time offset."
+  ]
+}

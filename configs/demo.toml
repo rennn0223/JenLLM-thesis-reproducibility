@@ -1,0 +1,41 @@
+# Minimal nominal demo; shorter goal, same navigation and acceptance settings.
+# Carter is the user's verified Nav2 baseline. navi is only verified for basic motion.
+# Confirmed source scene: /home/nvidia/Documents/IsaacData/JenAI.usd
+# Setup, map provenance and pilot contract: docs/physical-obstacle-pilot.md
+environment = "sim"
+backend = "nav2"
+domain_id = 42
+action = "/navigate_to_pose"
+path_action = "/compute_path_to_pose"
+diagnostic_timeout_s = 3.0
+frame = "map"
+base_frame = "base_link"
+odom_topic = "/chassis/odom" # From the existing locally modified Carter params.
+
+# Frozen engineering-pilot limits, not validated general reliability thresholds.
+task_timeout_s = 120.0
+verification_timeout_s = 5.0
+position_tolerance_m = 0.15
+yaw_tolerance_rad = 0.2
+stop_speed_mps = 0.02
+stop_angular_rad_s = 0.03
+stop_hold_s = 0.5
+observation_max_age_s = 1.0
+clock_skew_tolerance_s = 0.05
+
+# Local warehouse development targets; map cells and starting pose checked before test.
+[goals.demo_goal]
+x = -4.0
+y = -1.0
+yaw = 3.141592653589793
+
+[assets]
+scan_filter = "/home/nvidia/JenLLM/configs/carter_scan_filter.yaml"
+pilot_overrides = "/home/nvidia/JenLLM/configs/pilot_nav2.yaml"
+nav_behavior_tree = "/opt/ros/jazzy/share/nav2_bt_navigator/behavior_trees/navigate_w_recovery_and_replanning_only_if_path_becomes_invalid.xml"
+nav_overrides = "/home/nvidia/JenLLM/configs/carter_controller_overrides.yaml"
+goal_checker_overrides = "/home/nvidia/JenLLM/configs/carter_goal_checker_simple.yaml"
+scene = "/home/nvidia/Documents/IsaacData/JenAI.usd"
+nav_params = "/home/nvidia/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/params/carter_navigation_params.yaml"
+map_yaml = "/home/nvidia/JenLLM/configs/maps/pilot.yaml"
+map_image = "/home/nvidia/JenLLM/configs/maps/pilot.png"

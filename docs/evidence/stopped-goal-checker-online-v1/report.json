@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "purpose": "Threshold-aligned online StoppedGoalChecker same-run comparison",
+  "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+  "nominal": {
+    "episode_count": 3,
+    "direct_nav2_success_count": 3,
+    "v2_success_count": 3,
+    "direct_premature_under_v2_contract_count": 3,
+    "v2_unknown_count": 0,
+    "additional_v2_confirmation_delay_s": {
+      "mean": 0.6149473596985141,
+      "sample_standard_deviation": 0.09621560474128568,
+      "minimum": 0.5154844571370631,
+      "maximum": 0.7075482739601284
+    },
+    "episodes": [
+      {
+        "run_id": "4ac1b50c1a5c4452a61dd103a1376ac8",
+        "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+        "direct_nav2_state": "SUCCEEDED",
+        "v2_state": "SUCCEEDED",
+        "v2_stop_verified": true,
+        "direct_contract_consistent_at_first_observation": false,
+        "direct_premature_under_v2_contract": true,
+        "additional_v2_confirmation_delay_s": 0.7075482739601284,
+        "first_observation_after_terminal_s": 0.001723774941638112,
+        "ros_linear_mps_at_first_observation": 0.003701502649624077,
+        "ros_angular_rad_s_at_first_observation": 0.01672227494418621,
+        "ros_motion_age_s_at_first_observation": 0.01979453582316637,
+        "physics_linear_mps_near_terminal": 0.06662538423005437,
+        "physics_angular_rad_s_near_terminal": 0.047105331065169155,
+        "physics_sample_offset_s": 0.16385065810754895,
+        "physics_sample_before_terminal": {
+          "offset_s": -0.16385065810754895,
+          "linear_mps": 0.06662538423005437,
+          "angular_rad_s": 0.047105331065169155
+        },
+        "physics_sample_after_terminal": {
+          "offset_s": 0.442997656064108,
+          "linear_mps": 0.000774180847217729,
+          "angular_rad_s": 0.0017570943781168183
+        },
+        "v2_unknown": false,
+        "controller_readback": {
+          "goal_checker_plugins": [
+            "stopped_goal_checker"
+          ],
+          "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+          "stopped_goal_checker.stateful": true,
+          "stopped_goal_checker.xy_goal_tolerance": 0.15,
+          "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+          "stopped_goal_checker.trans_stopped_velocity": 0.02,
+          "stopped_goal_checker.rot_stopped_velocity": 0.03,
+          "odom_topic": "/chassis/odom"
+        },
+        "sources": {
+          "task_events": "runs/stopped-goal-checker-nominal-20261002-1/batch/runs/4ac1b50c1a5c4452a61dd103a1376ac8/events.jsonl",
+          "physics_events": "runs/stopped-goal-checker-nominal-20261002-1/batch/episode-0000/scene-events.jsonl",
+          "controller_readback": "runs/stopped-goal-checker-nominal-20261002-1/batch/episode-0000/controller-goal-checker.json",
+          "result": "runs/stopped-goal-checker-nominal-20261002-1/demo-result.json"
+        },
+        "source_sha256": {
+          "task_events": "abd688f08806c622e532cb05fecdc3815f74bcb5d0a3fbacc2273999910a720c",
+          "physics_events": "9f30607ed96f34c64039dadf67a93e10d3955dddf0e1d1da3b67e9001f12a261",
+          "controller_readback": "993159a09d8756c14895f74af402092d5d5b22de540ffeb6a1b245cf81181a5e",
+          "result": "f227827e452f48abe99a396c763727b05a32427ef6caea90fa34befad217375d"
+        }
+      },
+      {
+        "run_id": "3b191c8f84474d66ae43adec9e8bf028",
+        "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+        "direct_nav2_state": "SUCCEEDED",
+        "v2_state": "SUCCEEDED",
+        "v2_stop_verified": true,
+        "direct_contract_consistent_at_first_observation": false,
+        "direct_premature_under_v2_contract": true,
+        "additional_v2_confirmation_delay_s": 0.6218093479983509,
+        "first_observation_after_terminal_s": 0.01675591804087162,
+        "ros_linear_mps_at_first_observation": 0.004877916619756497,
+        "ros_angular_rad_s_at_first_observation": 0.010500468313694,
+        "ros_motion_age_s_at_first_observation": 0.021821544039994478,
+        "physics_linear_mps_near_terminal": 0.04811329509927389,
+        "physics_angular_rad_s_near_terminal": 0.07820811877755723,
+        "physics_sample_offset_s": 0.19492078199982643,
+        "physics_sample_before_terminal": {
+          "offset_s": -0.19492078199982643,
+          "linear_mps": 0.04811329509927389,
+          "angular_rad_s": 0.07820811877755723
+        },
+        "physics_sample_after_terminal": {
+          "offset_s": 0.41084060608409345,
+          "linear_mps": 0.00037937706769741606,
+          "angular_rad_s": 0.0007537933174452076
+        },
+        "v2_unknown": false,
+        "controller_readback": {
+          "goal_checker_plugins": [
+            "stopped_goal_checker"
+          ],
+          "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+          "stopped_goal_checker.stateful": true,
+          "stopped_goal_checker.xy_goal_tolerance": 0.15,
+          "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+          "stopped_goal_checker.trans_stopped_velocity": 0.02,
+          "stopped_goal_checker.rot_stopped_velocity": 0.03,
+          "odom_topic": "/chassis/odom"
+        },
+        "sources": {
+          "task_events": "runs/stopped-goal-checker-nominal-20261002-2/batch/runs/3b191c8f84474d66ae43adec9e8bf028/events.jsonl",
+          "physics_events": "runs/stopped-goal-checker-nominal-20261002-2/batch/episode-0000/scene-events.jsonl",
+          "controller_readback": "runs/stopped-goal-checker-nominal-20261002-2/batch/episode-0000/controller-goal-checker.json",
+          "result": "runs/stopped-goal-checker-nominal-20261002-2/demo-result.json"
+        },
+        "source_sha256": {
+          "task_events": "5e6b2fc443ca50362b8849f5db198423e33ef251a5bd0b58d00ec1c991fb1a08",
+          "physics_events": "e30a3c9e7879ca3ffb5f8c442d5be922a90acb0d97799126d0c0fb6351c272fb",
+          "controller_readback": "ed5bbd67f662013704e32860b753a9181dd0f9f2747e514237957aec5fa371ec",
+          "result": "759d1903fa6d0c9cb2b27a58f05503397cd082ddb9352911c7b9611ced7c7f7a"
+        }
+      },
+      {
+        "run_id": "65d8d37b7ca04b219a01bc61a99798a2",
+        "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+        "direct_nav2_state": "SUCCEEDED",
+        "v2_state": "SUCCEEDED",
+        "v2_stop_verified": true,
+        "direct_contract_consistent_at_first_observation": false,
+        "direct_premature_under_v2_contract": true,
+        "additional_v2_confirmation_delay_s": 0.5154844571370631,
+        "first_observation_after_terminal_s": 0.00709212408401072,
+        "ros_linear_mps_at_first_observation": 0.0068013532619547725,
+        "ros_angular_rad_s_at_first_observation": 0.010048269294202328,
+        "ros_motion_age_s_at_first_observation": 0.003843153826892376,
+        "physics_linear_mps_near_terminal": 0.06680386973567727,
+        "physics_angular_rad_s_near_terminal": 0.05485045672138738,
+        "physics_sample_offset_s": 0.18376780697144568,
+        "physics_sample_before_terminal": {
+          "offset_s": -0.18376780697144568,
+          "linear_mps": 0.06680386973567727,
+          "angular_rad_s": 0.05485045672138738
+        },
+        "physics_sample_after_terminal": {
+          "offset_s": 0.33767122915014625,
+          "linear_mps": 0.0006118127567172706,
+          "angular_rad_s": 0.0009537133869145957
+        },
+        "v2_unknown": false,
+        "controller_readback": {
+          "goal_checker_plugins": [
+            "stopped_goal_checker"
+          ],
+          "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+          "stopped_goal_checker.stateful": true,
+          "stopped_goal_checker.xy_goal_tolerance": 0.15,
+          "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+          "stopped_goal_checker.trans_stopped_velocity": 0.02,
+          "stopped_goal_checker.rot_stopped_velocity": 0.03,
+          "odom_topic": "/chassis/odom"
+        },
+        "sources": {
+          "task_events": "runs/stopped-goal-checker-nominal-20261002-3/batch/runs/65d8d37b7ca04b219a01bc61a99798a2/events.jsonl",
+          "physics_events": "runs/stopped-goal-checker-nominal-20261002-3/batch/episode-0000/scene-events.jsonl",
+          "controller_readback": "runs/stopped-goal-checker-nominal-20261002-3/batch/episode-0000/controller-goal-checker.json",
+          "result": "runs/stopped-goal-checker-nominal-20261002-3/demo-result.json"
+        },
+        "source_sha256": {
+          "task_events": "70d45f8efc4e55ec8d5444874f55db9307feca14bcdf78b854b2e517ebe944e9",
+          "physics_events": "f18939e350045efbf71f128095086d264826b0779ce0c1839ea135574cee80c6",
+          "controller_readback": "a554747f720c2c80424d173501e2c67ecc77fff977b3484ae41ac2af73072e28",
+          "result": "e5ca59a5a5b46686d87b0f580ac0d42835a43ccbf745e418800a4dce33645f32"
+        }
+      }
+    ]
+  },
+  "cancel": {
+    "episode_count": 3,
+    "direct_nav2_canceled_count": 3,
+    "v2_canceled_count": 3,
+    "direct_premature_under_v2_contract_count": 3,
+    "v2_unknown_count": 0,
+    "additional_v2_confirmation_delay_s": {
+      "mean": 0.9629814280197024,
+      "sample_standard_deviation": 0.05686208267967222,
+      "minimum": 0.8973330140579492,
+      "maximum": 0.9968109980691224
+    },
+    "episodes": [
+      {
+        "run_id": "7f326dcf397a4a7eb88db93132c67b1e",
+        "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+        "direct_nav2_state": "CANCELED",
+        "v2_state": "CANCELED",
+        "v2_stop_verified": true,
+        "direct_contract_consistent_at_first_observation": false,
+        "direct_premature_under_v2_contract": true,
+        "additional_v2_confirmation_delay_s": 0.8973330140579492,
+        "first_observation_after_terminal_s": 0.0127013239543885,
+        "ros_linear_mps_at_first_observation": 0.30039307187562314,
+        "ros_angular_rad_s_at_first_observation": 0.008342228829860687,
+        "ros_motion_age_s_at_first_observation": 0.04083570814691484,
+        "physics_linear_mps_near_terminal": 0.30039349404148263,
+        "physics_angular_rad_s_near_terminal": 0.008352235970694732,
+        "physics_sample_offset_s": 0.010749854147434235,
+        "physics_sample_before_terminal": {
+          "offset_s": -0.010749854147434235,
+          "linear_mps": 0.30039349404148263,
+          "angular_rad_s": 0.008352235970694732
+        },
+        "physics_sample_after_terminal": {
+          "offset_s": 0.5061244638636708,
+          "linear_mps": 0.0007664132895278803,
+          "angular_rad_s": 0.00034541052565229176
+        },
+        "v2_unknown": false,
+        "controller_readback": {
+          "goal_checker_plugins": [
+            "stopped_goal_checker"
+          ],
+          "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+          "stopped_goal_checker.stateful": true,
+          "stopped_goal_checker.xy_goal_tolerance": 0.15,
+          "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+          "stopped_goal_checker.trans_stopped_velocity": 0.02,
+          "stopped_goal_checker.rot_stopped_velocity": 0.03,
+          "odom_topic": "/chassis/odom"
+        },
+        "sources": {
+          "task_events": "runs/stopped-goal-checker-cancel-20261002-1/episode/batch/runs/7f326dcf397a4a7eb88db93132c67b1e/events.jsonl",
+          "physics_events": "runs/stopped-goal-checker-cancel-20261002-1/episode/batch/episode-0000/scene-events.jsonl",
+          "controller_readback": "runs/stopped-goal-checker-cancel-20261002-1/episode/batch/episode-0000/controller-goal-checker.json",
+          "result": "runs/stopped-goal-checker-cancel-20261002-1/episode/demo-result.json"
+        },
+        "source_sha256": {
+          "task_events": "333430413d0769d520b16914b95932dcb4e92443b389b1df0208a2c3bca238bf",
+          "physics_events": "f7400e86fbf83973f077746edcff4106e07ca16d545b8ff23e312c6fcf33148b",
+          "controller_readback": "142b5761a009075018bbdcdf546437de573b7da69f72919f76f805017c565792",
+          "result": "39928bfbc88c2335f3cac1181e99717800e8f50a5cd2cd6618ddb372d97144fe"
+        }
+      },
+      {
+        "run_id": "0aedf5cda3914fa4aa93f65c476fb2b6",
+        "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+        "direct_nav2_state": "CANCELED",
+        "v2_state": "CANCELED",
+        "v2_stop_verified": true,
+        "direct_contract_consistent_at_first_observation": false,
+        "direct_premature_under_v2_contract": true,
+        "additional_v2_confirmation_delay_s": 0.9968109980691224,
+        "first_observation_after_terminal_s": 0.011244032997637987,
+        "ros_linear_mps_at_first_observation": 0.30048834909641775,
+        "ros_angular_rad_s_at_first_observation": 0.012455739080905914,
+        "ros_motion_age_s_at_first_observation": 0.003691398072987795,
+        "physics_linear_mps_near_terminal": 0.3005048352237104,
+        "physics_angular_rad_s_near_terminal": 0.013948206212016371,
+        "physics_sample_offset_s": 0.001755635952576995,
+        "physics_sample_before_terminal": {
+          "offset_s": -0.001755635952576995,
+          "linear_mps": 0.3005048352237104,
+          "angular_rad_s": 0.013948206212016371
+        },
+        "physics_sample_after_terminal": {
+          "offset_s": 0.5132528080139309,
+          "linear_mps": 0.0028856924113271924,
+          "angular_rad_s": 0.00030074558798462783
+        },
+        "v2_unknown": false,
+        "controller_readback": {
+          "goal_checker_plugins": [
+            "stopped_goal_checker"
+          ],
+          "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+          "stopped_goal_checker.stateful": true,
+          "stopped_goal_checker.xy_goal_tolerance": 0.15,
+          "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+          "stopped_goal_checker.trans_stopped_velocity": 0.02,
+          "stopped_goal_checker.rot_stopped_velocity": 0.03,
+          "odom_topic": "/chassis/odom"
+        },
+        "sources": {
+          "task_events": "runs/stopped-goal-checker-cancel-20261002-2/episode/batch/runs/0aedf5cda3914fa4aa93f65c476fb2b6/events.jsonl",
+          "physics_events": "runs/stopped-goal-checker-cancel-20261002-2/episode/batch/episode-0000/scene-events.jsonl",
+          "controller_readback": "runs/stopped-goal-checker-cancel-20261002-2/episode/batch/episode-0000/controller-goal-checker.json",
+          "result": "runs/stopped-goal-checker-cancel-20261002-2/episode/demo-result.json"
+        },
+        "source_sha256": {
+          "task_events": "c5ee878c6b0cbb435aebc6cd01d927bb5e8c9ed302943e0c4f4e205ce62af036",
+          "physics_events": "83ce17f577cc86eedebf9d16722511c921f813a72ae635708082869fbfa5652f",
+          "controller_readback": "45f68e1274780d0dc0096a0fae3c94dfb6ca295f5ff9adbcb737ec644fb7a20f",
+          "result": "fe35e38f2d6299a5edac8ea44f102f700c7913b1fcf86a453b831fd022b8054f"
+        }
+      },
+      {
+        "run_id": "ea90cd764f5f4909a1db4ad1e216a846",
+        "comparison_key": "0dbc02b54806c79bddf5170063ca723e7d4dce40fb24dedbb5c9405b5e2c8eef",
+        "direct_nav2_state": "CANCELED",
+        "v2_state": "CANCELED",
+        "v2_stop_verified": true,
+        "direct_contract_consistent_at_first_observation": false,
+        "direct_premature_under_v2_contract": true,
+        "additional_v2_confirmation_delay_s": 0.9948002719320357,
+        "first_observation_after_terminal_s": 0.016978138824924827,
+        "ros_linear_mps_at_first_observation": 0.30041582091431757,
+        "ros_angular_rad_s_at_first_observation": 0.010313201695680618,
+        "ros_motion_age_s_at_first_observation": 0.005339860916137695,
+        "physics_linear_mps_near_terminal": 0.3005179893049893,
+        "physics_angular_rad_s_near_terminal": 0.021308747035683338,
+        "physics_sample_offset_s": 0.22862447099760175,
+        "physics_sample_before_terminal": {
+          "offset_s": -0.22862447099760175,
+          "linear_mps": 0.3005179893049893,
+          "angular_rad_s": 0.021308747035683338
+        },
+        "physics_sample_after_terminal": {
+          "offset_s": 0.27314792782999575,
+          "linear_mps": 0.08546425187003326,
+          "angular_rad_s": 0.005396137450846058
+        },
+        "v2_unknown": false,
+        "controller_readback": {
+          "goal_checker_plugins": [
+            "stopped_goal_checker"
+          ],
+          "stopped_goal_checker.plugin": "nav2_controller::StoppedGoalChecker",
+          "stopped_goal_checker.stateful": true,
+          "stopped_goal_checker.xy_goal_tolerance": 0.15,
+          "stopped_goal_checker.yaw_goal_tolerance": 0.2,
+          "stopped_goal_checker.trans_stopped_velocity": 0.02,
+          "stopped_goal_checker.rot_stopped_velocity": 0.03,
+          "odom_topic": "/chassis/odom"
+        },
+        "sources": {
+          "task_events": "runs/stopped-goal-checker-cancel-20261002-3/episode/batch/runs/ea90cd764f5f4909a1db4ad1e216a846/events.jsonl",
+          "physics_events": "runs/stopped-goal-checker-cancel-20261002-3/episode/batch/episode-0000/scene-events.jsonl",
+          "controller_readback": "runs/stopped-goal-checker-cancel-20261002-3/episode/batch/episode-0000/controller-goal-checker.json",
+          "result": "runs/stopped-goal-checker-cancel-20261002-3/episode/demo-result.json"
+        },
+        "source_sha256": {
+          "task_events": "2756e7fa03f459a53f9d1235164f3a6c6133e927761d56bc8499bfd233da9072",
+          "physics_events": "c47fa667602880c83fe4945278df7c5bbed0f9321ccd4e322f58cbd4f2ef987f",
+          "controller_readback": "e17199d993d122b01ada4bbb573bf676d30063727c64b2c295c0f62b559681af",
+          "result": "9700faf290dca1a811047c411f345c6d9be8df5618c44cdeba9daf2b4b5d5935"
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Same-run shadow decisions avoid between-run trajectory confounding but share one execution.",
+    "Three fixed-scene episodes per condition are not a general reliability estimate.",
+    "The deterministic cancel entry does not evaluate language-model skill selection.",
+    "StoppedGoalChecker does not govern cancellation or failure terminal handling."
+  ]
+}

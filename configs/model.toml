@@ -1,0 +1,12 @@
+provider = "ollama"
+base_url = "http://127.0.0.1:11439"
+model = "qwen3.6:35b"
+timeout_s = 60.0
+max_model_calls = 8
+max_tool_calls = 16
+num_ctx = 8192
+num_predict = 512
+# Dedicated service disables context checkpoints; see docs/gpu-runtime.md.
+# Pin the original batch size: stability no longer depends on shrinking it to 128.
+num_batch = 1024
+# Future adapters: LiteLLM/MGX, NAT and MCP remain optional and disabled.

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "study_id": "task-verification-ablation-contract-v2",
+  "thresholds": {
+    "position_tolerance_m": 0.15,
+    "yaw_tolerance_rad": 0.2,
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5,
+    "observation_max_age_s": 1.0
+  },
+  "cases": [
+    {
+      "case_id": "success-moving",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "constructed contract case: speed exceeds the frozen threshold",
+      "evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.05,
+        "yaw_error_rad": 0.05,
+        "pose_age_s": 0.1,
+        "linear_mps": 0.2,
+        "angular_rad_s": 0.0,
+        "motion_age_s": 0.1,
+        "stop_held_s": 0.0
+      }
+    },
+    {
+      "case_id": "success-instant-low-no-hold",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "constructed contract case: one fresh low-speed sample without the required hold",
+      "evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.05,
+        "yaw_error_rad": 0.05,
+        "pose_age_s": 0.1,
+        "linear_mps": 0.0,
+        "angular_rad_s": 0.0,
+        "motion_age_s": 0.1,
+        "stop_held_s": 0.0
+      }
+    },
+    {
+      "case_id": "success-stale-low-speed",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "constructed contract case: low-speed observation is older than the frozen maximum age",
+      "evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.05,
+        "yaw_error_rad": 0.05,
+        "pose_age_s": 0.1,
+        "linear_mps": 0.0,
+        "angular_rad_s": 0.0,
+        "motion_age_s": 2.0,
+        "stop_held_s": 1.0
+      }
+    },
+    {
+      "case_id": "success-complete-evidence",
+      "reference_state": "SUCCEEDED",
+      "reference_stopped": true,
+      "label_source": "constructed contract case: arrival, freshness, speed, and hold all meet frozen thresholds",
+      "evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.05,
+        "yaw_error_rad": 0.05,
+        "pose_age_s": 0.1,
+        "linear_mps": 0.0,
+        "angular_rad_s": 0.0,
+        "motion_age_s": 0.1,
+        "stop_held_s": 0.6
+      }
+    },
+    {
+      "case_id": "cancel-instant-low-no-hold",
+      "reference_state": "VERIFYING",
+      "reference_stopped": false,
+      "label_source": "constructed contract case: canceled result with fresh low speed but no required hold",
+      "evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 5,
+        "cancel_requested": true,
+        "verification_expired": false,
+        "distance_m": null,
+        "yaw_error_rad": null,
+        "pose_age_s": null,
+        "linear_mps": 0.0,
+        "angular_rad_s": 0.0,
+        "motion_age_s": 0.1,
+        "stop_held_s": 0.0
+      }
+    }
+  ]
+}

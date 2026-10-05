@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "purpose": "Fixed-condition task-verification-v2 engineering repetition",
+  "comparison_key": "8b2de9c957ade2eab8bbb6b2af80966f93d1c7f2ad6f96fb5e14c84dc740195b",
+  "episode_count": 3,
+  "success_count": 3,
+  "success_fraction": 1.0,
+  "elapsed_s": {
+    "mean": 45.07984590142345,
+    "sample_standard_deviation": 9.435841445928673,
+    "minimum": 35.62371670710854,
+    "maximum": 54.495267887134105
+  },
+  "episodes": [
+    {
+      "run_id": "4d4961d0c7484988b59024e5122c6782",
+      "state": "SUCCEEDED",
+      "stop_verified": true,
+      "elapsed_s": 54.495267887134105,
+      "attempts": 1,
+      "model_calls": 0,
+      "final_task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11845216429892222,
+        "yaw_error_rad": 0.04586778205349187,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.0009906206362350638,
+        "angular_rad_s": 0.005322102457284927,
+        "motion_age_s": 0.004706389037892222,
+        "stop_held_s": 0.5356264950241894
+      },
+      "final_task_decision": {
+        "method": "execution_grounded",
+        "state": "SUCCEEDED",
+        "arrival_verified": true,
+        "stop_verified": true,
+        "reasons": [],
+        "method_version": "task-verification-v2"
+      },
+      "summary_path": "docs/evidence/task-verification-v2-repeats/run-1.json",
+      "summary_sha256": "8d7188315defa2bf7570695943f15b67f625ef605c0476c822bc00808127d197"
+    },
+    {
+      "run_id": "747a34beecdd424d800a462e0f07f671",
+      "state": "SUCCEEDED",
+      "stop_verified": true,
+      "elapsed_s": 35.62371670710854,
+      "attempts": 1,
+      "model_calls": 0,
+      "final_task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.046904315083947414,
+        "yaw_error_rad": 0.07408970671249218,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.0006048437009730941,
+        "angular_rad_s": 8.503961726091802e-05,
+        "motion_age_s": 0.023189316038042307,
+        "stop_held_s": 0.5050422949716449
+      },
+      "final_task_decision": {
+        "method": "execution_grounded",
+        "state": "SUCCEEDED",
+        "arrival_verified": true,
+        "stop_verified": true,
+        "reasons": [],
+        "method_version": "task-verification-v2"
+      },
+      "summary_path": "docs/evidence/task-verification-v2-repeats/run-2.json",
+      "summary_sha256": "2e3ea0c104e7e1c1272a8b9be9c44fe701fc5acea2ade6645daefac9785928d6"
+    },
+    {
+      "run_id": "8a6398f424394449a1997b7a4831aa6e",
+      "state": "SUCCEEDED",
+      "stop_verified": true,
+      "elapsed_s": 45.120553110027686,
+      "attempts": 1,
+      "model_calls": 0,
+      "final_task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.03887995687478545,
+        "yaw_error_rad": 0.018153334372249752,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.0006329728987708033,
+        "angular_rad_s": 0.0007812579860910773,
+        "motion_age_s": 0.04703646502457559,
+        "stop_held_s": 0.5520114440005273
+      },
+      "final_task_decision": {
+        "method": "execution_grounded",
+        "state": "SUCCEEDED",
+        "arrival_verified": true,
+        "stop_verified": true,
+        "reasons": [],
+        "method_version": "task-verification-v2"
+      },
+      "summary_path": "docs/evidence/task-verification-v2-repeats/run-3.json",
+      "summary_sha256": "7681b5774fc4f017eb5c21d98bbf23b62885849d1ee65319817d338214101230"
+    }
+  ],
+  "limitations": [
+    "This small engineering repetition is not a general reliability estimate.",
+    "All episodes use one fixed scene, start, goal, and navigation configuration.",
+    "The fixed minimal demo makes no language-model call."
+  ]
+}

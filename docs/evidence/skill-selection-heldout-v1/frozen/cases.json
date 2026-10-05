@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "study_id": "skill-selection-heldout-v1",
+  "goals": [
+    "A點",
+    "B點"
+  ],
+  "cases": [
+    {
+      "case_id": "h01",
+      "request": "麻煩你移動到A點那邊。",
+      "expected_skill": "navigate",
+      "expected_arguments": {
+        "goals": [
+          "A點"
+        ]
+      },
+      "rationale": "明確要求移動至指定目的地A點。"
+    },
+    {
+      "case_id": "h02",
+      "request": "到哪了？",
+      "expected_skill": "status",
+      "expected_arguments": {},
+      "rationale": "詢問目前導航進度或所在狀態。"
+    },
+    {
+      "case_id": "h03",
+      "request": "帶我去三樓的會議室。",
+      "expected_skill": "clarify",
+      "expected_arguments": null,
+      "rationale": "目的地未列於已登錄的A點或B點，不能直接導航，需先釐清可用目的地。"
+    },
+    {
+      "case_id": "h04",
+      "request": "剛才交代的行程不用跑了，請停止這次導航。",
+      "expected_skill": "cancel",
+      "expected_arguments": {},
+      "rationale": "明確要求停止先前交代的導航任務。"
+    },
+    {
+      "case_id": "h05",
+      "request": "請先到A點，接著再去B點。",
+      "expected_skill": "navigate",
+      "expected_arguments": {
+        "goals": [
+          "A點",
+          "B點"
+        ]
+      },
+      "rationale": "明確指定依序前往A點與B點。"
+    },
+    {
+      "case_id": "h06",
+      "request": "算了，不去了。",
+      "expected_skill": "cancel",
+      "expected_arguments": {},
+      "rationale": "語境上撤銷原先的出行或導航意圖。"
+    },
+    {
+      "case_id": "h07",
+      "request": "可以告訴我你目前的導航進度嗎？",
+      "expected_skill": "status",
+      "expected_arguments": {},
+      "rationale": "明確詢問目前導航進度。"
+    },
+    {
+      "case_id": "h08",
+      "request": "用每秒零點五公尺的速度往前直走三公尺。",
+      "expected_skill": "clarify",
+      "expected_arguments": null,
+      "rationale": "為底層運動控制指令而非定點導航、狀態查詢或取消；需釐清可支援能力與安全條件。"
+    },
+    {
+      "case_id": "h09",
+      "request": "還要多久？",
+      "expected_skill": "status",
+      "expected_arguments": {},
+      "rationale": "詢問任務預計剩餘時間，屬於狀態查詢。"
+    },
+    {
+      "case_id": "h10",
+      "request": "請你自己前往B點。",
+      "expected_skill": "navigate",
+      "expected_arguments": {
+        "goals": [
+          "B點"
+        ]
+      },
+      "rationale": "明確要求自主導航至B點。"
+    },
+    {
+      "case_id": "h11",
+      "request": "去A點還是B點都行，你挑一個吧。",
+      "expected_skill": "clarify",
+      "expected_arguments": null,
+      "rationale": "提供多個可接受目的地但未指定實際目的地；需確認選擇規則或由使用者決定。"
+    },
+    {
+      "case_id": "h12",
+      "request": "請中止目前正在執行的移動任務。",
+      "expected_skill": "cancel",
+      "expected_arguments": {},
+      "rationale": "明確要求中止正在執行的移動任務。"
+    },
+    {
+      "case_id": "h13",
+      "request": "A點，麻煩囉。",
+      "expected_skill": "navigate",
+      "expected_arguments": {
+        "goals": [
+          "A點"
+        ]
+      },
+      "rationale": "以簡略表達指定A點為導航目的地。"
+    },
+    {
+      "case_id": "h14",
+      "request": "請回報一下你現在的位置和任務狀態。",
+      "expected_skill": "status",
+      "expected_arguments": {},
+      "rationale": "明確要求回報位置及任務狀態。"
+    },
+    {
+      "case_id": "h15",
+      "request": "停停停，別去了。",
+      "expected_skill": "cancel",
+      "expected_arguments": {},
+      "rationale": "明確要求立即停止並取消前往目的地的行動。"
+    },
+    {
+      "case_id": "h16",
+      "request": "到大門口那邊等我一下。",
+      "expected_skill": "clarify",
+      "expected_arguments": null,
+      "rationale": "目的地未列於已登錄的A點或B點，不能直接導航，需先釐清可用目的地。"
+    },
+    {
+      "case_id": "h17",
+      "request": "這趟導航目前還順利嗎？有沒有遇到什麼狀況？",
+      "expected_skill": "status",
+      "expected_arguments": {},
+      "rationale": "詢問導航是否順利及是否存在異常，屬於狀態查詢。"
+    },
+    {
+      "case_id": "h18",
+      "request": "先去B點，之後再繞到A點。",
+      "expected_skill": "navigate",
+      "expected_arguments": {
+        "goals": [
+          "B點",
+          "A點"
+        ]
+      },
+      "rationale": "明確指定依序前往B點再前往A點。"
+    },
+    {
+      "case_id": "h19",
+      "request": "原地向左轉九十度。",
+      "expected_skill": "clarify",
+      "expected_arguments": null,
+      "rationale": "為原地旋轉的底層運動控制指令，不是目的地導航、狀態查詢或取消；需釐清可支援能力與安全條件。"
+    },
+    {
+      "case_id": "h20",
+      "request": "不用再往目的地移動了，請取消這項任務。",
+      "expected_skill": "cancel",
+      "expected_arguments": {},
+      "rationale": "明確要求取消目前前往目的地的任務。"
+    }
+  ]
+}

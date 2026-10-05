@@ -1,0 +1,82 @@
+{
+  "case": "arrival",
+  "passed": true,
+  "wrapper_exit_code": 0,
+  "mission_result": {
+    "runner_exit_code": 0,
+    "success": true,
+    "run_count": 1,
+    "run": "/home/nvidia/JenLLM/runs/thesis-v1-task-agent-final-02/arrival/batch/runs/99debb5402cf4b56b33b2cbd287bd998",
+    "state": "SUCCEEDED",
+    "stop_verified": true,
+    "evaluation": {
+      "schema_version": 1,
+      "scope": "whole_mission",
+      "run_id": "99debb5402cf4b56b33b2cbd287bd998",
+      "backend": "nav2",
+      "policy": "rules",
+      "model_digest": "07d35212591fc27746f0a317c975a6d68754fb38e9053d82e25f06057af28522",
+      "mission_name": "minimal-nominal-demo",
+      "comparison_key": "385c3e27668eb855f5f062ba79af1a138d8b708866e8f0118e8cc7a29336563f",
+      "state": "SUCCEEDED",
+      "autonomous_success": true,
+      "completed_visits": 1,
+      "required_visits": 1,
+      "elapsed_s": 43.62762721790932,
+      "within_deadline": true,
+      "attempts": 1,
+      "model_calls": 1,
+      "input_tokens": 496,
+      "output_tokens": 29,
+      "model_elapsed_s": 1.646997103933245,
+      "diagnostic_calls": 0,
+      "recovery_actions": 0,
+      "invalid_recoveries": 0,
+      "errors": [],
+      "reason": "all required visits verified"
+    }
+  },
+  "control_result": {
+    "selected_skill": "status",
+    "arguments": {},
+    "error": null,
+    "observation": {
+      "schema_version": 1,
+      "run_id": "99debb5402cf4b56b33b2cbd287bd998",
+      "backend": "nav2",
+      "state": "RUNNING",
+      "reason": "",
+      "elapsed_s": 15.296655487036332,
+      "policy": "rules",
+      "visits": [
+        {
+          "visit_id": 0,
+          "goal": "demo_goal",
+          "state": "RUNNING",
+          "attempts": []
+        }
+      ],
+      "current_task": {
+        "task_id": "0c13b3a78da6486abc2e46da69f8263f",
+        "goal_id": "8c7a0474-3e2d-4cd3-a526-71da3a85ba1d",
+        "goal": "demo_goal",
+        "state": "RUNNING",
+        "cancel_requested": false,
+        "stop_verified": false,
+        "timed_out": false,
+        "detail": "Nav2 accepted goal",
+        "distance_remaining": 1.8853555917739868,
+        "goal_distance_m": null,
+        "yaw_remaining_rad": null
+      },
+      "diagnostic_calls": 0,
+      "recovery_model_calls": 0,
+      "planning_model_calls": 1,
+      "reorders": 0,
+      "recovery_wait_elapsed_s": 0.0,
+      "snapshot_age_s": 0.0020613670349121094,
+      "note": "Saved snapshot, not proof the process is alive. Never automatically resume."
+    },
+    "note": "Result is execution evidence; cancellation request is not confirmed stop."
+  }
+}

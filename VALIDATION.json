@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-05",
+  "environment": "fresh isolated uv environment; CPython 3.12.3 on Linux aarch64",
+  "source_code_changes": false,
+  "uv_sync_frozen": "passed",
+  "initial_offline_sync": "failed due to missing cache; frozen online sync succeeded",
+  "pytest": {
+    "passed": 160,
+    "duration_s": 1.89
+  },
+  "ruff": "passed",
+  "synthetic_demo": "passed",
+  "reanalysis": [
+    {
+      "generated": "reports/reproduced-ablation.json",
+      "reference": "docs/evidence/task-verification-ablation-v2/report.json",
+      "comparison": "methods/predictions and paired comparison",
+      "matched": true
+    },
+    {
+      "generated": "reports/reproduced-fault-injection.json",
+      "reference": "docs/evidence/task-verification-fault-injection-v1/report.json",
+      "comparison": "methods/predictions and paired comparison",
+      "matched": true
+    },
+    {
+      "generated": "reports/reproduced-live-observations.json",
+      "reference": "docs/evidence/thesis-v1-validation/verifier-ablation-v2.json",
+      "comparison": "methods/predictions and paired comparison",
+      "matched": true
+    },
+    {
+      "generated": "reports/reproduced-shared-guard.json",
+      "reference": "docs/evidence/skill-selection-heldout-v1/evaluation/shared-guard-analysis.json",
+      "comparison": "methods/predictions and paired comparison",
+      "matched": true
+    },
+    {
+      "generated": "reports/reproduced-stop-confirmation.json",
+      "reference": "docs/evidence/stopped-goal-checker-nohold-v1/report.json",
+      "comparison": "complete report",
+      "matched": true
+    }
+  ],
+  "new_model_inference": false,
+  "new_ros_initialization": false,
+  "new_simulation_navigation": false,
+  "real_vehicle_validation": false,
+  "limits": "local isolated reproduction, not independent external replication"
+}

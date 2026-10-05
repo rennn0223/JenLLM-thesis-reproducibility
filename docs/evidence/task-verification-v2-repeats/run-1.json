@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "purpose": "Online task-verification-v2 pilot with sampled simulator-side motion reference",
+  "run_id": "4d4961d0c7484988b59024e5122c6782",
+  "runner_exit_code": 0,
+  "state": "SUCCEEDED",
+  "stop_verified": true,
+  "elapsed_s": 54.495267887134105,
+  "attempts": 1,
+  "model_calls": 0,
+  "autonomous_success": true,
+  "comparison_key": "8b2de9c957ade2eab8bbb6b2af80966f93d1c7f2ad6f96fb5e14c84dc740195b",
+  "thresholds": {
+    "stop_speed_mps": 0.02,
+    "stop_angular_rad_s": 0.03,
+    "stop_hold_s": 0.5
+  },
+  "observations": [
+    {
+      "task_monotonic_s": 1923537.204408685,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.1186679689393396,
+        "yaw_error_rad": 0.1242791157981469,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.0683170401674725,
+        "angular_rad_s": 0.38954201340675354,
+        "motion_age_s": 0.03688074415549636,
+        "stop_held_s": null
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": true,
+        "stop_verified": false,
+        "reasons": [
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923537.38927036,
+      "physics_sample_offset_s": 0.18486167513765395,
+      "physics_linear_mps": 0.0683318434415946,
+      "physics_angular_rad_s": 0.38993216492794136,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923537.405638435,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11866579672418956,
+        "yaw_error_rad": 0.11126384153899173,
+        "pose_age_s": -0.016666667999999163,
+        "linear_mps": 0.06833167033423546,
+        "angular_rad_s": 0.389930784702301,
+        "motion_age_s": 0.0017677999567240477,
+        "stop_held_s": null
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": false,
+        "stop_verified": false,
+        "reasons": [
+          "arrival_not_verified",
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923537.38927036,
+      "physics_sample_offset_s": 0.01636807480826974,
+      "physics_linear_mps": 0.0683318434415946,
+      "physics_angular_rad_s": 0.38993216492794136,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923537.425427277,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11866579672418956,
+        "yaw_error_rad": 0.11126384153899173,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.06833167033423546,
+        "angular_rad_s": 0.389930784702301,
+        "motion_age_s": 0.021358896978199482,
+        "stop_held_s": null
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": true,
+        "stop_verified": false,
+        "reasons": [
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923537.38927036,
+      "physics_sample_offset_s": 0.0361569169908762,
+      "physics_linear_mps": 0.0683318434415946,
+      "physics_angular_rad_s": 0.38993216492794136,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923538.01181741,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11851796079458328,
+        "yaw_error_rad": 0.05435005009883323,
+        "pose_age_s": -3.552713678800501e-15,
+        "linear_mps": 0.04211999398255078,
+        "angular_rad_s": 0.24351291358470917,
+        "motion_age_s": 0.0039960339199751616,
+        "stop_held_s": null
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": false,
+        "stop_verified": false,
+        "reasons": [
+          "arrival_not_verified",
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923538.026294212,
+      "physics_sample_offset_s": 0.014476802200078964,
+      "physics_linear_mps": 0.035107822649748266,
+      "physics_angular_rad_s": 0.20054034731089698,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923538.112890559,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11847000521626559,
+        "yaw_error_rad": 0.0476616704829749,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.020284917712217285,
+        "angular_rad_s": 0.11456133425235748,
+        "motion_age_s": 0.011142035014927387,
+        "stop_held_s": null
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": true,
+        "stop_verified": false,
+        "reasons": [
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923538.026294212,
+      "physics_sample_offset_s": 0.08659634692594409,
+      "physics_linear_mps": 0.035107822649748266,
+      "physics_angular_rad_s": 0.20054034731089698,
+      "physics_sampled_stop_hold": {
+        "sample_count": 0,
+        "duration_s": 0.0,
+        "maximum_gap_s": null,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923538.415201283,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11845229177359563,
+        "yaw_error_rad": 0.04564953950727382,
+        "pose_age_s": -0.016666667999999163,
+        "linear_mps": 0.00267190024059165,
+        "angular_rad_s": 0.014014753513038158,
+        "motion_age_s": 0.0007437150925397873,
+        "stop_held_s": 0.23371610697358847
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": false,
+        "stop_verified": false,
+        "reasons": [
+          "arrival_not_verified",
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923538.530685779,
+      "physics_sample_offset_s": 0.11548449588008225,
+      "physics_linear_mps": 0.0007541414778059208,
+      "physics_angular_rad_s": 0.0037435211765526792,
+      "physics_sampled_stop_hold": {
+        "sample_count": 4,
+        "duration_s": 1.9022565421182662,
+        "maximum_gap_s": 0.7131149449851364,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923538.436226643,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11845229177359563,
+        "yaw_error_rad": 0.04564953950727382,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.00267190024059165,
+        "angular_rad_s": 0.014014753513038158,
+        "motion_age_s": 0.0215518269687891,
+        "stop_held_s": 0.2545242188498378
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "VERIFYING",
+        "arrival_verified": true,
+        "stop_verified": false,
+        "reasons": [
+          "stop_not_verified"
+        ],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923538.530685779,
+      "physics_sample_offset_s": 0.09445913601666689,
+      "physics_linear_mps": 0.0007541414778059208,
+      "physics_angular_rad_s": 0.0037435211765526792,
+      "physics_sampled_stop_hold": {
+        "sample_count": 4,
+        "duration_s": 1.9022565421182662,
+        "maximum_gap_s": 0.7131149449851364,
+        "brackets_task_event": false,
+        "verified": false
+      }
+    },
+    {
+      "task_monotonic_s": 1923538.717037175,
+      "task_evidence": {
+        "lifecycle_state": "VERIFYING",
+        "nav2_status": 4,
+        "cancel_requested": false,
+        "verification_expired": false,
+        "distance_m": 0.11845216429892222,
+        "yaw_error_rad": 0.04586778205349187,
+        "pose_age_s": 0.0,
+        "linear_mps": 0.0009906206362350638,
+        "angular_rad_s": 0.005322102457284927,
+        "motion_age_s": 0.004706389037892222,
+        "stop_held_s": 0.5356264950241894
+      },
+      "task_decision": {
+        "method": "execution_grounded",
+        "state": "SUCCEEDED",
+        "arrival_verified": true,
+        "stop_verified": true,
+        "reasons": [],
+        "method_version": "task-verification-v2"
+      },
+      "physics_sample_monotonic_s": 1923538.530685779,
+      "physics_sample_offset_s": 0.18635139614343643,
+      "physics_linear_mps": 0.0007541414778059208,
+      "physics_angular_rad_s": 0.0037435211765526792,
+      "physics_sampled_stop_hold": {
+        "sample_count": 4,
+        "duration_s": 1.9022565421182662,
+        "maximum_gap_s": 0.7131149449851364,
+        "brackets_task_event": true,
+        "verified": true
+      }
+    }
+  ],
+  "sources": {
+    "task_events": "batch/runs/4d4961d0c7484988b59024e5122c6782/events.jsonl",
+    "physics_events": "batch/episode-0000/scene-events.jsonl",
+    "navigation_config": "batch/inputs/navigation.toml",
+    "result": "demo-result.json"
+  },
+  "source_sha256": {
+    "task_events": "68810fe23cbf94fd5fbd6dd19ea1ef74c224f7afb1b21fb24a910b4afeba6057",
+    "physics_events": "96f3a62d16db688047b753b97e130afff3458da4d09320900ac5650c61c49fc8",
+    "navigation_config": "18e1a4c03ed52deb9a3706a43ec7fb17d8f67442b06f96fef7086453127c5e95",
+    "result": "8cb6afef36b7726524d5fbc9be4ef2a54e16fae28d5219275a2f95b37ebcfcda"
+  },
+  "limitations": [
+    "This is one fixed-goal pilot and is not a reliability estimate.",
+    "The fixed minimal demo makes no language-model call.",
+    "PhysX samples cross-check motion only, not independent goal arrival.",
+    "The sampled stop window cannot exclude motion between samples."
+  ]
+}

@@ -1,0 +1,28 @@
+# READ-ONLY PREFLIGHT TEMPLATE. This profile is not accepted by motion commands.
+# Every ROS name and threshold below is an unverified starting hypothesis for the
+# physical Ackermann platform. Copy this file and replace values from live inspection.
+environment = "real"
+backend = "nav2"
+domain_id = 0
+action = "/navigate_to_pose"
+path_action = "/compute_path_to_pose"
+cmd_vel_topic = "/cmd_vel"
+diagnostic_timeout_s = 3.0
+frame = "map"
+base_frame = "base_link"
+odom_topic = "/odom"
+
+# Development defaults only. They are not physical-vehicle acceptance thresholds.
+task_timeout_s = 120.0
+verification_timeout_s = 5.0
+position_tolerance_m = 0.15
+yaw_tolerance_rad = 0.2
+stop_speed_mps = 0.02
+stop_angular_rad_s = 0.03
+stop_hold_s = 0.5
+observation_max_age_s = 1.0
+clock_skew_tolerance_s = 0.05
+
+# Keep empty during the no-motion inventory. Register a surveyed pose only in a
+# later, separately reviewed physical pilot profile.
+[goals]

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reconciled_at": "2026-10-01T09:32:55.496272+00:00",
+  "scope": "stopped_owned_simulation_only",
+  "marker": {
+    "goal_id": "bb7fd8cc-e6f5-4937-b794-9532f04e966d",
+    "domain_id": 42,
+    "action": "/navigate_to_pose",
+    "run_id": "1f484038b006475fb5b12c7eb446efdb"
+  },
+  "marker_sha256": "b62ce3f53bb76712ab55b3ed2ee9e511e675b9bdcce92e02d12bcecf3ae05db5",
+  "run_path": "/home/nvidia/JenLLM/runs/thesis-v1-nominal-03/batch/runs/1f484038b006475fb5b12c7eb446efdb",
+  "simulator_record": "/home/nvidia/JenLLM/runs/thesis-v1-nominal-03/batch/episode-0000/simulator.json",
+  "ros_result_status": 4,
+  "stopped": true,
+  "simulator_stopped": true,
+  "goal_sent": false,
+  "old_outcome_unchanged": true
+}

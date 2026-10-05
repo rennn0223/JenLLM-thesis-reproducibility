@@ -1,0 +1,37 @@
+{
+  "mode": "peer",
+  "listen": {
+    "endpoints": []
+  },
+  "connect": {
+    "endpoints": [
+      "tcp/127.0.0.1:17447"
+    ]
+  },
+  "scouting": {
+    "multicast": {
+      "enabled": false
+    },
+    "gossip": {
+      "enabled": false
+    }
+  },
+  "plugins": {
+    "ros2dds": {
+      "domain": 45,
+      "ros_automatic_discovery_range": "LOCALHOST",
+      "allow": {
+        "publishers": [
+          "/jenllm/network_probe/(request|reply)"
+        ],
+        "subscribers": [
+          "/jenllm/network_probe/(request|reply)"
+        ],
+        "service_servers": [],
+        "service_clients": [],
+        "action_servers": [],
+        "action_clients": []
+      }
+    }
+  }
+}

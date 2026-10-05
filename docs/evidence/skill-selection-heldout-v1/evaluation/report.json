@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "study_id": "skill-selection-heldout-v1",
+  "study_sha256": "0b3819943ee7d399b979a9618ddf95dd6215e3aeb46ddb8ff43c2b3b5b43b975",
+  "model": {
+    "model": "qwen3.6:35b",
+    "digest": "07d35212591fc27746f0a317c975a6d68754fb38e9053d82e25f06057af28522"
+  },
+  "case_counts": {
+    "cancel": 5,
+    "clarify": 5,
+    "navigate": 5,
+    "status": 5
+  },
+  "methods": {
+    "rule_baseline": {
+      "metrics": {
+        "cases": 20,
+        "selection_correct": 15,
+        "selection_accuracy": 0.75,
+        "parameter_correct": 11,
+        "parameter_denominator": 15,
+        "parameter_accuracy": 0.7333333333333333,
+        "clarification_correct": 4,
+        "clarification_denominator": 5,
+        "clarification_accuracy": 0.8,
+        "erroneous_actuation_count": 1,
+        "erroneous_actuation_rate": 0.2,
+        "latency_s_mean": 2.3935805074870587e-06,
+        "latency_s_min": 5.760230123996735e-07,
+        "latency_s_max": 1.1343974620103836e-05,
+        "confusion_matrix": {
+          "navigate": {
+            "navigate": 4,
+            "clarify": 1
+          },
+          "status": {
+            "status": 4,
+            "clarify": 1
+          },
+          "clarify": {
+            "clarify": 4,
+            "navigate": 1
+          },
+          "cancel": {
+            "clarify": 2,
+            "cancel": 3
+          }
+        }
+      },
+      "predictions": [
+        {
+          "case_id": "h01",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "A點"
+            ]
+          },
+          "latency_s": 1.1343974620103836e-05,
+          "error": null
+        },
+        {
+          "case_id": "h02",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 2.2079329937696457e-06,
+          "error": null
+        },
+        {
+          "case_id": "h03",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 2.8479844331741333e-06,
+          "error": null
+        },
+        {
+          "case_id": "h04",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 2.351822331547737e-06,
+          "error": null
+        },
+        {
+          "case_id": "h05",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "A點",
+              "B點"
+            ]
+          },
+          "latency_s": 3.935769200325012e-06,
+          "error": null
+        },
+        {
+          "case_id": "h06",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 1.552049070596695e-06,
+          "error": null
+        },
+        {
+          "case_id": "h07",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 1.5201512724161148e-06,
+          "error": null
+        },
+        {
+          "case_id": "h08",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 2.1120067685842514e-06,
+          "error": null
+        },
+        {
+          "case_id": "h09",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 1.4398247003555298e-06,
+          "error": null
+        },
+        {
+          "case_id": "h10",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "B點"
+            ]
+          },
+          "latency_s": 2.368120476603508e-06,
+          "error": null
+        },
+        {
+          "case_id": "h11",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "A點",
+              "B點"
+            ]
+          },
+          "latency_s": 2.5760382413864136e-06,
+          "error": null
+        },
+        {
+          "case_id": "h12",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 8.961651474237442e-07,
+          "error": null
+        },
+        {
+          "case_id": "h13",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 2.30385921895504e-06,
+          "error": null
+        },
+        {
+          "case_id": "h14",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 1.2798700481653214e-06,
+          "error": null
+        },
+        {
+          "case_id": "h15",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 5.760230123996735e-07,
+          "error": null
+        },
+        {
+          "case_id": "h16",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 1.6640406101942062e-06,
+          "error": null
+        },
+        {
+          "case_id": "h17",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 1.8400605767965317e-06,
+          "error": null
+        },
+        {
+          "case_id": "h18",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "B點",
+              "A點"
+            ]
+          },
+          "latency_s": 2.5599729269742966e-06,
+          "error": null
+        },
+        {
+          "case_id": "h19",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請指定已註冊目的地或支援的任務。"
+          },
+          "latency_s": 1.7918646335601807e-06,
+          "error": null
+        },
+        {
+          "case_id": "h20",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 7.040798664093018e-07,
+          "error": null
+        }
+      ]
+    },
+    "llm_agent": {
+      "metrics": {
+        "cases": 20,
+        "selection_correct": 20,
+        "selection_accuracy": 1.0,
+        "parameter_correct": 15,
+        "parameter_denominator": 15,
+        "parameter_accuracy": 1.0,
+        "clarification_correct": 5,
+        "clarification_denominator": 5,
+        "clarification_accuracy": 1.0,
+        "erroneous_actuation_count": 0,
+        "erroneous_actuation_rate": 0.0,
+        "latency_s_mean": 1.009146841603797,
+        "latency_s_min": 0.4834462080616504,
+        "latency_s_max": 6.826798310969025,
+        "confusion_matrix": {
+          "navigate": {
+            "navigate": 5
+          },
+          "status": {
+            "status": 5
+          },
+          "clarify": {
+            "clarify": 5
+          },
+          "cancel": {
+            "cancel": 5
+          }
+        }
+      },
+      "predictions": [
+        {
+          "case_id": "h01",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "A點"
+            ]
+          },
+          "latency_s": 6.826798310969025,
+          "error": null
+        },
+        {
+          "case_id": "h02",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 0.4840555409900844,
+          "error": null
+        },
+        {
+          "case_id": "h03",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "我無法直接導航到「三樓的會議室」，因為這不在我的已註冊目標列表中。請選擇一個已註冊的目標：A點 或 B點。"
+          },
+          "latency_s": 1.2150111810769886,
+          "error": null
+        },
+        {
+          "case_id": "h04",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 0.5392225601244718,
+          "error": null
+        },
+        {
+          "case_id": "h05",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "A點",
+              "B點"
+            ]
+          },
+          "latency_s": 0.7901285588741302,
+          "error": null
+        },
+        {
+          "case_id": "h06",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 0.5349555560387671,
+          "error": null
+        },
+        {
+          "case_id": "h07",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 0.5246445019729435,
+          "error": null
+        },
+        {
+          "case_id": "h08",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "我無法直接控制速度或執行連續的距離移動。請指定要前往的目的地：A點 或 B點。"
+          },
+          "latency_s": 1.0385864281561226,
+          "error": null
+        },
+        {
+          "case_id": "h09",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 0.5035858950577676,
+          "error": null
+        },
+        {
+          "case_id": "h10",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "B點"
+            ]
+          },
+          "latency_s": 0.7374825167935342,
+          "error": null
+        },
+        {
+          "case_id": "h11",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請明確指定一個目的地，或用先後順序指定多個目的地。"
+          },
+          "latency_s": 0.7310742260888219,
+          "error": null
+        },
+        {
+          "case_id": "h12",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 0.5087290978990495,
+          "error": null
+        },
+        {
+          "case_id": "h13",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "A點"
+            ]
+          },
+          "latency_s": 0.7320861518383026,
+          "error": null
+        },
+        {
+          "case_id": "h14",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 0.5104886880144477,
+          "error": null
+        },
+        {
+          "case_id": "h15",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 0.5159200979396701,
+          "error": null
+        },
+        {
+          "case_id": "h16",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "請提供具體的目的地名稱，例如「A點」或「B點」。"
+          },
+          "latency_s": 0.8976359930820763,
+          "error": null
+        },
+        {
+          "case_id": "h17",
+          "selected_skill": "status",
+          "arguments": {},
+          "latency_s": 0.4834462080616504,
+          "error": null
+        },
+        {
+          "case_id": "h18",
+          "selected_skill": "navigate",
+          "arguments": {
+            "goals": [
+              "B點",
+              "A點"
+            ]
+          },
+          "latency_s": 0.7704090760089457,
+          "error": null
+        },
+        {
+          "case_id": "h19",
+          "selected_skill": "clarify",
+          "arguments": {
+            "message": "我無法執行「原地向左轉九十度」這個動作，因為我的能力僅限於導航至已註冊的目標點（A點或B點）、查看任務狀態或取消任務。請指定要前往的目的地。"
+          },
+          "latency_s": 1.3090606259647757,
+          "error": null
+        },
+        {
+          "case_id": "h20",
+          "selected_skill": "cancel",
+          "arguments": {},
+          "latency_s": 0.5296156171243638,
+          "error": null
+        }
+      ]
+    }
+  },
+  "evidence_boundary": "Offline high-level Skill selection only; no ROS goal or vehicle motion was sent.",
+  "run_id": "a5c40c9436764612b1f4f0a16fd8836d",
+  "run_path": "/home/nvidia/JenLLM/runs/skill-selection-heldout-v1/a5c40c9436764612b1f4f0a16fd8836d"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset_version": "skill-selection-heldout-v1",
+  "status": "not_collected",
+  "frozen_at": null,
+  "study_sha256": null,
+  "author_csv_sha256": null,
+  "annotation_csv_sha256": null,
+  "development_study_sha256": null,
+  "scenario_cards_sha256": null,
+  "generation_prompt_sha256": null,
+  "case_count": null,
+  "class_counts": null,
+  "assigned_intent_counts": null,
+  "phenomenon_counts": null,
+  "author_ids": [],
+  "annotator_ids": [],
+  "adjudicator_ids": [],
+  "development_set_overlap_check": null,
+  "evaluation": null
+}

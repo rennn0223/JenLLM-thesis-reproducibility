@@ -1,0 +1,29 @@
+[project]
+name = "jenllm"
+version = "0.1.0"
+description = "Single-agent ROS 2 navigation research prototype"
+requires-python = ">=3.12,<3.13"
+dependencies = ["langgraph>=1,<2", "httpx>=0.28,<1", "jsonschema>=4,<5"]
+
+[project.scripts]
+jenllm = "jenllm.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = ["pytest>=8,<9", "ruff>=0.12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]

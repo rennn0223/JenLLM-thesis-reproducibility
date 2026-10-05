@@ -1,0 +1,16 @@
+# Apply the inherited physical footprint, without planning padding.
+# Removed returns become NaN, never a fabricated free-space ray.
+/**:
+  ros__parameters:
+    use_sim_time: true
+scan_to_scan_filter_chain:
+  ros__parameters:
+    filter1:
+      name: carter_body
+      type: laser_filters/LaserScanPolygonFilter
+      params:
+        polygon_frame: base_link
+        polygon: '[[0.14, 0.25], [0.14, -0.25], [-0.607, -0.25], [-0.607, 0.25]]'
+        polygon_padding: 0.0
+        invert: false
+        footprint_topic: /jenllm/body_filter_footprint

@@ -1,0 +1,28 @@
+{
+  "scene": "/home/nvidia/Documents/IsaacData/JenAI.usd",
+  "domain_id": 214,
+  "phase": "stopped",
+  "original_saved": false,
+  "pid": 4008223,
+  "vision_fixture": {
+    "scenario": "obstacle",
+    "topic": "/jenllm_vision_turn/rgb"
+  },
+  "contexts": [
+    "/World/ROS_Clock/ros2_context",
+    "/World/Nova_Carter_ROS/front_hawk/ros2_context",
+    "/World/Nova_Carter_ROS/right_hawk/ros2_context",
+    "/World/Nova_Carter_ROS/left_hawk/ros2_context",
+    "/World/Nova_Carter_ROS/back_hawk/ros2_context",
+    "/World/Nova_Carter_ROS/ros_lidars/ros2_context",
+    "/World/Nova_Carter_ROS/transform_tree_odometry/ros2_context",
+    "/World/Nova_Carter_ROS/differential_drive/ros2_context",
+    "/World/Nova_Carter_ROS/front_owl/ros2_context",
+    "/World/Nova_Carter_ROS/back_owl/ros2_context",
+    "/World/Nova_Carter_ROS/left_owl/ros2_context",
+    "/World/Nova_Carter_ROS/right_owl/ros2_context",
+    "/World/Nova_Carter_ROS/chassis_imu/ros2_context"
+  ],
+  "started_at_unix": 1791432557.6940355,
+  "stopped_at_unix": 1791432570.5301893
+}

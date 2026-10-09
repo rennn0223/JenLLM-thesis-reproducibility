@@ -72,6 +72,13 @@ def navigation_config(path, *, require_goals=True, allow_real_read_only=False):
             raise ValueError("Invalid goal registration")
         if any(type(v) not in (int, float) or not math.isfinite(v) for v in pose.values()):
             raise ValueError("Goal coordinates must be finite numbers")
+    labels = config.get("goal_labels", {})
+    if not isinstance(labels, dict) or any(
+            name not in goals or not isinstance(label, str) or not label.strip()
+            or len(label) > 40 for name, label in labels.items()):
+        raise ValueError("Invalid destination labels")
+    if len(set(labels.values())) != len(labels):
+        raise ValueError("Destination labels must be unique")
     return config, digest
 
 

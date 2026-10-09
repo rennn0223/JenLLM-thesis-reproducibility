@@ -18,6 +18,14 @@ class OllamaModel:
                 return {"model": item["name"], "digest": item["digest"]}
         raise ValueError("Configured model is not installed; no implicit pull or fallback")
 
+    def require_capability(self, capability):
+        response = self.client.post("/api/show", json={"model": self.config["model"]})
+        response.raise_for_status()
+        capabilities = response.json().get("capabilities", [])
+        if capability not in capabilities:
+            raise ValueError(f"Configured model does not advertise {capability} capability")
+        return capabilities
+
     def chat(self, messages, tools):
         started = time.monotonic()
         usage = {"model": self.config["model"], "input_tokens": None, "output_tokens": None}

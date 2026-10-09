@@ -1,0 +1,1 @@
+{"state": "DISCOVERED", "domain_id": 214, "topics": [], "observed_at": 1791432644.1072457, "discovery_s": 2.511554726981558, "scope": "local ROS graph snapshot; no topic payload received", "motion_published": false, "payload_subscribed": false}

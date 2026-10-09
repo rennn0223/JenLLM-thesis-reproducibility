@@ -1,0 +1,1 @@
+{"source_run": "runs/vision-turn-obstacle/75ff48b26663495cad137ff95349e29a", "elapsed_s": 0.9282518530089874, "response": {"role": "assistant", "content": "{\"obstacle_ahead\":true,\"action\":\"turn_right\",\"angle_deg\":90}"}, "decision": {"obstacle_ahead": true, "action": "turn_right", "angle_deg": 90}}

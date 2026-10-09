@@ -18,6 +18,9 @@ from .skills import Skills
 
 
 def main():
+    if sys.argv[1:2] == ["support"]:
+        from .support import main as support_main
+        return support_main(sys.argv[2:])
     parser = argparse.ArgumentParser(description="Single-agent simulation navigation prototype")
     parser.add_argument(
         "command",

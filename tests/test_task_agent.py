@@ -71,3 +71,20 @@ def test_execution_error_does_not_claim_no_goal_sent(tmp_path):
     result = agent.ask('go A')
     assert result['observation'] == {'state': 'EXECUTION_ERROR'}
     assert result['error'] == 'RuntimeError'
+
+
+def test_display_names_are_model_context_and_ambiguous_names_do_not_execute(tmp_path):
+    calls = []
+
+    class Capture(Model):
+        def chat(self, messages, tools):
+            assert '入口' in messages[0]['content'] and '出口' in messages[0]['content']
+            return super().chat(messages, tools)
+
+    agent = TaskAgent(Capture('navigate', {'goals': ['A']}), {'A': {}, 'B': {}},
+                      lambda *a: calls.append(a), RunLog(tmp_path, {}),
+                      goal_labels={'A': '入口', 'B': '出口'})
+    result = agent.ask('我要去入口或出口')
+    assert result['selected_skill'] == 'clarify'
+    assert result['observation']['state'] == 'CLARIFICATION_REQUIRED'
+    assert calls == []

@@ -1,44 +1,53 @@
 {
-  "date": "2026-10-05",
-  "environment": "fresh isolated uv environment; CPython 3.12.3 on Linux aarch64",
-  "source_code_changes": false,
+  "date": "2026-10-09",
+  "version": "2.0.0",
   "uv_sync_frozen": "passed",
-  "initial_offline_sync": "failed due to missing cache; frozen online sync succeeded",
   "pytest": {
-    "passed": 160,
-    "duration_s": 1.89
+    "passed": 233,
+    "skipped": 1,
+    "reason": "rclpy unavailable; ROS synthetic camera test skipped"
   },
   "ruff": "passed",
-  "synthetic_demo": "passed",
+  "cli_help": "workbench/support/vision demo passed",
+  "initial_checks": {
+    "sandbox": "230 passed, 3 failed, 1 skipped",
+    "failures": "host path portability, restricted local sockets/MCP",
+    "resolution": "recorded local-path adaptations, rerun with local networking permitted; no test excluded"
+  },
   "reanalysis": [
     {
       "generated": "reports/reproduced-ablation.json",
       "reference": "docs/evidence/task-verification-ablation-v2/report.json",
-      "comparison": "methods/predictions and paired comparison",
+      "shared_scalar_fields": 304,
+      "path_differences": {},
       "matched": true
     },
     {
       "generated": "reports/reproduced-fault-injection.json",
       "reference": "docs/evidence/task-verification-fault-injection-v1/report.json",
-      "comparison": "methods/predictions and paired comparison",
+      "shared_scalar_fields": 454,
+      "path_differences": {},
       "matched": true
     },
     {
       "generated": "reports/reproduced-live-observations.json",
       "reference": "docs/evidence/thesis-v1-validation/verifier-ablation-v2.json",
-      "comparison": "methods/predictions and paired comparison",
+      "shared_scalar_fields": 454,
+      "path_differences": {},
       "matched": true
     },
     {
       "generated": "reports/reproduced-shared-guard.json",
       "reference": "docs/evidence/skill-selection-heldout-v1/evaluation/shared-guard-analysis.json",
-      "comparison": "methods/predictions and paired comparison",
+      "shared_scalar_fields": 473,
+      "path_differences": {},
       "matched": true
     },
     {
       "generated": "reports/reproduced-stop-confirmation.json",
       "reference": "docs/evidence/stopped-goal-checker-nohold-v1/report.json",
-      "comparison": "complete report",
+      "shared_scalar_fields": 355,
+      "path_differences": {},
       "matched": true
     }
   ],
@@ -46,5 +55,6 @@
   "new_ros_initialization": false,
   "new_simulation_navigation": false,
   "real_vehicle_validation": false,
-  "limits": "local isolated reproduction, not independent external replication"
+  "license": "Apache-2.0 with LICENSE_SCOPE.md and retained upstream notices",
+  "limits": "local export verification; not third-party replication"
 }

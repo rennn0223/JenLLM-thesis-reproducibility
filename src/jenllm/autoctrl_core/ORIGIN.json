@@ -1,0 +1,17 @@
+{
+  "repository": "/home/nvidia/autoctrl",
+  "commit": "f590412ae4df3e5e63a90ac1f4b569c0e3fb6635",
+  "license": "Apache-2.0",
+  "files": {
+    "motion.py": {
+      "source_sha256": "2d2586bb1b2d8c7d30fa28fa9c661c8ba03c0cbe77b89be3f9534d0aa3439cfc",
+      "migrated_sha256": "2d2586bb1b2d8c7d30fa28fa9c661c8ba03c0cbe77b89be3f9534d0aa3439cfc",
+      "selection": "entire file"
+    },
+    "domain.py": {
+      "source_sha256": "c420fcbbbacbff549707569e6217961d748836dc0f422f47ce1d9bef970e4375",
+      "migrated_sha256": "bea155d1d8a5b6d61b5d9ab56e87c6c66139d0aea235f9de375dbdad80d54dc2",
+      "selection": "lines 1–86: motion types only"
+    }
+  }
+}

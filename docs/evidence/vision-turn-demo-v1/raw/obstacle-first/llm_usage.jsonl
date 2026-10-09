@@ -1,0 +1,1 @@
+{"run_id": "610da1d6d09e4995a69800c3c246a9d4", "model": "qwen3.6:35b", "input_tokens": 459, "output_tokens": 22, "done_reason": "stop", "response_done": true, "tool_call_count": 0, "content_present": true, "output_at_limit": false, "load_duration_ns": 8761855381, "elapsed_s": 10.615579827979673}

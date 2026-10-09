@@ -1,0 +1,1 @@
+{"state": "UNKNOWN", "stop_verified": false, "verification_level": "not_executed", "error_type": "RuntimeError", "detail": "Odometry became stale", "simulator_exit_code": 0, "physics_crosscheck": {"available": true, "samples": 43, "rotation_deg": -0.00013365677509338515, "translation_m": 0.003723859798912813, "source": "PhysX world-frame rigid-body poses"}, "demo_success": false}

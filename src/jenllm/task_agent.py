@@ -26,8 +26,9 @@ class TaskState(TypedDict, total=False):
 
 
 class TaskAgent:
-    def __init__(self, model, goals, execute, log):
+    def __init__(self, model, goals, execute, log, *, goal_labels=None):
         self.model, self.goals, self.execute, self.log = model, goals, execute, log
+        self.goal_labels = goal_labels or {}
         empty = {"type": "object", "properties": {}, "additionalProperties": False}
         self.schemas = {
             "navigate": {"type": "object", "additionalProperties": False,
@@ -60,7 +61,9 @@ class TaskAgent:
                  "Use clarify for unknown destinations, ambiguity or unsupported requests. "
                  "Never replace an unknown requested destination with an available one. "
                  "You do not control motors or implement path planning. Registered goals: "
-                 + json.dumps(list(self.goals))},
+                 + json.dumps(list(self.goals))
+                 + ". Destination display names (use their IDs in tool arguments): "
+                 + json.dumps(self.goal_labels, ensure_ascii=False)},
                 {"role": "user", "content": state["request"]},
             ], [{"type": "function", "function": {"name": name,
                  "description": name, "parameters": schema}}
@@ -95,7 +98,8 @@ class TaskAgent:
 
     def _has_disjunctive_goals(self, request):
         text = request.casefold()
-        mentioned = [goal for goal in self.goals if goal.casefold() in text]
+        mentioned = [goal for goal in self.goals if goal.casefold() in text
+                     or (self.goal_labels.get(goal) and self.goal_labels[goal].casefold() in text)]
         markers = ("或", "還是", "二選一", " or ")
         return len(mentioned) > 1 and any(marker in text for marker in markers)
 
@@ -165,7 +169,8 @@ def execute_task(args):
                 return status
             return request_cancel(target)
 
-        answer = TaskAgent(model, config["goals"], execute, log).ask(args.request)
+        answer = TaskAgent(model, config["goals"], execute, log,
+                           goal_labels=config.get("goal_labels")).ask(args.request)
         print(json.dumps(answer, ensure_ascii=False), flush=True)
         if answer["error"] or answer["observation"].get("state") == "CLARIFICATION_REQUIRED":
             return 2

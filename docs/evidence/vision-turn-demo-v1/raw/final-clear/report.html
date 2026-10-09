@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>視覺觸發轉向 Demo</title><style>body{font-family:system-ui;max-width:1100px;margin:40px auto;padding:20px;background:#f4f6f8;color:#17212b}section{background:white;padding:24px;border-radius:16px;margin:20px 0}img{width:48%;border-radius:12px}pre{white-space:pre-wrap}</style><h1>看到障礙物 → 決策 JSON → 右轉</h1><section><h2>動作前／動作後</h2><img src="observation.png" alt="辨識輸入影像"><img src="after.png" alt="動作後影像"></section><section><h2>近處行駛區域（與完整圖一同送入模型）</h2><img src="decision-input.png" alt="模型裁切輸入"></section><section><h2>決策</h2><pre>{&quot;obstacle_ahead&quot;: false, &quot;action&quot;: &quot;hold&quot;, &quot;angle_deg&quot;: 0}
+</pre></section><section><h2>回授結果</h2><pre>{
+  &quot;state&quot;: &quot;SUCCEEDED&quot;,
+  &quot;motion_started&quot;: false,
+  &quot;turn_verified&quot;: false,
+  &quot;stop_verified&quot;: true,
+  &quot;rotation_deg&quot;: 0.0,
+  &quot;verification_level&quot;: &quot;isaac_camera_vlm_ros_odometry&quot;,
+  &quot;decision_matches_fixture&quot;: true,
+  &quot;episode_scope&quot;: &quot;static owned Carter fixture; no Nav2 or real robot&quot;,
+  &quot;simulator_exit_code&quot;: 0,
+  &quot;physics_crosscheck&quot;: {
+    &quot;available&quot;: true,
+    &quot;samples&quot;: 17,
+    &quot;rotation_deg&quot;: 0.0007398161205564977,
+    &quot;translation_m&quot;: 0.001280546223034163,
+    &quot;source&quot;: &quot;PhysX world-frame rigid-body poses&quot;
+  },
+  &quot;demo_success&quot;: true
+}</pre></section></html>

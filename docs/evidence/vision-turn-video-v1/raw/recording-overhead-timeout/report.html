@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>視覺觸發轉向 Demo</title><style>body{font-family:system-ui;max-width:1100px;margin:40px auto;padding:20px;background:#f4f6f8;color:#17212b}section{background:white;padding:24px;border-radius:16px;margin:20px 0}img{width:48%;border-radius:12px}pre{white-space:pre-wrap}</style><h1>看到障礙物 → 決策 JSON → 右轉</h1><section><h2>動作前／動作後</h2><img src="observation.png" alt="辨識輸入影像"><img src="after.png" alt="動作後影像"></section><section><h2>近處行駛區域（與完整圖一同送入模型）</h2><img src="decision-input.png" alt="模型裁切輸入"></section><section><h2>決策</h2><pre>{&quot;obstacle_ahead&quot;: true, &quot;action&quot;: &quot;turn_right&quot;, &quot;angle_deg&quot;: 90}
+</pre></section><section><h2>回授結果</h2><pre>{
+  &quot;state&quot;: &quot;UNKNOWN&quot;,
+  &quot;stop_verified&quot;: false,
+  &quot;verification_level&quot;: &quot;not_executed&quot;,
+  &quot;error_type&quot;: &quot;TimeoutError&quot;,
+  &quot;detail&quot;: &quot;Turn or stop verification timed out&quot;,
+  &quot;simulator_exit_code&quot;: 0,
+  &quot;physics_crosscheck&quot;: {
+    &quot;available&quot;: true,
+    &quot;samples&quot;: 194,
+    &quot;rotation_deg&quot;: -81.37255503557955,
+    &quot;translation_m&quot;: 0.020287291495790286,
+    &quot;source&quot;: &quot;PhysX world-frame rigid-body poses&quot;
+  },
+  &quot;demo_success&quot;: false
+}</pre></section></html>

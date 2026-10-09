@@ -1,0 +1,1877 @@
+{
+  "version": "2.0.0",
+  "source_head": "629bf08c0f8f5f0952bbfdcb79728550f56252de",
+  "dirty_worktree": true,
+  "exports": [
+    {
+      "path": "src/jenllm/agent.py",
+      "sha256": "4dbe3170ab7b2a41aae9ae6acd5760fd505fb9abfa4510205fe34e286e387ecb",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/guard_reconciliation.py",
+      "sha256": "cd2b58a4ae333f1c344771f548fa0e1546cb7af249fc51b8351bdb0ca3f0c64d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/pilot.py",
+      "sha256": "9e5af8602b82b2ad6c1fe12fd8e82a5f7b4fadbd09230062d1cc0d9763a46d2b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/evaluation.py",
+      "sha256": "767ff57c83aaad367c4050cd0b43f47e1d58f0db85142bf595ce24f122fcc903",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/path_probe.py",
+      "sha256": "fe55459801db1978ae73c2faca1abeae66af1040102397b46c371587d7f1d1c9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/path_wait.py",
+      "sha256": "f5e4b462d1f4b9ed41c2241b0e256dd72bb622faf128b04f3577a8c78bd2ee7f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/diagnosis.py",
+      "sha256": "6920c2fcccb2b46c0c8708d23ad8a8a4b24947e00128e2bbfb170060edbe0e1d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/motion.py",
+      "sha256": "6037b878c802cf2639fe1db7f9c37428c38a591a6998ed2e40cc90ada7997b53",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/config.py",
+      "sha256": "4026fdfe1fce2ffa1e29015efaa648a23e81940e4174b7f09ecddb4d30fa1266",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/vision_turn_demo.py",
+      "sha256": "3d5b0d92c695e5630407753bff34578e3211f3ea5aa642535f19087ae1379f7d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/workbench.py",
+      "sha256": "db869089a14f3969f5a9bdbfe4629d9d600f14d76e6c081856e43abb025b2189",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/vision_turn.py",
+      "sha256": "e358db72ac530621d36a6df540ee650dab286763eb2728701e853b3d2ca1b1ab",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/knowledge.py",
+      "sha256": "be9c4ccc1334d093ae40497ee6c76bd284604706bca4825b3ac407bf38808f1b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/recording.py",
+      "sha256": "ad9e791c7e5e10967a2fc506f1ea25e64d90e8356e948b1aa22b484f2b484c22",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/web.py",
+      "sha256": "3017fc62542fb578bf879f49401225a1c339e18fdd3d03d442abe9e5b0ff8137",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/knowledge_mcp.py",
+      "sha256": "36984cd36d03aecaffe55fdb7368a766640e9ecc65a4114fd79a876ed5e01c60",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/support.py",
+      "sha256": "0ab4a713acc6d73f9c42690740f32306c17d5e5c3be03fb73ca06b1b15c78cea",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/research_cli.py",
+      "sha256": "ee9b0c39b5a5d13372876f17f4bb29cdc9d04298c72c57b616da3b887a17f965",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/skills.py",
+      "sha256": "028dd109240dd8ad2611da60c7af1f901db838f5cd55ef8a85fce9aeae535013",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/doctor.py",
+      "sha256": "3ab92b4608296931c17ab982801c809607e9beef9eb082a14fc3a3a53da69976",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/cli.py",
+      "sha256": "d81bdc401336db427c49d66ac8d289014fe88fdc37012c1444387f50e32614cc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/execution.py",
+      "sha256": "0fec502b9c4a855fa9c30bbef688bef79efb170bb0d7dd3c021a12a8673cf079",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/vision.py",
+      "sha256": "18d76fd1715170d26ae449fa3e5d53b84985217d1c675bb1839884e7b2699617",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/preflight.py",
+      "sha256": "3f28570d9b32b03dd88323aac364ef3a444ef5afea597c5532945f4687d596c7",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/task_agent.py",
+      "sha256": "143cd03d662125bc88a7bbddb3bd8628e0f3f199dac15e57c0ac5253abcaa7a6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/skill_selection.py",
+      "sha256": "e6f776a28aac040c3f7539099d1041f293475dea777f6e2b04b227ab2bdbc2f2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/task_verification.py",
+      "sha256": "2f38b8943fcec09d7340c2993d14ad6b3956134f0e519a704113d259abf57391",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/destinations.py",
+      "sha256": "ea72f8390aea80d2468be066d0ac0145e2845cfff02a71f069c81990cc5c0b3d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/mission.py",
+      "sha256": "46ebcfc0409a198ff30f43ce635f29e30db4cacca3e7550991590f1a202d0ddf",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/ros_topics.py",
+      "sha256": "c3741f23e3de8125f12b1c67aaed914a4acbe3f905c9db6c55a1389e35242e2d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/policies.py",
+      "sha256": "3e531d13c87998b58b21836f90a82b42c6603d84e1e7a3c3cb10b6bc727ed67a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/telemetry.py",
+      "sha256": "10e4ee963183a2ab3b1f8f029b0ad24f16ecf4acfb18e9220fcdc781459ce16b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/model.py",
+      "sha256": "5bb3193ee42e03f79f59ace97f6ffa2757fd6f96c7200b8c6bb875747de6e5cd",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/__init__.py",
+      "sha256": "f98fdc6664f783948b1f5ccbb00f8ae5397a8b5516797088f27c5607553d6d77",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/mission_spec.py",
+      "sha256": "3367e568140b6a06f8aad3339d6e5fc842453455dace67aea227230ee386ef6d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/heldout_dataset.py",
+      "sha256": "cb07f1c46d07332c76af331749a96a4a5de70ec5216af06fbe29eaf0cc08ff6d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/scenarios.py",
+      "sha256": "b15f9a5fd8e9ea1baf0046bfd83ccb5e2ab5308f2369c2bd1b36a9eeb7e8d401",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/evidence.py",
+      "sha256": "91c7ea84993e62cec320f5dbc6a64e8d98ca219a6a0cf4d53cfcd6234ca1faaf",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/nav2.py",
+      "sha256": "0300b8f154db7f90d840d55bb5cfd11b0f9591aec66df0dc98913dd84ae76b3b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/pose_reference.py",
+      "sha256": "82567de2aa9e2a30662ea27b357eb2762906e7af1cfc9ce70472c3a4e31879ba",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/autoctrl_core/domain.py",
+      "sha256": "bea155d1d8a5b6d61b5d9ab56e87c6c66139d0aea235f9de375dbdad80d54dc2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/autoctrl_core/motion.py",
+      "sha256": "2d2586bb1b2d8c7d30fa28fa9c661c8ba03c0cbe77b89be3f9534d0aa3439cfc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/autoctrl_core/ORIGIN.json",
+      "sha256": "0afd385c117588ae9f1169e9ffdfe539b39bab03bedb3cf5aaf2dd8183261f8d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/autoctrl_core/__init__.py",
+      "sha256": "fc64e27ef9fe0cc1d32d2f8669754ddadb4f0986071bccb2fd7c796440d8ed1f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/autoctrl_core/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/web_assets/topics.html",
+      "sha256": "94f0eab3dbed2e5f3f0ea508b14ab320338e95b02a9d38417d708d5efa813d19",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/web_assets/app.js",
+      "sha256": "d8bf964712f652cbcd9fa044ac239995fe0978a21b1ba65d3c17309ec6f6c72f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/web_assets/style.css",
+      "sha256": "8686748f1610fd1dd0840ddd5868db49ce5dc382a368664d75283f884674ce10",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/web_assets/topics.js",
+      "sha256": "b45624dc37ab5ebafc322205516bc06380cf151ec5a0cddb21ee0c786f2d5bad",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "src/jenllm/web_assets/index.html",
+      "sha256": "e5ef66e233fa5f31143c32e44d9ba92ea762114abb3bc4d0cbd5ee6e6f52df78",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_batch.py",
+      "sha256": "d738ea82beedf83e7b3fc490dffc609bb190eac6c87f6fdc6f6ad935c1c499b3",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_gpu_probe.py",
+      "sha256": "be1375e6534107704fe578330954f7a183a577df0cbcbc0fb43daf80be1b3ccc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_physics_reference.py",
+      "sha256": "03ecf0138c3cabb331fd460268c843f4e7b8fac7ef2deb90ed498e2eb8d257ce",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_guard_reconciliation.py",
+      "sha256": "cbfa194fb03f7b06d5b14b7498625590c9c5da499aa85dc14092f3b24ba23aec",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_pose_reference.py",
+      "sha256": "fd720a9f20528f238b84b84f859f1782f815239f1f9c4a783afd59053c688a2e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_demo_entry.py",
+      "sha256": "b6ef67ba3f024ef96ca0a29e3ddf96161d8f1c8c6ff491f0efbada88ca9f4ea6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_diagnosis.py",
+      "sha256": "dff6a25feaa8cc61dc45f9cf6892654e53fd01fc2cb5efb2b38051ef05c37bb2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_nav2_contract.py",
+      "sha256": "0577bbb3e0cbcc4b7669c6ebf6018da74262b18a7f6db708c6165e284dd2c048",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_ros_topics.py",
+      "sha256": "7d315ebac2cace0edd4170ba3c911bbd2221008feb403dfbaef8f314cd275434",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_camera_capture_ros.py",
+      "sha256": "7073d7d34419dc2e60085187c99195a652fa9647d065e620f5765402edaf135d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_workbench.py",
+      "sha256": "2f7808f8165f74c2047be9fd1dca89ffd8cbf85b001aafa7dacdbb5848b4dc2a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_recovery_acceptance.py",
+      "sha256": "37fb8900b72ae095d6a3e40672150b300ea33d1c41ef3a8403dd42b07c8678cc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_path_probe.py",
+      "sha256": "ba59323c57814fb362ec480aa231bac8ee81d61241738bc3d7f650ffa329b20f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_pilot.py",
+      "sha256": "2d634dfd0da8b117a91b6fcc46d340f970ad91ac93617fcf66d1cece5b0cb710",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_execution.py",
+      "sha256": "afd8c06148b9439711bf2316e57bc0e71b34e5df4cfeb05de53866b959a3e330",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_mission.py",
+      "sha256": "669c9c659f0ef81cf0dad78704cf899b6f37b3bbd623035582b0a677ece45c22",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_doctor.py",
+      "sha256": "8cdf602c2f73c4f985e5db8750acf44384af745eb986bb9775fb541e8320cf75",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_heldout_dataset.py",
+      "sha256": "6ffa5d932c7e4376feeb72f62ae0a24d1219d849161aa3374d5275c034ffb3ea",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_motion.py",
+      "sha256": "2f34c6a406a62c374562f11e0c4cd743a1a536e05acd9f32e54866bad1bf4dc1",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_agent.py",
+      "sha256": "ac348fed0b335ff9533600e44a0b40e72199f0fad6ccb7dd4a1c0feee2319f3e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_task_verification.py",
+      "sha256": "a2f84383da5b4b133eeea888c5dabb2487386d4cf9abd7bb1f0899538d9ac7fc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_skill_selection.py",
+      "sha256": "2097eb1c064a5827ae2ca51fc9fa1576930d8311846854efc11beee13b737711",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_preflight.py",
+      "sha256": "a11da98afce8318f087f870eea61e489d1f5ec9d43996319fee0e2b5aa109652",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_support.py",
+      "sha256": "9bfaf05b63e8b28eccd770999273f5cb49f7868ba7c4388d345f439e5d13c385",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_model.py",
+      "sha256": "21fd02d7dc82e9683b8b1ff77d07ddc3a078369d265521e19d16ec382cc99d6e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_task_agent.py",
+      "sha256": "2e24891ab258e12a469b9ac35d28b9a3d23a715bd11174d4f9fd725d6e39042b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_vision_turn.py",
+      "sha256": "3855bfb0e52f4544c603956b505aa7568f9ab1f5d3e901d884ed6b8ebfc81b05",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "tests/test_destinations.py",
+      "sha256": "32cf8eddc3c15f9b7c34f8c9e61c753caad98b34bfeebeaaea75e906cffc444a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/demo_control.py",
+      "sha256": "883d535530ecca7c3501c050cdcdcede25774883f60d2578766f51a0ee69d9ac",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/validate_carter.py",
+      "sha256": "ac25e9920ebbabe185755fe0691ad10d609a6428dea191908cdaa28d0425694a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/analyze_skill_guard.py",
+      "sha256": "a5384c5bf8ad249af862b62e2fb71420328673b650ee89b444577c830f5aea08",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/run_support_camera_sim.py",
+      "sha256": "5930014937b6cc96a21c1ca028b809ac0e2c84a2c5cd88bde3947662ce6b3339",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/run_carter_sim.py",
+      "sha256": "7b2849c186691cee96fbb12f57e10cedefdfecdf1a2f5de6d5f3e1a555e4880f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/validate_recovery.py",
+      "sha256": "e82d90f4105dc533b06c1dd8088e0e155543b2cce594b34045d7e499e1b174b4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/render_vision_turn_video.py",
+      "sha256": "02c321bc9fd8ba1a5aa45ca732ef8b61ca1a80a9c2127e634d05c4bd7144f0e6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/traditional_chinese.py",
+      "sha256": "ab6bd5bdc5852390021bc72abee09711d9ba602fbde20e0a42b1979f415bdec4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/analyze_terminal_confirmation_latency.py",
+      "sha256": "17e81a38deb6626960afea567e306c7ba8337e9706fa0146e93b82ba6c8202d4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/reconcile_carter.py",
+      "sha256": "96b6e395d99a198f8740fd6ae9d8f4334fd6b519282809ac66198aebf668133e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/plan_physical_pilot.py",
+      "sha256": "bf1e0ae03ed0cef14e9bd14ab9994b348204b3acc95465d75d842ed2b1db0e5f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/reconcile_stopped_simulation.py",
+      "sha256": "b885130dc9f888b9fe52599cec18cdb48ae10ebe6dc28eeeeb8f12086153c057",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/check_gpu.py",
+      "sha256": "0b28b8025db0629d8caf206b469c61096034d8b2e8cbd9f681c1715a4972927a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/run_topic_test_fixture.py",
+      "sha256": "92e3b042438f30fa881cdcbb27c6a40d8ff9725bcbd51a5e9ca261e0cc26bc21",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/analyze_physics_pose_reference.py",
+      "sha256": "aee8c23d081e052570fee8a59ba3117133fdb71da51d99532eb8203c88677e36",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/report_physical_pilot.py",
+      "sha256": "909391f8a47b0382bf63c45095ea491efeb452c92cbae5ed83cefeec8426fb35",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/run_minimal_demo.py",
+      "sha256": "1c6f77ab14c6ec1c62eef108665d556fcbd0c547e8906583bcd2e9d0f8c57b4d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/analyze_physics_reference.py",
+      "sha256": "e57366be72a23a43eda326c743aa060b0a38bac081261493ac0031dd3f1da184",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/analyze_recovery_timing.py",
+      "sha256": "b1091c648c63807156b32dde6b18f1064439b288cb4770de37b8f67d76064f34",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/pilot_nav2.launch.py",
+      "sha256": "a1fd2495dd35767909aebe0e0ac3de8fb851b91eb7bb0a106aa778ad7e04d297",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/probe_ros_link.py",
+      "sha256": "94d8bfe36f2b227ccdc2270b9de29509489dfdeda2c4f1789601f366cd4d92d8",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/run_cancel_pilot.py",
+      "sha256": "0364bfa06b2bc5ad43a18d01a56458135fb4d374fef3d41cb3997598129376f9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/summarize_verification_repeats.py",
+      "sha256": "2dd7038ba0cd5a4f4bd37371eac596cd5925f20e47a1d12a74bdaa762b0ac832",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/pilot_scene.py",
+      "sha256": "18f3205a62f34167a817eae58b784cb887082637d0da999d9abb9bcdad96cfea",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/prepare_laser_overlay.sh",
+      "sha256": "d24d4187e783ea9278622950ce626e069c8fbfed9d318aedf6f8deee8e5814e9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/observe_pilot.py",
+      "sha256": "8e38b98e9cb912f0eb4dd7b29f3a1eddf1a2bed63931f18882b1df53cb8642ed",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/summarize_live_verification.py",
+      "sha256": "c85ade5e1be892a0e71ff011da56d0a46e8d89a71a2ce29231fad66262cb3910",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/validate_task_agent.py",
+      "sha256": "b9989cfd0bc14b955f201096cf545ec90ddb49eb1a3dd83522f1d50509159e0d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/summarize_stopped_goal_checker_comparison.py",
+      "sha256": "c34bbcee76ecad881971cad3f9d0792b3f60bb07c141ba83bcbac5171e1ad3b4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/check_project.py",
+      "sha256": "c4adebae7f778e56bfc0574b4ae89df8ca5efd69923344528898ec5d6a0b9567",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/with_ros.sh",
+      "sha256": "1302db9001d0bd6b571e8bd014588261476cd0676396ffddc929e8e8a3924075",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/carter_nav2.launch.py",
+      "sha256": "7ac36de087986cc6590814f390afe268681c6f015c622f41b6a28be516ec9602",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/check_model.py",
+      "sha256": "e74f6bd95e1536758191b2b8704b434b7504b4bb54147eacfaad47d20377da9f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/plan_experiments.py",
+      "sha256": "be847fdff243b776a0259ebb67afba7534e9cf9318ece25b67d606c8b3a2fd5b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/summarize_cancel_repeats.py",
+      "sha256": "af5f3401cdf1bec1d5e03018dd55c8e8db4f3e0f90975d96c3dcda7f1b522c97",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/analyze_physics_position_reference.py",
+      "sha256": "076c59203f6bf2ca2247681b3428917b88a736d9e5a5b5e836903e009159a39b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "sha256": "da2f0feeca3371ae931f50643ee93649fa7a7aac7bfeab65e73df03dbe50f64c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "scripts/vision_turn_scene.py",
+      "sha256": "6c9e3c1ab813ef01a1b9827404cd6b5e4250825fb83cd8fa8f26f00057422d98",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "knowledge/ros2/README.md",
+      "sha256": "26a276f6ef04fcdc573c8159bff2cbbb5d7fb64f10628d59bc1638d57cb6852d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "knowledge/ros2/cards.json",
+      "sha256": "99c705cd0eb166d9c26e23a522aa00584a0cf96d8ee23a3714a41a96308c2883",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "e3fb03c66b2aadc42e5b3b2e9a11b742277d7a65a8cfe0dd001b2d11d4a7b09c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "cfafb31aa59e944e11b25e9e91393b3e4ce62acad94e10c35be9c8bc94cf1338",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "e15a2cf9f32c0860ff34dd6b5093ae2e45b08d034be073498d6cb6cfc3ba7c34",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "configs/model.toml",
+      "sha256": "b9ebe8a97fa21da9800a314a93580ef4f527f19d5a86aada573dec31e96b2299",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "configs/mock.toml",
+      "sha256": "8a1ef20de53ed0ba6edc9688c165612d7631907dcb6850c891dfd8d3256f1fba",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "configs/carter.template.toml",
+      "sha256": "fde88a81ab7ac0e02402573c0faed38ed3768dbb090ab13871752415cd7ab889",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "configs/ackermann-real.template.toml",
+      "sha256": "79d8c0a425030446849caf2d1446b5f1f2d8fbcfc814fb145b457ff79a83f67e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/research/ros-knowledge-vision-implementation-20261005.md",
+      "sha256": "bba6f164382cadc24a42a923cf363f454f7149977eb4b3a647889710e4dabb82",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/README.md",
+      "sha256": "66aba1f1703d93f234907089884694fbf144b2e84482f5ebcb42d319cd6bb6ef",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/validation.json",
+      "sha256": "bfe7a30659e3fcfc8936002c9c6ce3a08bfd3a5385a30719f5c0ce3dac229a02",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/perception-readonly/obstacle.json",
+      "sha256": "76e78fcbeaa941acccc5de3fb64cf3af937df668b11c7980c3831bb096c6f75c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/perception-readonly/manifest.json",
+      "sha256": "407546d3c03341f942617e1f87bf2ef71b7863253e245726624d009dcfd4d1dd",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/perception-readonly/llm_usage.jsonl",
+      "sha256": "b51df0a4b31b7143a7dbe4f8d3e7c700b1de664f1d15b521a4e4f3c4248cf356",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/perception-readonly/clear.json",
+      "sha256": "e25270dfd829a111b000b048d498959ecbc51a817beb23495027ef37d64390fd",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/simulator.json",
+      "sha256": "7e484bed5580930220d7ebde57e78f2c4fc8ecc4e9514ee81b4be325d1f4fbde",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/decision.json",
+      "sha256": "33b1bfac735901846e08af9a1f60eac316eac384d3f5951970b0362a024c586a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/preflight.json",
+      "sha256": "e84fdeeba9b8cda139480eac620f88a8b9a90ab845a705de551faf1e16c6ddca",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/result.json",
+      "sha256": "b88eee1d88c0c3c42ca531f4c3f36275a00cb94f80b3f8096893ac82f7a6305d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/manifest.json",
+      "sha256": "db3dac920b7145a77466ed29076e05628c8043973ba62b0278a31191fbf0c3f5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/events.jsonl",
+      "sha256": "6eb3fa0ddd4e6a0d6e295e0af4ad76fe85732981dba85e8953193374c7b4251c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/report.html",
+      "sha256": "5d5ca8e7704262aad009b7c50526cbb77dea92dc7ca59ed066540c6c1e7f5a8c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/decision-input.png",
+      "sha256": "8b0cb1053223a27fd2f81c970e1a1069bc53aba4d1466beefa3dc5ac0dfdf29b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/observation.png",
+      "sha256": "d3f72b3e474c0a62a54f96d90e7b6e8b036d3e715d8b6dd1b80f54fbcc69d5fb",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/observation.json",
+      "sha256": "cab2e6c35d7b08412243648f44aa2e1a450a9033aac3c1adab2b0a1bbcfce689",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/motion-trace.json",
+      "sha256": "14465e8520b13af0954f848fcef304984ef8cd939c9760ea870f79aa85178208",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/scene-events.jsonl",
+      "sha256": "fabb14a85e84001aa466115c2e0bc5ac528f6048527a6e2d015b778dfc1da1f8",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/llm_usage.jsonl",
+      "sha256": "72a5ff4f418007f5fd684bd89d6f1ceec56da2dcfc6ba9ea0846bfaa38ca9b71",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/after.png",
+      "sha256": "58b4dcb13541ccaacfaaea4048fa6a5daeed43c9a44a3964a93a72ffe6ac54af",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/decision-response.json",
+      "sha256": "980b2cf8b57af0ade1aa1fd4f20c5239270f48c89598b67bfb768590d9c9aa87",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-obstacle/simulator.log",
+      "sha256": "fe98a176ce251a705858153002519bd15efa8b0d8ccf0475050d7b4bf176fe43",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/simulator.json",
+      "sha256": "d13104b8eed57eca64261e75df6ca634ef7cf160a8484e2437f504d0b111bfb2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/decision.json",
+      "sha256": "5af04ac52ace33860252057143f6d2eb3157b4919021b32e2c3ebe307e15dbb4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/preflight.json",
+      "sha256": "8e42698b940638737982b1464d82db87927f55db0275bff55e8df69cb116c31d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/result.json",
+      "sha256": "912a1273afe4bc376aa0244dbc193cd136ca00baf0c9edccf1629648b1c3e8a1",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/manifest.json",
+      "sha256": "a8036db371a811b38b4e44db43db9a0f6481ed9d25848e7a5999debd428036d2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/events.jsonl",
+      "sha256": "da117b0bf82c548072a3c06bee1f79181a4e0513a3f28f048407fe40a7bf6cc5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/report.html",
+      "sha256": "016ac942f93f1ec5a34a5cdcd3a291094fbc6ac656d3dc24ebfd3927b6cde717",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/observation.png",
+      "sha256": "cd7fed5942f30e1d0c2ab877ed51a7c4feff5614e3d9d6c4c03e902a97fc8b38",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/observation.json",
+      "sha256": "e44b37f6aac17927a591247f783a2b642ec29b8fe2551fdc88957bbe6e31b873",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/motion-trace.json",
+      "sha256": "a9fa1b157abb7b8caa93f3656c4cd32d75ab749448d347bdc9d2dc089e0ee675",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/scene-events.jsonl",
+      "sha256": "53c83064780f7d707de8d3d2679bb784d71b6544593d9c7af60d653c9db2b756",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/llm_usage.jsonl",
+      "sha256": "f6d78258155cb0cbe87c875928767aa0492bb8795dde17c749b1df7535c08184",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/decision-response.json",
+      "sha256": "e17260166b690d1e32cef2b1c2744f15dd9eb1762e66b6f8c393bd25d4b82bc6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-first/simulator.log",
+      "sha256": "75eff9b25d614df00ca9718b84f71b32e6cc700865f57e50bf5095bcd0156d2d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/simulator.json",
+      "sha256": "aaa50d88d18abba724d9da40362970969d0dc38e4ece3fcbee6929a7a1d8ae98",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/decision.json",
+      "sha256": "33b1bfac735901846e08af9a1f60eac316eac384d3f5951970b0362a024c586a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/preflight.json",
+      "sha256": "f871e48a5f78054b38996989ede05ac3687bc4c6a3fbd30c77b6c982434b73c6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/result.json",
+      "sha256": "8a26e63c318c0c74d6fb0357f326427f4ce4585c50207abdb658732a4f76578a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/manifest.json",
+      "sha256": "2de1301c9ddabe99f97ccea8ed495bab62b3cfa248defc4422b31f9b90e39001",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/events.jsonl",
+      "sha256": "cc49aa170744b7ea522c02393f479514711c87dad5225c66258ea6973b259316",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/report.html",
+      "sha256": "bb9e9168b030c89284f42806537fb12786c7054bd45f5980b98df7ed3ddc1a8e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/observation.png",
+      "sha256": "9de39f4ec8a38a89c6980e24e26d6f13f2cff1f4e5a3544735b37950feef6b8d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/observation.json",
+      "sha256": "03c0060772ca3a4b72189d4ce3e94b6d1860be84b4c4ae2a108554ea15da7f37",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/motion-trace.json",
+      "sha256": "9bae193c0010cdf8269533ff7ccc9ad2dcb2f67f4fa1d8df7addb06b942bdb74",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/scene-events.jsonl",
+      "sha256": "a3da06a6fa4e435d682ffce513da0d35da7cf3954ea0004f0a2ec75dc80543ef",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/llm_usage.jsonl",
+      "sha256": "808dcdf0903a2d2e954b1c54eb968b48c2b5d94154c03b13ba4a2df06af84f0f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/after.png",
+      "sha256": "ff0fcd859cc4037f5fea752b72be12be3707e4cc9129e77b90106cd0ce4231a0",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/decision-response.json",
+      "sha256": "510324b0e4bed61c028e9621e5078c07658415501a617ecc5166b28dc1b54d39",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-full-frame/simulator.log",
+      "sha256": "663723338a3d2ff135381a15455632b4a87bcd221be180e9f3660fff6d1aa083",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/simulator.json",
+      "sha256": "36460693d14fbdbad00c54a99570d55643944062643e08b0979f08b1f076837c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/decision.json",
+      "sha256": "c2bd10b632b6ad4b7bfa73e50070f3432f9c6593225c031e2b6e8ffb0ac4def2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/preflight.json",
+      "sha256": "805f15f6229d3d55a39115008dfd0d301f9e50f94c6ed566a5641396918d27fc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/result.json",
+      "sha256": "6495f44dffd67ff0defba52114282681cfe9c73ba0b36a48e1f68667f3745046",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/manifest.json",
+      "sha256": "6ca9ab264447ecb226e8fcc1b7f2f9a0c6b00d3e8175769539907b0488079b5a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/events.jsonl",
+      "sha256": "6be84e3ec448d847af61144e6a43abb85410eefe3332ef03f98c7cea4bf26ae6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/report.html",
+      "sha256": "06e37c324783c9690dd71b087eb03c6ecfb28241c93297efede690a523309dec",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/decision-input.png",
+      "sha256": "f5c055a402bf0da0e3d1f936793e6327723494efe1671a3d9ad5d3c88dd7885d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/observation.png",
+      "sha256": "7035197f290ea7f987faa068538389031d132b9bbf5c8568242e65511569eb87",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/observation.json",
+      "sha256": "8fde193b3a37023d18fa4c81341d5ee32c330dd6baa45cf25900ab5069ed19d1",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/motion-trace.json",
+      "sha256": "846251c83dc86a0ad407febd1252b049dc71e41c169bcfab6257c811d2f309e9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/scene-events.jsonl",
+      "sha256": "03272cf8469406c7655706c164355845527f81d0bc8de3f3261d78acbaac11a4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/llm_usage.jsonl",
+      "sha256": "946a2ccf108cae709fc56cfe872fe6a025193dde7dc3939ba7450a248f47ccf7",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/after.png",
+      "sha256": "2ef582593d2ed8477b2e979b21367f90df83477d54309b8e873b80800b0c8666",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/decision-response.json",
+      "sha256": "fd86c349784473ac58f19b588b7259c928b2b60ad9981bfdea662524df32e9a7",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/obstacle-roi-false-negative/simulator.log",
+      "sha256": "039ebb9fcda86c8cf921bd00ed6b96a94e894217a2228cf20cf15810299fe893",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/simulator.json",
+      "sha256": "ce3a439548cf2ed7016a39eac5724f40c4cdfd761ab20b276f392cde54dc9889",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/decision.json",
+      "sha256": "c2bd10b632b6ad4b7bfa73e50070f3432f9c6593225c031e2b6e8ffb0ac4def2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/preflight.json",
+      "sha256": "6dbad3b4ffb18b66594ce334a59f0fcd3fee80084c65047e940f44db18e7b058",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/result.json",
+      "sha256": "db2d9c49f0275337b3b14e799549f8eae0389ff681ed2c5da0969422ce5b1421",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/manifest.json",
+      "sha256": "86a760586549d87251903966b49e53247e4186984679e832c62173ca0ed63330",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/events.jsonl",
+      "sha256": "8ec49420dc196eb811691e618d8a68c0153971b588aa2ccb9ce3c5f0ab0b973a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/report.html",
+      "sha256": "ef1e87edaefccb288168fafede4c138b3204ff20cf89da7e0929deca0a4d83be",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/decision-input.png",
+      "sha256": "0f488dc2f9f5ca3560cb0c87950b06ec40cc171aa2594ffd9278d079e2a42c69",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/observation.png",
+      "sha256": "bb35bed2affdcd6571239d51e853526e06a36586e306b2d0d3d8c4b54ac2b6d1",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/observation.json",
+      "sha256": "151c32977ca041b249860c10b8656e493808d16daa483e6408c19946c30b0423",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/motion-trace.json",
+      "sha256": "510a5b62f438219b768adadbc2ebb8cb0a9ea3cfbbf52bda2d95d1de6a0d6fde",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/scene-events.jsonl",
+      "sha256": "98736b85f11d65d85e92d5c0c662ad80c60b77562242bcb0e3c2b6c7d826fdab",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/llm_usage.jsonl",
+      "sha256": "7cb2b4653ef607aa9a9ca8336eea9b989f298d3470c48d6f7b3a0cd8aac4f706",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/after.png",
+      "sha256": "2fb0b77427dc6ddb8b24864d90476709c86ec0ca2ecc7baee62ef31ff1c2b78c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/decision-response.json",
+      "sha256": "3f0538c690fb8f5ba8b0845f3b7f190fc3972dbb4900cc9fe20b16fd922dea13",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-roi/simulator.log",
+      "sha256": "1a38e74f30350f21241a7f4e5fd58d71dc7910a22e91790c7cceace0fec18742",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/simulator.json",
+      "sha256": "c1f5e16c9ead8ba3200cb84a0a17f14296ea2444be108c5cd339f9836b922287",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/decision.json",
+      "sha256": "33b1bfac735901846e08af9a1f60eac316eac384d3f5951970b0362a024c586a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/preflight.json",
+      "sha256": "df5a2fdbb18209899e0f96930eec0cbf67c76c7b8121d9ff7eb412be70c15c6d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/result.json",
+      "sha256": "624f28b82963ca70ac4b88e3aebba123488367a0106afb144f20003501db613b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/manifest.json",
+      "sha256": "c82aa5ec957ee2882a2269b572c8d5ca7bebfe1f36987d6114ccf14915e374dd",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/events.jsonl",
+      "sha256": "d0f08372e3472dcba5b5fec758a568877618c69a1662de232e182fc02c75208a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/report.html",
+      "sha256": "36d405b65cb6c4e2e4aba5892c4564223f91ef2f814c14d0f82c73129b31b295",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/observation.png",
+      "sha256": "63959227313d1e81c7f0877415702c8ca52a79ae531e1edb3e8f01b8ddbe9af8",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/observation.json",
+      "sha256": "ff5c7dded6d7c3f55fe3a5c733e6fd0a6cee52e55e9d72c477069958ee171414",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/motion-trace.json",
+      "sha256": "d4b657d44b6401d495e7edb5816f4f15be14962e937dd785f03a182ad0bbab13",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/scene-events.jsonl",
+      "sha256": "474856426e9fb46022219e601e85ecbd7c1bd9556813b9b9956313c245e22d7d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/llm_usage.jsonl",
+      "sha256": "a2cfd02c9eea265ebb82ba331181c552feb673dfb4b987603b62526eeec15798",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/after.png",
+      "sha256": "77523cf7cc704e729d6985fda55f61033ca14060434c3133779d0cd00e98d7e6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/decision-response.json",
+      "sha256": "1dada89a136d9434a14f146ec522b986a5d173a3435f161c0047dcdb3851b2a4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/clear-full-frame-false-positive/simulator.log",
+      "sha256": "29178fa4b26a1465c030b7cb2ea7df6ce5d2f9427fa20acec392ecd41d85abad",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/simulator.json",
+      "sha256": "b3a043e6fd9bfff0bd463db91ca208eb695261cb81e45ae7f808cad304b42f9a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/decision.json",
+      "sha256": "c2bd10b632b6ad4b7bfa73e50070f3432f9c6593225c031e2b6e8ffb0ac4def2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/preflight.json",
+      "sha256": "bb0ca9d0df98eded327f98212d053607865889ff603b9f018de91a91debc8a40",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/result.json",
+      "sha256": "6168e7bcea4be8a7712adb9f6003168a7bcc2310d40b9b453229a1b80dbd2903",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/manifest.json",
+      "sha256": "47b286e02064caba4241a094d7b1b9b068f8fc0e78fe1bc25b42167eb5db4870",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/events.jsonl",
+      "sha256": "eeb04e744d4576ec488dc149a2c4805bc86d4ee5d50a9058b0d7dd5a4eac3f3f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/report.html",
+      "sha256": "f006c41edccfa5203f632fda511544ab030c7849225ccc1e2d821eedb7ce72d2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/decision-input.png",
+      "sha256": "13a6b395db9e23e202c0ff292dddead53dec8685152aabaa9bd0204da5330ebb",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/observation.png",
+      "sha256": "c0ca002301548a3df5fe55e8cae44c18a11ac9387932e14465ce480af52ba522",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/observation.json",
+      "sha256": "b6b8a652b41ce514cebf8e5f9fe5eb8aa7ef0f0721ddd55a19baf3cff8208611",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/motion-trace.json",
+      "sha256": "1754e1e7d48ab56b286b2d80ed8675390f278d911fb6df2560a759122657e71b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/scene-events.jsonl",
+      "sha256": "245be378087db399da2e247eed50c7cc404090d7cd58ddf0a25fab5bd7b614da",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/llm_usage.jsonl",
+      "sha256": "7912aec1df3cd93ab239354d5d0dd513b6eb633777b0122e2c03215a63a3d7d5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/after.png",
+      "sha256": "36e62d6d9450e91cfb5ce31b1f46481b8a6e920ddcb33766c03c4ee89732f6af",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/decision-response.json",
+      "sha256": "7c00724f2d1361362fbac90bccfac1ab5be45ae6c941085e97f17306fa74b622",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-demo-v1/raw/final-clear/simulator.log",
+      "sha256": "d94d199916c9f90a4068d8d8efbb4504ba593e75569ec7be13be64d90d25bec3",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/README.md",
+      "sha256": "c9cfba92db0e7e4b9de8c72a6215e7a46d3f9ba021aa03f4231fbf896497ac5e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/simulator.json",
+      "sha256": "0ab6f14141f0bf7db8d451e6e9d727b4dda0cd6f05eaaf6aaaa4f52a6972a6e4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/decision.json",
+      "sha256": "33b1bfac735901846e08af9a1f60eac316eac384d3f5951970b0362a024c586a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/preflight.json",
+      "sha256": "9b6bc93a3748f36ef84c43653d49ac1328267efa686a3f84b81d1ce99a49775e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/result.json",
+      "sha256": "b6fd1c48d10e8db36f18dbcf5727b309249347e154734f9576e8e41061844e32",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-check.jpg",
+      "sha256": "867e0c0640b709d8b0381a541af9662270238fcaa4eaf3eec7452d0b54160f0a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/manifest.json",
+      "sha256": "b0f0812ea8c0b640f01c096055064515c4498764a90b25719d090e3c874c6347",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/events.jsonl",
+      "sha256": "a741a7f40f152829dae8ad83df9fa6bbeb77dd3e60fa062858870597f0ea6548",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/report.html",
+      "sha256": "793b77cf4e446979d5f0096911f80fc4fc9e6b6b184b7444a4baad09c6a660dc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/vision-turn-demo.mp4",
+      "sha256": "8c47b407e215b1967b9e6f647fb02f5698fe6a27eeb2b249c23ffa27cd0daf75",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/decision-input.png",
+      "sha256": "fc2aecc3c06fb4701f29ad84b97e79ed86e3455d7df987ea9c7716350ed11b68",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/observation.png",
+      "sha256": "4f454ee46e4b91635a67c9f5e5ab4d1244ba33890234508fcabdac8f9208cd64",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-export.json",
+      "sha256": "d5f807745b9c2753fa7f34cfa2c62e80855c9714aa70a156b2039b52c9ce8c62",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/observation.json",
+      "sha256": "a7f5633904e10054440db1ddd9d163eb11252fd5a3ebf203ae36f34ab99e69a9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/motion-trace.json",
+      "sha256": "a9990297442b839ba9965153102fddb9123287c2c554efe45fc131c30ebefc21",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/scene-events.jsonl",
+      "sha256": "e3bed81c646611662eda1797dae9d688213e995dc7fa274773220750747c000c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/llm_usage.jsonl",
+      "sha256": "55d2d2dea83fb2797b725e9901efabeacc03ebef17351c7a1ff84729b15d1ebc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/after.png",
+      "sha256": "03e3e34732a187036bee2f323d92c7c331b3ce99e2d42f62dfeef326aeb60202",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/decision-response.json",
+      "sha256": "e8f54186c5b5daf2cd9b33122c71aa4a3bc02ab24239c026af2709cd8d7e6503",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/simulator.log",
+      "sha256": "18ba4931edecaa369f7b873c1aefd6c41f4352228b4e6f4ccabf0a87aa19c46a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/simulator.json",
+      "sha256": "e0bbf88634b8bf283517ca1a9a36d710743cb7740190b5711a641cec6b4e35eb",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/decision.json",
+      "sha256": "33b1bfac735901846e08af9a1f60eac316eac384d3f5951970b0362a024c586a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/preflight.json",
+      "sha256": "6961c7d829b220aef82f0dfdefcd8f33ec832b4ca873898a6497bb52dfd824fe",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/result.json",
+      "sha256": "bbf4ace1595e5c170b96492de4e8caeb30c617e59a48a85771c736477ad933c4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/manifest.json",
+      "sha256": "cd945f1b287f9ada547c1ecd9898e6f7ce028d9e47c4661c3ac65e7b42068457",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/events.jsonl",
+      "sha256": "1b7052e67c9fa05864187394de22bfd45adab30d5a2162dff63ab0c1734d9865",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/report.html",
+      "sha256": "24afd790a7602e7d01be8acdd487c7e93bd1dd06d66862f6d6bdd875e78c4691",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/decision-input.png",
+      "sha256": "de1507674b7815b80cc654305154d6182511c137c50a270161cbf2df6012d823",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/observation.png",
+      "sha256": "29942071e2503015f0b9be012b38c2f1b54eab8b98da837d798e164b031672e7",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/retained-frame-hashes.json",
+      "sha256": "73b7b17daf7c2122f6b64b1a5a21fa0cd2a40d069812a65a65331fac80b36055",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/observation.json",
+      "sha256": "8977d0fef9c0c936a9db8ca25830953553fae91f76db9d7816d8a50e45d2d98c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/motion-trace.json",
+      "sha256": "4f49844c99c0592ceff180e67015c40a00537a670b1784c9f20370762fe9e093",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/scene-events.jsonl",
+      "sha256": "7f8191d50691808ff912e498dfef67cff49f6122a31887ee95027e21098d7b47",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/llm_usage.jsonl",
+      "sha256": "8ceed0f60baa207d7cd150c65ee1ec6d69dbe17f5600e6e1df2e0616a2507da5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/model.json",
+      "sha256": "723c2c62303feeb4a8adc4d526028f222cc0f5a8811365ac750b0509defff436",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/decision-response.json",
+      "sha256": "562b8c6b966a9d1cd956b5d298cd1cbbfaa5c5851ad88ebdfe05878600bb5bc9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recording-overhead-timeout/simulator.log",
+      "sha256": "a4be1b89cd9a35dfcd0afac25c41b857197dbb8cce36c1e439c0918beefbf452",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000009-ego.jpg",
+      "sha256": "941ce5d80e48f091a2642f27e2db3431c9486550a199106abb83d8659b212b58",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000018-observer.jpg",
+      "sha256": "35e81c12999039846d331e0ac0538db44e598a92146c86fcea82fc44eb17ff03",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000010-ego.jpg",
+      "sha256": "98f238484ae41ca7303241ae87348cadee2fb04979e3f1f72cf260b001cb0f23",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000023-ego.jpg",
+      "sha256": "a9128f2a43084d3bb00df272b5f70171289d5d2305ba5cb0f0c638b55cac5361",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000004-ego.jpg",
+      "sha256": "51b7d87855645bf688a9f2dadb9bc8742639c70831ddf4f34a7ad98228a420e9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000025-observer.jpg",
+      "sha256": "400ab051910614308a0b1e0d1b84616bc6fd91e6110727e019c4bbbb0dded082",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000033-ego.jpg",
+      "sha256": "f0d03bc229cdd9176da61302689ee73f3ffa1c6536e8c07eebbf1c50afaa916e",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000035-observer.jpg",
+      "sha256": "6d6b8d49d1d65551c08bb20ff38f7ae1e67ce9127d26111ffe3efc606a439fdc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000001-observer.jpg",
+      "sha256": "d6f6d3f1b65a11b0cb0dc445591c1f3b9258d35384c52c8f49fcf5f6f04946a9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000022-ego.jpg",
+      "sha256": "53597b60838ea5547b27e876981e6ef623e664e222cef84f69619e23dac42bbe",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000033-observer.jpg",
+      "sha256": "80b35b0094fd59de6d3bb2351c68b4416887981770d7c000c12511527e631753",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000001-ego.jpg",
+      "sha256": "1636e19d48b88a7f5fbee860fa1f24f08df63c31ac2ce59a52c91cd725903b19",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000034-observer.jpg",
+      "sha256": "c8484c820cf84404110b16c3a03ecf75c3a3a5b33c59bce098228892029bb1df",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000036-observer.jpg",
+      "sha256": "c6613ad3a95ba1630db468ce8c0849e054ab7710aba1219c46ba4ae8712fa4b5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000031-ego.jpg",
+      "sha256": "23daa1b92c00de4d9413dec8d68b0cdd4fe15df71aa195feef3cf9e2710f2a8d",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000030-ego.jpg",
+      "sha256": "09978650607fdc6ebed3044cd55f4d4011365b0130b6120ed4e34e4f51c0fa3f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000019-ego.jpg",
+      "sha256": "8ea7bb0c10e822dd6bddf05de8dac62b8088958f68aad2973242b2a18e804b61",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000016-ego.jpg",
+      "sha256": "11c5009d27d844c8a97d7d197792b87a5279b2e1079cefaf5fa01e2bfe0cc701",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000004-observer.jpg",
+      "sha256": "282b8007671d0142ad77df77d878e8c917839c7ff3b9b5cdb05b2c07c03afbb2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000000-ego.jpg",
+      "sha256": "1d36f6067050257b8f7e66e002771a9da67b3adda2aa4e51ae17ad77bb31b7df",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000036-ego.jpg",
+      "sha256": "229ea7764d848283b9a2c0098b38a3044ec7888146d2e3631c1b101f396553f6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000024-ego.jpg",
+      "sha256": "01814149249d9f1e046ab4ecbf6d432dfb320aa61890b8a3727fa82d97f583a7",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000010-observer.jpg",
+      "sha256": "2eac22937288c887066055dd17b43d3c1a2bfd9bdb22cb5dc41626d9d95fc04c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000026-ego.jpg",
+      "sha256": "f745c9750a0e0d1f6d84c7174b6f2de8a7f4816bde20fe28a99ad8a4f89b0935",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000012-observer.jpg",
+      "sha256": "73738e8a48664c23f1b4d647d4cf1553ebfbcfb5f3e05d273972b0066f6e8277",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000026-observer.jpg",
+      "sha256": "2bce0aaab62cec0d5874dc26bc6e08bd205bca336982234842834370891ae3be",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000016-observer.jpg",
+      "sha256": "0d6cd938949a055770b20497b35036081846ddbb905335a5f8bfd58130c9841c",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000008-ego.jpg",
+      "sha256": "97c9134b9968ccf082b07358ea0cba6f8e7d8434b9524713c0110d260b947d99",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000015-ego.jpg",
+      "sha256": "6f1c53f6b622772ffc0f9a6e95914ee94df36d132dc453f1ef34f6c536ecc7cc",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000034-ego.jpg",
+      "sha256": "b1e0f74bd05b7057a891ce6aea5d50e6b5acea3c935cc14127c3f81caeb08439",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000008-observer.jpg",
+      "sha256": "3299f22c56bfec696bf06f7446d4e5f4896619cceb8cdb1ba94c9f4997406407",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000014-observer.jpg",
+      "sha256": "4e931d878c4d9a6bd589433870c65d5660edbbd6162380164bbb684ca8c76b14",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000009-observer.jpg",
+      "sha256": "8c0cac74e79f45494fc041b68f3cb645a2718c0ac7345e1d56f24abbc3907fbb",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000030-observer.jpg",
+      "sha256": "486c85948fff8588168b48e77401b90dfe8d7693b8970bba927d321290e197a2",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000020-ego.jpg",
+      "sha256": "ed47f7c9a4e45aee0d7ce57fe2e4ba6dfadff15efcee6c6314cb789d070f7125",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000011-ego.jpg",
+      "sha256": "4c4ca11e5707c3941b7006c88ed913270c94dce3ccd5ee4b09a155e1dc3499d5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000029-observer.jpg",
+      "sha256": "001c3a49d4fac749732f09847586f7b2b04b9e728c14bb714c89db1f1fa5b49a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000007-ego.jpg",
+      "sha256": "e16cb9bd76cf71d3a5ca4a95110fbec89448714d5eea7fe7ba5b4fed6fed4ccf",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000017-observer.jpg",
+      "sha256": "ed0a3cfcd8d6bd48fc948b4980eaacb3c075be13dc0d4b653581b66324454c4b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000005-ego.jpg",
+      "sha256": "059b112ad52a2997d064f1967532fb00a8f16cd4a44354e4bf71e6764fa9efa5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000014-ego.jpg",
+      "sha256": "dee34d3c691b0a07dc4b7085915d78dfd8957cd01a752fb366bc0bff27e62f39",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000017-ego.jpg",
+      "sha256": "d0e76cf11feb4e770414e73e3b3c313d8265d5a83ac7fe3e69ff0977c7bfc2f8",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000038-observer.jpg",
+      "sha256": "014cf08ae6e30e233036a1d7a4c5020e0d7881570ee884d086f44c8583da05d1",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000037-observer.jpg",
+      "sha256": "496118d6e7540b6c48cd76c0e8287bf68e39f400209f689a5cc297739eafafba",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000007-observer.jpg",
+      "sha256": "97b35206a9c924ea9d2dbdbaaca3074110f3727276f36b72a5c552ab2bff0a98",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000037-ego.jpg",
+      "sha256": "1d3125a0131795c7ada78fb7fd65fc8a71bb47b237a4188386269b272e14594a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000021-ego.jpg",
+      "sha256": "4b7f530fa0a170f2372bdfce8bd9415a39515f5521390171a0fd85f918d23e3b",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000018-ego.jpg",
+      "sha256": "22a23177bb0959741b9cb71a88264f7e003e6df15c702572d7f83f389fb574f6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000023-observer.jpg",
+      "sha256": "41679dce03ca5e4190fd7256d37ee906d1b10850e88b2af66efe1894c27888f0",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000005-observer.jpg",
+      "sha256": "1f95e13ba947ab6a0401807a332d59433e9bc9f5a478d2d0054e6c80d8d98b75",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000021-observer.jpg",
+      "sha256": "39cfc00e635d85232e141c4d69a32bc5599ada5395d1ed3949fba9c10843ebef",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000032-observer.jpg",
+      "sha256": "82530dfb7d406f17bdf63dcc9c0bd806b5417fba7905145fc4f5c4903769292a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000015-observer.jpg",
+      "sha256": "81f40bad76823c3b56bb55e4f43f59701385f57b2acfcd3a764374b333bbbee4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000003-observer.jpg",
+      "sha256": "1db50aa56f9c2102bde0b70f628681fd5c012764b85a3b29c6d1b6dc2b4814c4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000022-observer.jpg",
+      "sha256": "e0cf09f4e6c0804988be6b1ea5c6a2e1a468de7ddd2e05f2287dbfd2cfecd033",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000035-ego.jpg",
+      "sha256": "f96e945c08146bfcc5bf278484bb7e190d36752315c788cf778ef7722333e18a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000020-observer.jpg",
+      "sha256": "dbdc815c6c4651f9117a92c20adbf64d8f3e5c5f4b81c4ed5aab5657853be201",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000002-observer.jpg",
+      "sha256": "6f26e45d17c4f98e7e1f1662a890e0dde6a9dfc0be4ca8932f7d2ec1465b47c9",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000028-ego.jpg",
+      "sha256": "a78532a4874d71e1b5187b5dbe4c3db8b57ea3e8bf4614aa99ea81409ba4c9fa",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000006-ego.jpg",
+      "sha256": "a56ff49919eba17186fb44d71295b21871cc864577919ea9ca30831baecf5389",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000006-observer.jpg",
+      "sha256": "8f368de5b8f1682802097e2cdda0dcc40257c5f879e196ea8ab17cbcbf0b4391",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000028-observer.jpg",
+      "sha256": "bd38e1474d50d426e051df58a19d7cbee48e5a1a4e2d303363ad6df85d284451",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000003-ego.jpg",
+      "sha256": "cabe3179d9d76c6a14b3aed4f12a4955abf3e4a0c396f3a5cb10da32c8e2f312",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000013-observer.jpg",
+      "sha256": "aebc35d34c6f316442a0e1b8252c1703ffe6447db94b85d183f90eec2a7d0dd5",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000012-ego.jpg",
+      "sha256": "f4875badd2482d9d6b6bea6a9aef913ef54350bac486381da100f6c7c1b38e91",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000002-ego.jpg",
+      "sha256": "58691487b0d890af58aca4b5abddc3152a782d7d703625a1c9de23848fd04fd4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000031-observer.jpg",
+      "sha256": "72c33e56b5a56bc5fe1502a34643baba2d6db8f0d12e657768514cc1c540dc76",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000000-observer.jpg",
+      "sha256": "e2c7eb4d651740397c2f8a96da88eeb891c2329c6ae5d68bc78e8ae03037f9a7",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000019-observer.jpg",
+      "sha256": "20e527f8c88bc9ccaa781258675adf1b8ad2d3ed2333e1c6501ab5027a575228",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000029-ego.jpg",
+      "sha256": "6421a226b5f3daaa284ad52aa6bbfb6fa5bef506a3c43b45b3add633714fe0ac",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000025-ego.jpg",
+      "sha256": "69122d5dc64a62142ac80534e0b8a0360aec18044e2797952232c9e9cfb40230",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000038-ego.jpg",
+      "sha256": "a26584d926d663129a4747f5407f781c010f046da3ae7ea9d1d2d3f67f5c7469",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000027-ego.jpg",
+      "sha256": "cb78f6646a9088a0f67077c9024fa709b09d5453dd98b34e9a053e0e3c77e3f4",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000027-observer.jpg",
+      "sha256": "081822e59a447bb69c2177cc5bb2c655da8d58ee8a1479f080ca27268982aa0f",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000011-observer.jpg",
+      "sha256": "bc8b5603022bf2280fce8f49a19141bcaa523322f1b82a7b6628f4f031fa709a",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000024-observer.jpg",
+      "sha256": "12054fd8af60ef2c1ff937b9c499669229455b017ed0fae22393df76213f86ec",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000013-ego.jpg",
+      "sha256": "ce63914f161c59a7c51ad12bbf5d784988b4cbf5e5cc0cda9022fbc5f98806c8",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    },
+    {
+      "path": "docs/evidence/vision-turn-video-v1/raw/recorded-success/video-frames/000032-ego.jpg",
+      "sha256": "41d45a5e8cc9c452582b751b3dbb431b4784b631038f5b9ae79b0cbceddd0cf6",
+      "source": "2026-10-09 dirty workspace; exact bytes"
+    }
+  ],
+  "excluded": [
+    "完整論文",
+    "車廠CAD及完整USD場景",
+    "模型權重",
+    "未選取的私有證據／來源快照"
+  ],
+  "historical_release": "thesis-repro-v1.0.1",
+  "third_party_origin": "src/jenllm/autoctrl_core/ORIGIN.json",
+  "path_adaptations": [
+    {
+      "path": "configs/carter.template.toml",
+      "source_sha256": "fde88a81ab7ac0e02402573c0faed38ed3768dbb090ab13871752415cd7ab889",
+      "export_sha256": "f3a5f4d6abba4bb77c881c768cdd3679900c8e6436a6130e4af717207eea5bbe"
+    },
+    {
+      "path": "configs/carter.toml",
+      "source_sha256": "196e10745b50aa4cc5e48b5c45bef6d4ec99222cfeaf0f99a08f7951c058399f",
+      "export_sha256": "9fb8155d9c68022ca66828e35ceae89ecbcce62b3be84eaf765f54273a2707b8"
+    },
+    {
+      "path": "configs/demo-offset.toml",
+      "source_sha256": "80acccc9a0ed4b2975e4b4acb2b8c8773c360ff8c6e7a565b1af6a2895c095cd",
+      "export_sha256": "86debd046e4ff56b6553e2dd0d90a50adb921ea569e03cd8752a993f04f52b4e"
+    },
+    {
+      "path": "configs/demo-stopped-goal-checker.toml",
+      "source_sha256": "05dc451fa039bbe234f868001d049526f3db2c884742b915169543f5d289d30a",
+      "export_sha256": "fb5ae7a60f901e73ce548abc9d15e24930fc75af59499a4415d255e34f36ad34"
+    },
+    {
+      "path": "configs/demo-turnaround.toml",
+      "source_sha256": "9e540361a619678cdc0548dc1585638dc6b5d5ef1b20e2d196b4fc3582d00f4b",
+      "export_sha256": "0ca5d14e783afb3c682e463d06436e94954947f46973a8afa0af31bbc7aca476"
+    },
+    {
+      "path": "configs/demo.toml",
+      "source_sha256": "174f3fa83880f4aec38c82864c8e4c2e13f5ea964845625664faa601d7ebb8cf",
+      "export_sha256": "14e1578312e6405c3e704791459bd3a2e8cf505dd50d3742336eb81b746c3fae"
+    },
+    {
+      "path": "configs/maps/provenance.json",
+      "source_sha256": "3beb1f76dfeafe62b2dfeae6d7d0aa4482b9e95ca5feeee9d7b118a5478b6569",
+      "export_sha256": "d0ab6587ec7fbe9f4b085140db1693598d25d3c72d8ad213e1ce7e9483bbc29d"
+    },
+    {
+      "path": "configs/pilot.toml",
+      "source_sha256": "527bccfdbcaf4bb098c9bc4afd473bfe2df269a8b5b739fef412d8e4c78aaf0e",
+      "export_sha256": "f7d795d3f1179e958921b037b0c95a5913a558d6faf3100832ed08e1a32cf742"
+    }
+  ],
+  "package_additions": [
+    "scripts/configure_local_paths.py",
+    "LICENSE_SCOPE.md",
+    "INTEGRATED_REPRODUCIBILITY.md"
+  ]
+}

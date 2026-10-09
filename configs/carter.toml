@@ -1,6 +1,6 @@
 # Carter integration profile: domain 42 observed on 2026-09-30; local simulation only.
 # Carter is the user's verified Nav2 baseline. navi is only verified for basic motion.
-# Confirmed source scene: /home/nvidia/Documents/IsaacData/JenAI.usd
+# Confirmed source scene: /tmp/Documents/IsaacData/JenAI.usd
 # Startup and local configuration provenance: docs/carter-navigation.md
 environment = "sim"
 backend = "nav2"
@@ -35,11 +35,11 @@ y = -1.0
 yaw = 0.0
 
 [assets]
-scan_filter = "/home/nvidia/JenLLM/configs/carter_scan_filter.yaml"
+scan_filter = "/tmp/jenllm-public-repro-20261009/configs/carter_scan_filter.yaml"
 nav_behavior_tree = "/opt/ros/jazzy/share/nav2_bt_navigator/behavior_trees/navigate_w_recovery_and_replanning_only_if_path_becomes_invalid.xml"
-nav_overrides = "/home/nvidia/JenLLM/configs/carter_controller_overrides.yaml"
-goal_checker_overrides = "/home/nvidia/JenLLM/configs/carter_goal_checker_simple.yaml"
-scene = "/home/nvidia/Documents/IsaacData/JenAI.usd"
-nav_params = "/home/nvidia/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/params/carter_navigation_params.yaml"
-map_yaml = "/home/nvidia/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/maps/carter_warehouse_navigation.yaml"
-map_image = "/home/nvidia/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/maps/carter_warehouse_navigation.png"
+nav_overrides = "/tmp/jenllm-public-repro-20261009/configs/carter_controller_overrides.yaml"
+goal_checker_overrides = "/tmp/jenllm-public-repro-20261009/configs/carter_goal_checker_simple.yaml"
+scene = "/tmp/Documents/IsaacData/JenAI.usd"
+nav_params = "/tmp/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/params/carter_navigation_params.yaml"
+map_yaml = "/tmp/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/maps/carter_warehouse_navigation.yaml"
+map_image = "/tmp/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/maps/carter_warehouse_navigation.png"

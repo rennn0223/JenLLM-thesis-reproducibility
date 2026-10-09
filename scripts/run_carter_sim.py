@@ -14,6 +14,8 @@ parser.add_argument("--duration", type=float, default=600)
 parser.add_argument("--report", required=True)
 parser.add_argument("--pilot-scenario")
 parser.add_argument("--pilot-command")
+parser.add_argument("--vision-turn-scenario", choices=["obstacle", "clear"])
+parser.add_argument("--record-video", action="store_true")
 args = parser.parse_args()
 if not 0 <= args.domain <= 232 or not 0 < args.duration <= 1800:
     parser.error("domain must be 0..232; duration must be 0..1800 seconds")
@@ -81,6 +83,16 @@ try:
             prim.GetAttribute("inputs:useDomainIDEnvVar").Set(True)
             prim.GetAttribute("inputs:domain_id").Set(args.domain)
             contexts.append(str(prim.GetPath()))
+    vision_fixture = None
+    if args.vision_turn_scenario:
+        if args.pilot_scenario:
+            raise ValueError("Cannot combine two physical fixtures")
+        from vision_turn_scene import VisionTurnScene
+
+        vision_fixture = VisionTurnScene(
+            stage, args.vision_turn_scenario, report_path.parent, record_video=args.record_video
+        )
+        report["vision_fixture"] = {"scenario": args.vision_turn_scenario, "topic": vision_fixture.topic}
     fixture = None
     if args.pilot_scenario:
         from pilot_scene import PhysicsClock, PilotScene
@@ -110,6 +122,8 @@ try:
     end = time.monotonic() + args.duration
     while app.is_running() and not stop and time.monotonic() < end:
         app.update()
+        if vision_fixture:
+            vision_fixture.update()
         if fixture:
             fixture.update(physics_clock.elapsed)
             fixture.record_physics_pose(physics_clock.elapsed)

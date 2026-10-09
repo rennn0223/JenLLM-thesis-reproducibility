@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "請引用固定的thesis-repro-v1.0.1版本及commit，研究首次發布版為v1.0.0。"
+message: "請引用固定的 thesis-repro-v2.0.0 版本；歷史導航資料引用 v1.0.1，勿混合實驗版本。"
 type: software
-title: "JenLLM 論文重現資料庫"
+title: "JenLLM 整合機器人系統重現資料庫"
 authors:
   - name: "rennn0223"
-version: "1.0.1"
-date-released: "2026-10-05"
+version: "2.0.0"
+date-released: "2026-10-09"
 license: Apache-2.0
 repository-code: "https://github.com/rennn0223/JenLLM-thesis-reproducibility"
-abstract: "高階ROS 2機器人任務與執行證據驗證之固定程式、選定觀測資料及重算流程。"
+url: "https://github.com/rennn0223/JenLLM-thesis-reproducibility/releases/tag/thesis-repro-v2.0.0"
+abstract: "中央工作台、導航任務、有限底盤動作、ROS 2 文件檢索、影像觀察與獨立視覺引導轉向的程式、測試及選定工程紀錄。"

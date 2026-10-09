@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ros2-nodes",
+    "title": "節點與 graph",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "node",
+      "節點",
+      "graph",
+      "查節點"
+    ],
+    "text": "節點是具有明確責任的 ROS 2 元件，一個可執行程式可以包含多個節點。`ros2 node list` 查看目前發現的節點；`ros2 node info /節點名稱` 查看其 publisher、subscriber、service 與 action 關係。節點可見不代表導航或實車任務已成功。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.rst"
+  },
+  {
+    "id": "ros2-topics",
+    "title": "Topic 檢查",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "topic",
+      "主題",
+      "echo",
+      "info",
+      "沒資料"
+    ],
+    "text": "Topic 使用發布／訂閱模式傳遞資料。`ros2 topic list -t` 查看名稱與型別；`ros2 topic info /名稱 --verbose` 查看端點及 QoS；`ros2 topic echo /名稱` 觀察收到的訊息。Topic 在清單中不代表有新鮮資料，還需確認實際 publisher、subscriber 與接收紀錄。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.rst"
+  },
+  {
+    "id": "ros2-topics-jazzy",
+    "title": "Topic 檢查",
+    "distros": [
+      "jazzy"
+    ],
+    "keywords": [
+      "topic",
+      "主題",
+      "echo",
+      "info",
+      "沒資料"
+    ],
+    "text": "Topic 使用發布／訂閱模式傳遞資料。`ros2 topic list -t` 查看名稱與型別；`ros2 topic info /名稱 --verbose` 查看端點及 QoS；`ros2 topic echo /名稱` 觀察收到的訊息。Topic 在清單中不代表有新鮮資料，還需確認實際 publisher、subscriber 與接收紀錄。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.rst"
+  },
+  {
+    "id": "ros2-services",
+    "title": "Service 請求與回應",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "service",
+      "服務",
+      "request",
+      "response"
+    ],
+    "text": "Service 使用請求／回應模式，與持續串流的 topic 不同。`ros2 service list -t` 查看名稱和型別；`ros2 service type /名稱` 查單一服務型別；執行前用 `ros2 interface show 套件/srv/型別` 檢查欄位。知識功能只解說命令，不代使用者呼叫可能改變設備的 service。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Services/Understanding-ROS2-Services.rst"
+  },
+  {
+    "id": "ros2-actions",
+    "title": "Action 與長任務",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "action",
+      "goal",
+      "feedback",
+      "cancel",
+      "長任務"
+    ],
+    "text": "Action 適合較長任務，包含 goal、feedback 與 result，支援取消。`ros2 action list -t` 找名稱和型別；`ros2 action info /名稱` 查 client/server。Goal 受理、取消受理及任務終態是不同事件；不同 server 收到新 goal 時也可能採取不同策略。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Actions/Understanding-ROS2-Actions.rst"
+  },
+  {
+    "id": "ros2-qos",
+    "title": "QoS 為何收不到資料",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "QoS",
+      "reliable",
+      "best effort",
+      "sensor",
+      "相機沒資料"
+    ],
+    "text": "相同 topic 與型別仍可能因 QoS 不相容而收不到訊息。Best effort publisher 無法滿足要求 reliable 的 subscriber；reliable publisher 可服務 best effort subscriber。感測資料常使用 best effort 與小佇列以取得較新的樣本。先檢查端點 QoS，不能把 echo 無輸出直接判成感測器故障。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Concepts/Intermediate/About-Quality-of-Service-Settings.rst"
+  },
+  {
+    "id": "ros2-tf",
+    "title": "TF 座標轉換",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "TF",
+      "tf2",
+      "frame",
+      "map",
+      "odom",
+      "base_link"
+    ],
+    "text": "tf2 保存隨時間變化的座標框架關係，供查詢不同 frame 間的轉換。位置與方向必須連同來源 frame 及時間理解，不能直接比較 map 座標和 odom 座標。單張影像的左右描述也不能直接替代物件在 map 中的位置。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Concepts/Intermediate/About-Tf2.rst"
+  },
+  {
+    "id": "ros2-sim-time",
+    "title": "模擬時間",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "use_sim_time",
+      "clock",
+      "時間戳",
+      "Isaac Sim",
+      "時間為零"
+    ],
+    "text": "節點啟用 `use_sim_time` 後使用 ROS 時間來源，通常來自 `/clock`；尚未收到時鐘時可能為零。模擬時間可以暫停或倒退，不能和作業系統時間直接相減。外部呼叫逾時與接收等待可另用 monotonic 時鐘，以免模擬暫停後永久等待。",
+    "url": "https://raw.githubusercontent.com/ros2/design/gh-pages/articles/130_ros_time.md"
+  },
+  {
+    "id": "ros2-domain",
+    "title": "Domain 與發現",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "ROS_DOMAIN_ID",
+      "DDS",
+      "發現",
+      "跨主機"
+    ],
+    "text": "一般 DDS ROS 2 節點使用相同 domain 才能互相發現；預設 domain 為 0。檢查 `ROS_DOMAIN_ID` 可排查環境分離，但相同 domain 並不保證網路、QoS 或 bridge 設定正確。跨網域 bridge 是另外的拓撲，不能只憑 SSH 連線或 topic 清單判定成功。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Concepts/Intermediate/About-Domain-ID.rst"
+  },
+  {
+    "id": "nav2-cancel",
+    "title": "Nav2 任務取消",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "Nav2",
+      "cancelTask",
+      "取消導航",
+      "停止",
+      "UNKNOWN"
+    ],
+    "text": "Humble BasicNavigator 的 `cancelTask()` 送出 goal cancel 請求；`isTaskComplete()` 檢查結果，`getResult()` 區分成功、失敗、取消或未知。取消呼叫回來不代表已證實車輛靜止；本專案還需檢查新鮮里程計與停止保持條件。",
+    "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/humble/nav2_simple_commander/nav2_simple_commander/robot_navigator.py"
+  },
+  {
+    "id": "ros2-camera-image",
+    "title": "相機 Image 訊息",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "camera",
+      "Image",
+      "rgb8",
+      "bgr8",
+      "step",
+      "frame_id",
+      "相機"
+    ],
+    "text": "`sensor_msgs/msg/Image` 包含 header、尺寸、encoding、step 與像素資料。Header stamp 應是取得影像的時間，frame_id 應是相機光學框架；step 是一整列的 byte 數，不能假設每列沒有 padding。轉 RGB 時需依 encoding 處理色彩順序及 stride。",
+    "url": "https://raw.githubusercontent.com/ros2/common_interfaces/humble/sensor_msgs/msg/Image.msg"
+  },
+  {
+    "id": "ros2-overview",
+    "title": "ROS 2通訊概觀",
+    "distros": [
+      "humble"
+    ],
+    "keywords": [
+      "ROS2",
+      "ROS 2",
+      "介紹",
+      "是什麼",
+      "通訊方式"
+    ],
+    "text": "ROS 2以節點組織機器人軟體。持續資料通常用topic發布／訂閱；請求與回應可用service；需要進度、結果或取消的長任務可用action。此知識庫提供Humble的入門概念與唯讀排查方法，不代替設備現場驗收。",
+    "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/humble/source/Concepts.rst"
+  }
+]

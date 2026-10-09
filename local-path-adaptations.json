@@ -1,0 +1,42 @@
+[
+  {
+    "path": "configs/carter.template.toml",
+    "source_sha256": "fde88a81ab7ac0e02402573c0faed38ed3768dbb090ab13871752415cd7ab889",
+    "export_sha256": "f3a5f4d6abba4bb77c881c768cdd3679900c8e6436a6130e4af717207eea5bbe"
+  },
+  {
+    "path": "configs/carter.toml",
+    "source_sha256": "196e10745b50aa4cc5e48b5c45bef6d4ec99222cfeaf0f99a08f7951c058399f",
+    "export_sha256": "9fb8155d9c68022ca66828e35ceae89ecbcce62b3be84eaf765f54273a2707b8"
+  },
+  {
+    "path": "configs/demo-offset.toml",
+    "source_sha256": "80acccc9a0ed4b2975e4b4acb2b8c8773c360ff8c6e7a565b1af6a2895c095cd",
+    "export_sha256": "86debd046e4ff56b6553e2dd0d90a50adb921ea569e03cd8752a993f04f52b4e"
+  },
+  {
+    "path": "configs/demo-stopped-goal-checker.toml",
+    "source_sha256": "05dc451fa039bbe234f868001d049526f3db2c884742b915169543f5d289d30a",
+    "export_sha256": "fb5ae7a60f901e73ce548abc9d15e24930fc75af59499a4415d255e34f36ad34"
+  },
+  {
+    "path": "configs/demo-turnaround.toml",
+    "source_sha256": "9e540361a619678cdc0548dc1585638dc6b5d5ef1b20e2d196b4fc3582d00f4b",
+    "export_sha256": "0ca5d14e783afb3c682e463d06436e94954947f46973a8afa0af31bbc7aca476"
+  },
+  {
+    "path": "configs/demo.toml",
+    "source_sha256": "174f3fa83880f4aec38c82864c8e4c2e13f5ea964845625664faa601d7ebb8cf",
+    "export_sha256": "14e1578312e6405c3e704791459bd3a2e8cf505dd50d3742336eb81b746c3fae"
+  },
+  {
+    "path": "configs/maps/provenance.json",
+    "source_sha256": "3beb1f76dfeafe62b2dfeae6d7d0aa4482b9e95ca5feeee9d7b118a5478b6569",
+    "export_sha256": "d0ab6587ec7fbe9f4b085140db1693598d25d3c72d8ad213e1ce7e9483bbc29d"
+  },
+  {
+    "path": "configs/pilot.toml",
+    "source_sha256": "527bccfdbcaf4bb098c9bc4afd473bfe2df269a8b5b739fef412d8e4c78aaf0e",
+    "export_sha256": "f7d795d3f1179e958921b037b0c95a5913a558d6faf3100832ed08e1a32cf742"
+  }
+]

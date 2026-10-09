@@ -1,0 +1,11 @@
+{
+  "run_id": "9842c646b12f4b8f9438a4436180a60c",
+  "output": "vision-turn-demo.mp4",
+  "start_monotonic_s": 254291.745754186,
+  "end_monotonic_s": 254319.187052332,
+  "playback_speed": 1,
+  "fps": 10,
+  "captured_frame_pairs": 39,
+  "frame_policy": "latest captured pair held; no interpolated or generated images",
+  "overlays": "same-run timestamp-aligned decision/events/ROS odometry"
+}

@@ -1,6 +1,6 @@
 # NOT READY TO EXECUTE: confirm domain/endpoint and register a reachable goal first.
 # Carter is the user's verified Nav2 baseline. navi is only verified for basic motion.
-# Confirmed source scene: /home/nvidia/Documents/IsaacData/JenAI.usd
+# Confirmed source scene: /tmp/Documents/IsaacData/JenAI.usd
 # Startup and local configuration provenance: docs/carter-navigation.md
 environment = "sim"
 backend = "nav2"

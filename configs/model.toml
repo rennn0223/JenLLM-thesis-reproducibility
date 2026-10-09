@@ -9,4 +9,4 @@ num_predict = 512
 # Dedicated service disables context checkpoints; see docs/gpu-runtime.md.
 # Pin the original batch size: stability no longer depends on shrinking it to 128.
 num_batch = 1024
-# Future adapters: LiteLLM/MGX, NAT and MCP remain optional and disabled.
+# LiteLLM/MGX and NAT remain future adapters; support --mcp enables read-only knowledge MCP.

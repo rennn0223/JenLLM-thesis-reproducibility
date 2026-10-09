@@ -57,5 +57,12 @@
   "real_vehicle_validation": false,
   "license": "Apache-2.0 with LICENSE_SCOPE.md and retained upstream notices",
   "limits": "local export verification; not third-party replication",
-  "path_configuration": "Published configs retain original host paths; run configure_local_paths.py before tests. local-path-adaptations.json records the validation checkout only."
+  "path_configuration": "Published configs retain original host paths; run configure_local_paths.py before tests. local-path-adaptations.json records the validation checkout only.",
+  "second_clean_checkout": {
+    "directory": "different checkout path",
+    "frozen_offline_install": "passed",
+    "path_preparation": "8 config files adapted",
+    "pytest": "233 passed, 1 skipped",
+    "ruff": "passed"
+  }
 }

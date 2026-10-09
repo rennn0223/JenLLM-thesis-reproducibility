@@ -19,6 +19,6 @@ for path in sorted((ROOT / "configs").rglob("*")):
                         "export_sha256": hashlib.sha256(after).hexdigest()})
 if changes:
     target = ROOT / "local-path-adaptations.json"
-    previous = json.loads(target.read_text()) if target.exists() else []
+    previous = []  # Each checkout records its own adaptation, not the publisher path.
     target.write_text(json.dumps(previous + changes, indent=2) + "\n")
 print(f"Adapted {len(changes)} configuration files. External Isaac/ROS assets are not installed.")

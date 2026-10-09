@@ -25,12 +25,12 @@ y = -1.0
 yaw = 3.141592653589793
 
 [assets]
-scan_filter = "/tmp/jenllm-public-repro-20261009/configs/carter_scan_filter.yaml"
-pilot_overrides = "/tmp/jenllm-public-repro-20261009/configs/pilot_nav2.yaml"
+scan_filter = "/home/nvidia/JenLLM/configs/carter_scan_filter.yaml"
+pilot_overrides = "/home/nvidia/JenLLM/configs/pilot_nav2.yaml"
 nav_behavior_tree = "/opt/ros/jazzy/share/nav2_bt_navigator/behavior_trees/navigate_w_recovery_and_replanning_only_if_path_becomes_invalid.xml"
-nav_overrides = "/tmp/jenllm-public-repro-20261009/configs/carter_controller_overrides.yaml"
-goal_checker_overrides = "/tmp/jenllm-public-repro-20261009/configs/carter_goal_checker_stopped_aligned.yaml"
-scene = "/tmp/Documents/IsaacData/JenAI.usd"
-nav_params = "/tmp/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/params/carter_navigation_params.yaml"
-map_yaml = "/tmp/jenllm-public-repro-20261009/configs/maps/pilot.yaml"
-map_image = "/tmp/jenllm-public-repro-20261009/configs/maps/pilot.png"
+nav_overrides = "/home/nvidia/JenLLM/configs/carter_controller_overrides.yaml"
+goal_checker_overrides = "/home/nvidia/JenLLM/configs/carter_goal_checker_stopped_aligned.yaml"
+scene = "/home/nvidia/Documents/IsaacData/JenAI.usd"
+nav_params = "/home/nvidia/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/params/carter_navigation_params.yaml"
+map_yaml = "/home/nvidia/JenLLM/configs/maps/pilot.yaml"
+map_image = "/home/nvidia/JenLLM/configs/maps/pilot.png"

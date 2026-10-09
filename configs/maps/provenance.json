@@ -1,5 +1,5 @@
 {
-  "source": "/tmp/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/maps/carter_warehouse_navigation.png",
+  "source": "/home/nvidia/IsaacSim-ros_workspaces/jazzy_ws/src/navigation/carter_navigation/maps/carter_warehouse_navigation.png",
   "source_sha256": "dd2f5e382a5f331866becaeaffb391a7e46b595873bf25c9cbb4e280ec261b8e",
   "output_sha256": "52013547d8fee37b7922b35846eb1f60866a5017df7bf309f6f89d6b4b3fe954",
   "added_static_rectangles_xywh": [

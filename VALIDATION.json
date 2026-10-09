@@ -56,5 +56,6 @@
   "new_simulation_navigation": false,
   "real_vehicle_validation": false,
   "license": "Apache-2.0 with LICENSE_SCOPE.md and retained upstream notices",
-  "limits": "local export verification; not third-party replication"
+  "limits": "local export verification; not third-party replication",
+  "path_configuration": "Published configs retain original host paths; run configure_local_paths.py before tests. local-path-adaptations.json records the validation checkout only."
 }

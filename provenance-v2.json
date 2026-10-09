@@ -1873,5 +1873,6 @@
     "scripts/configure_local_paths.py",
     "LICENSE_SCOPE.md",
     "INTEGRATED_REPRODUCIBILITY.md"
-  ]
+  ],
+  "path_adaptations_scope": "Recorded validation environment only; shipped configuration files restored to source hashes. Run scripts/configure_local_paths.py after checkout."
 }

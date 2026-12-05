@@ -1,8 +1,10 @@
-# 整合機器人系統重現資料庫
+English | [繁體中文](README.zh-TW.md)
 
-目前版本 **thesis-repro-v2.0.0**。本庫公開高階操作與任務驗證程式，以及共用工作台、有限底盤動作、ROS 2 文件檢索、單張影像觀察與獨立視覺引導轉向。完整論文與原始 JenLLM 不在公開範圍。
+# Integrated Robot System Reproducibility Repository
 
-## 快速開始
+Current version: **thesis-repro-v2.0.0**. This repository publishes the high-level operation and task-verification code, together with a shared workbench, bounded chassis motion, ROS 2 documentation retrieval, single-image observation and a standalone vision-guided steering experiment. The full thesis and the original JenLLM code are not part of the public release.
+
+## Quick start
 
 ```bash
 uv sync --frozen
@@ -12,37 +14,37 @@ uv run --frozen ruff check src tests scripts
 uv run --frozen jenllm-web --help
 ```
 
-工作台啟動參數與ROS／模型／模擬前置條件見 [整合操作說明](INTEGRATED_REPRODUCIBILITY.md)。[授權範圍](LICENSE_SCOPE.md)／[第三方來源](THIRD_PARTY_NOTICES.md)／[軟體引用](CITATION.cff)。Python 3.12；ROS 相機測試在沒有 rclpy 的環境會明確跳過，不算 ROS 驗證通過。
+Workbench launch options and the ROS / model / simulation prerequisites are described in the [integrated operation guide](INTEGRATED_REPRODUCIBILITY.md). See also: [license scope](LICENSE_SCOPE.md) / [third-party sources](THIRD_PARTY_NOTICES.md) / [software citation](CITATION.cff). Requires Python 3.12. ROS camera tests are explicitly skipped in environments without rclpy, and a skip does not count as passing ROS verification.
 
-中央工作台依使用者入口派發；導航內部 Agent 選擇工具。導航與動作互斥範圍是同一工作台實例。視覺轉向為獨立模擬實驗，未自動接入導航或持續同車交接。模擬及模型需使用者自行安裝，場景路徑須依環境調整。
+The central workbench dispatches by user entry point; inside navigation, an agent selects the tools. Navigation and motion are mutually exclusive within the same workbench instance. Vision-guided steering is a standalone simulation experiment and is not automatically wired into navigation or continuous same-vehicle handover. Users must install the simulator and models themselves, and scene paths must be adjusted to the local environment.
 
-## 歷史版本與固定資料
+## Historical versions and frozen data
 
-[歷史導航 v1.0.1](https://github.com/rennn0223/JenLLM-thesis-reproducibility/releases/tag/thesis-repro-v1.0.1)及v1.0.0保留。舊版五組分析的固定程式與輸入以舊Release為準，本版新增功能不回填舊實驗來源。封存觀測重算流程見[歷史分析](REPRODUCIBILITY.md)，本版軟體檢查見 VALIDATION.json，新增輸出來源見 provenance-v2.json。
+[Historical navigation release v1.0.1](https://github.com/rennn0223/JenLLM-thesis-reproducibility/releases/tag/thesis-repro-v1.0.1) and v1.0.0 are kept. For the five analyses of the earlier version, the frozen code and inputs in the old releases are authoritative; new features in this version are not back-filled into the old experiment sources. The procedure for recomputing archived observations is in [Historical analysis](REPRODUCIBILITY.md); software checks for this version are in VALIDATION.json, and provenance for new outputs is in provenance-v2.json.
 
 ---
 
-以下保留 v1.0.1 的歷史版本說明；其中驗證數量及資料範圍屬舊版：
+The v1.0.1 release notes are kept below for reference; the verification counts and data scope there belong to the old version.
 
-# JenLLM 論文重現資料庫
+# JenLLM Thesis Reproducibility Repository
 
-本資料庫保存中文碩士論文所使用的高階ROS 2任務系統程式及選定實驗紀錄，研究重點為AI Agent技能選擇與根據執行證據判定任務結果。研究程式逐位元匯出自commit `a3a38c76215540ebe01bc8289c9e55e7619f87f7`；各歷史run仍保留原有版本與雜湊。
+This repository preserves the high-level ROS 2 task system code and selected experiment records used in a master's thesis written in Chinese. The research focuses on AI-agent skill selection and on judging task outcomes from execution evidence. The research code is a byte-for-byte export of commit `a3a38c76215540ebe01bc8289c9e55e7619f87f7`; each historical run keeps its original version and hashes.
 
-完整論文及開發資料庫維持private。公開包不包含論文全文、學號、模型權重或Isaac原始USD。AutoCtrl動作技能整合、阿克曼Nav2及VLM行為是後續研究，尚非本版本已完成成果。
+The full thesis and the development repository remain private. The public package does not include the thesis text, student ID, model weights or original Isaac USD files. AutoCtrl motion-skill integration, Ackermann Nav2 and VLM behavior are follow-up research and are not completed results of this version.
 
-## 可以重現的範圍
+## What can be reproduced
 
-| 層級 | 已提供 | 證據界線 |
+| Layer | Provided | Evidence boundary |
 |---|---|---|
-| 軟體檢查 | Python程式、測試及uv lockfile | 確定性契約與合成後端，不使用模型或車輛 |
-| 任務狀態重算 | 五方法案例與封存報告 | 建構案例、故障注入與實際觀測分開解讀 |
-| 語言結果重算 | 固定20句資料、模型事件與共同防護分析 | 重算既有預測，不重新執行模型推論 |
-| 停止確認時序 | 正常與取消各三回的選定原始事件 | 重算時間戳，不重跑物理模擬 |
-| 新導航實驗 | Nav2轉接器與本機模擬腳本 | 需另備ROS 2 Jazzy、Isaac Sim 5.1及場景，公開版未完成外部獨立導航重現 |
+| Software checks | Python code, tests and uv lockfile | Deterministic contracts and synthetic backends; no model or vehicle used |
+| Task-status recomputation | Cases and archived reports for five methods | Constructed cases, fault injection and real observations are interpreted separately |
+| Language-result recomputation | Fixed 20-sentence dataset, model events and shared-guard analysis | Recomputes existing predictions; does not re-run model inference |
+| Stop-confirmation timing | Selected raw events from three normal and three cancelled runs | Recomputes timestamps; does not re-run the physics simulation |
+| New navigation experiments | Nav2 adapter and local simulation scripts | Requires ROS 2 Jazzy, Isaac Sim 5.1 and the scene; independent external reproduction of navigation is not completed in the public release |
 
-## 快速開始
+## Quick start
 
-使用Python 3.12與[uv](https://docs.astral.sh/uv/)，在本資料庫根目錄執行：
+Using Python 3.12 and [uv](https://docs.astral.sh/uv/), run from the repository root:
 
 ```bash
 uv sync --frozen
@@ -52,16 +54,16 @@ uv run --frozen ruff check src tests scripts
 uv run --frozen jenllm demo
 ```
 
-上述命令只驗證軟體與合成任務。詳細重算命令與限制見[重現說明](REPRODUCIBILITY.md)，來源與218份匯出輸入雜湊見[provenance.json](provenance.json)，獨立Python環境的檢查見[VALIDATION.json](VALIDATION.json)。
+These commands only verify the software and synthetic tasks. Detailed recomputation commands and limitations are in the [reproducibility guide](REPRODUCIBILITY.md); sources and the hashes of the 218 exported inputs are in [provenance.json](provenance.json); checks in a standalone Python environment are in [VALIDATION.json](VALIDATION.json).
 
-## 固定版本引用
+## Citing a fixed version
 
-研究首次公開版本為`thesis-repro-v1.0.0`；`thesis-repro-v1.0.1`提供繁體中文首頁與重現說明，沿用相同研究程式、資料與驗證結果。請引用使用的固定Release及commit，不只引用持續更新的主分支。[CITATION.cff](CITATION.cff)提供程式引用資訊。目前尚無DOI。
+The first public research release is `thesis-repro-v1.0.0`; `thesis-repro-v1.0.1` added a Traditional Chinese landing page and reproducibility guide while keeping the same research code, data and verification results. Please cite the specific release and commit you used, not just the continuously updated main branch. [CITATION.cff](CITATION.cff) provides software citation information. There is no DOI yet.
 
-## 授權與來源
+## License and sources
 
-專案自行撰寫的程式與重現材料採[Apache-2.0](LICENSE)，移植的驗證程式保留[AutoCtrl來源紀錄](THIRD_PARTY_NOTICES.md)及`licenses/`原授權。第三方套件、ROS、模型及Isaac資產依各自條款，不因本版本而重新授權。
+Code and reproducibility material written for this project are licensed under [Apache-2.0](LICENSE). Ported validation code keeps its [AutoCtrl source record](THIRD_PARTY_NOTICES.md) and the original licenses in `licenses/`. Third-party packages, ROS, models and Isaac assets remain under their own terms and are not relicensed by this release.
 
-目前小樣本結果不支持一般導航可靠性、阿克曼實車效果、認證安全性或語言模型統計顯著優勢。
+The current small-sample results do not support claims of general navigation reliability, real Ackermann-vehicle performance, certified safety, or a statistically significant advantage for language models.
 
-configs 的研究主機路徑先以 configure_local_paths.py 改為目前 checkout；調整記錄見 local-path-adaptations.json，工程門檻不變。外部模型／Isaac資產仍需安裝並調整實際路徑。
+Research-host paths in `configs` are first rewritten to the current checkout by `configure_local_paths.py`; the adjustments are recorded in `local-path-adaptations.json`, and engineering thresholds are unchanged. External models and Isaac assets still need to be installed and their actual paths configured.
